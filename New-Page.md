@@ -1,1 +1,1 @@
-This is just a demonstration page. You can go back [Home](home)
+This is just a demonstration page. You can go back [Home](home).
