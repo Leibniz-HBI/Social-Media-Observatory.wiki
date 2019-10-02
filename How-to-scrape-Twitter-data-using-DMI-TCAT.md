@@ -44,15 +44,15 @@ sudo ./tcat-install-linux.sh
 ```
 
 The script will then prompt for the following information:
-*Twitter API consumer key;
-*Twitter API consumer secret;
-*Twitter API user token;
-*Twitter API user secret;
-*Mode of tweet capture to perform (phrases/keywords, follow users, or 1% sample);
-*Whether to expand URLs in tweets or not;
-*The name of the server;
-*Whether to allow TCAT to automatically upgrade itself or not; and
-*Other advanced parameters (the default values were used for this example).
+* Twitter API consumer key;
+* Twitter API consumer secret;
+* Twitter API user token;
+* Twitter API user secret;
+* Mode of tweet capture to perform (phrases/keywords, follow users, or 1% sample);
+* Whether to expand URLs in tweets or not;
+* The name of the server;
+* Whether to allow TCAT to automatically upgrade itself or not; and
+* Other advanced parameters (the default values were used for this example).
 
 The name of the server is very important. It will be the name of the machine in the URL used to access the TCAT Web pages. It must be the host name or IP address of the machine TCAT is being installed on.
 
