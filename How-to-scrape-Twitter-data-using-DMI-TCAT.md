@@ -1,13 +1,13 @@
-The Digital Methods Initiative Twitter Capture and Analysis Toolset [DMI-TCAT] is a set of tools to retrieve and collect tweets from Twitter and to analyze them in various ways. It is written mostly in PHP and runs in a webserver (LAMP)environment. 
+The Digital Methods Initiative Twitter Capture and Analysis Toolset [DMI-TCAT] is a set of tools to retrieve and collect tweets from Twitter and to analyze them in various ways. It is written mostly in PHP and runs in a webserver (LAMP) environment. 
 
-DMI-TCAT was developed by the Digital Methods Initiative, which is one of Europe's leading Internet Studies research groups. Comprised of new media researchers and PhD candidates, it designs methods and tools for repurposing online devices and platforms (such as Twitter, Facebook and Google) for research into social and political issues ([Digital Methods Initiative 2018](https://wiki.digitalmethods.net/Dmi/DmiAbout)). 
+DMI-TCAT was developed by the Digital Methods Initiative, which is one of Europe's leading Internet Studies research groups. Comprised of new media researchers and PhD candidates, it designs methods and tools for repurposing online devices and platforms for research into social and political issues ([Digital Methods Initiative 2018](https://wiki.digitalmethods.net/Dmi/DmiAbout)). 
 
-DMI-TCAT provides robust and reproducible data capture and analysis, and interlinks with existing analytical software. Captured data sets can be refined in different ways (search queries, exclusions, date range, etc.) and the resulting selections of tweets can be analyzed in various ways, mainly by outputting files in standard formats (CSV for tabular files and GEXF for network files) [@digital_methods_initiative_twitter_capture_and_analysis_toolset_digital_2016].
+DMI-TCAT provides robust and reproducible data capture and analysis, and interlinks with existing analytical software. Captured data sets can be refined in different ways (search queries, exclusions, date range, etc.) and the resulting selections of tweets can be analyzed in various ways, mainly by outputting files in standard formats (CSV for tabular files and GEXF for network files) [DMI-TCAT 2016](https://github.com/digitalmethodsinitiative/dmi-tcat/wiki).
 
 The big plus of TMI-TCAT is that it is written in PHP and organized around a MySQL database, which can run 24/7 without taking up any hard ware. However, setting up TMI-TCAT on a server requires basic programming skills. So researchers should weigh the extra implementation time this will require versus the hours of data it may save. 
 
 ## DMI-TCAT set up and authentification
-Currently, an automated DMI-TCAT installation script is only available for Linux. Therefore DMI-TCAT has to be installed manually on Windows and Mac OS. This requires some knowledge of system administration, Apache, PHP and MySQL administration [@digital_methods_initiative_twitter_capture_and_analysis_toolset_digital_2016]. The following example will show how to set up DMI-TCAT on a virtual machine, such as Amazon EC2 instances.
+Currently, an automated DMI-TCAT installation script is only available for Linux. Therefore DMI-TCAT has to be installed manually on Windows and Mac OS. This requires some knowledge of system administration, Apache, PHP and MySQL administration. The following example will show how to set up DMI-TCAT on a virtual machine, such as Amazon EC2 instances.
 
 1) Server setup
 
