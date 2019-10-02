@@ -59,4 +59,13 @@ The name of the server is very important. It will be the name of the machine in 
 The script will confirm the parameters before proceeding with the install. If the values are incorrect, answer "n" to edit the values. Answer "y" to start the installation process.
 
 ## Download Twitter data
-DMI-TCAT has two main interfaces to download data: the query manager (youserver.tld/capture/) and the analysis interface (yourserver.tld/analysis/). Both interfaces are accessible via the web. Each query should be separated by a comma. Up to 400 key words can be tracked and the data retrieving is controlled in regular intervals by a cron scheduling supervisor script, which checks whether the capturing processes are running and, if necessary, restarts them [(DMI-TCAT 2016)](https://github.com/digitalmethodsinitiative/dmi-tcat/wiki). Data can be downloaded in a .csv or .tsv file by assessing the analysis interface. In addition the analysis interface offers numerous build in analysis tools such Tweet statistics and activity metrics as well as exports for network graphs, which can be opened in programms such as Gephi.
+DMI-TCAT has two main interfaces to download data: the query manager (youserver.tld/capture/) and the analysis interface (yourserver.tld/analysis/). Both interfaces are accessible via the web. The tool connects to Twitter using the tmhOAuth library to retrieve tweets via both the streaming API and the REST API. This allows to
+* capture a one percent random sample of all tweets passing through Twitter.
+* track tweets containing specific keywords in real-time. 
+* track tweets from specific locations in real-time.
+* follow tweets from a specified set of up to 5000 users
+* search for tweets up to about a week old. (Keep in mind that the REST API explicitly omits an unknown percentage of tweets).
+* get the last 3200 tweets for each user in a set
+* reconstruct a dataset from a list of ids and export such a list
+
+Data retrieving is controlled in regular intervals by a cron scheduling supervisor script, which checks whether the capturing processes are running and restarts them if necessary[(DMI-TCAT 2016)](https://github.com/digitalmethodsinitiative/dmi-tcat/wiki). Data can be downloaded in a .csv or .tsv file by assessing the analysis interface. In addition the analysis interface offers numerous build in analysis tools such Tweet statistics and activity metrics as well as exports for network graphs, which can be opened in programms such as Gephi.
