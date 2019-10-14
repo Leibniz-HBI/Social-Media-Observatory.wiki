@@ -1,5 +1,13 @@
 # Welcome to the Social-Media-Observatory wiki!
 
+## How to search this Wiki
+
+The search function is a bit hidden.
+
+1. Use the search box of Github in the upper left.
+2. Type your search term and choose "Search this repository".
+3. On the results page choose the "Wiki" tab.
+
 ## How to edit a page
 
 1. Navigate to the page
