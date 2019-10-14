@@ -11,7 +11,7 @@ Currently, an automated DMI-TCAT installation script is only available for Linux
 
 1) Server setup
 
-To start off, an Amazone web server has to be set up at www.aws.amazon.com. It is important to use Linux
+To start off, an Amazon web server has to be set up at www.aws.amazon.com. It is important to use Linux
 Ubuntu 16.04 in order that the automated installation script runs properly. Also the virtual machine has to be password protected and incoming HTTP connections have to be allowed.
 
 The following lines can be run in the terminal:
