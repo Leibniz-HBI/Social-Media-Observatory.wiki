@@ -4,11 +4,14 @@
 
 The search function is a bit hidden.
 
-1. Use the search box of Github in the upper left.
-2. Type your search term and choose "Search this repository".
-[[images/searchbar.png]]
-3. On the results page choose the "Wiki" tab.
-[[images/wiki_tab.png]]
+1.  Use the search box of Github in the upper left.
+2.  Type your search term and choose "Search this repository".
+    [[images/searchbar.png]]
+3.  On the results page choose the "Wiki" tab.
+    
+    [[images/wiki_tab.png]]
+
+
 
 ## How to edit a page
 
