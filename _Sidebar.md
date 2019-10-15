@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki)
 
 * Media and Content Scraper
     * [Instagram](LINK_ZU_UNSEREM_WIKI)
