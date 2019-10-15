@@ -1,1 +1,1 @@
-- Tutorials will Follow - 
+- - Tutorials will Follow - For now ask your local institute Nerd :)
