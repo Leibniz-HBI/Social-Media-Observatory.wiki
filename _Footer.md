@@ -1,1 +1,1 @@
-This is a footer.
+https://leibniz-hbi.de/en
