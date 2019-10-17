@@ -21,6 +21,8 @@ The search function is a bit hidden.
 
 ## Create and Link to a new page
 
+There are two ways to create a page. Creating a link first (recommended) or creating a page first.
+
 ### Create link first
 
 1. When editing a page, you can simply create a link like this: `Here is a [[not yet existing page]]`.
