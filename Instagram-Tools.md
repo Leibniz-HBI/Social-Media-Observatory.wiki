@@ -28,13 +28,13 @@ Insert short list+explanation of the webtools
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
 
-Python Based Scraper. Powerfull tool to scrape almost any kind of data from Instagram including extraction into .json. Project is active and updating all the time. 
+Powerfull tool to scrape almost any kind of data from Instagram. Includes extraction into JSON.
 
 [2. Instagram Media Scraper](https://github.com/rarcega/instagram-scraper)
 
 > instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
 
-Python Based Scraper. Easy to use Media Scraper for Instagram. 
+Python Based Media Scraper.  
 
 [3. Instagram Scraper](https://github.com/realsirjoe/instagram-scraper)
 
@@ -42,15 +42,11 @@ Python Based Scraper. Easy to use Media Scraper for Instagram.
 It can fetch media, accounts, videos, comments etc. `Comment` and `Like` actions are also supported.
 It is not easy to get Applications approved for Instagram's API therefore I created this tool inspired by instagram-php-scraper.
 
-Python Module to program easy functions to scrape Instagram. It has very minimal Options and the Project is not very active. 
 
 [4. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
 
-Same as #3 but PHP Based. The Project is although more active and the issues are being resolved more quickly. However you should know, that PHP Based scrapers are not faster than Python. 
-
-## Usefull Webtools
 
 
 
