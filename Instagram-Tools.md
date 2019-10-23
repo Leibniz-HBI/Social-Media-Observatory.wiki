@@ -13,7 +13,6 @@ Welcome to the Instagram Toollist. You will find useful Scrapers and Webtools fo
 * _User Info_: In general, scraping number of Posts, Followers/Followings and Username. 
 * _Media_: feature includes the scraping of videos and pictures. 
 * _Followers/Followings_: allows you to download a list of all Followers/Followings from one or more accounts. 
-* _location_: features location ID functions for posts and/or Users. 
 * _Login Module_: The scraper can log you into a account to scrape private accounts. For high quality Videos and Pictures a Login is always required and highly recommended.  
 * _Posts_ and _Hashtags_: In general the function to scrape posts and seek posts for a certain hashtag. 
 * _MetaData_ indicates all the Data, which you cannot see. That is again location but also things like User-ID, which is crucial to maintain a DB
