@@ -50,7 +50,8 @@ It is not easy to get Applications approved for Instagram's API therefore I crea
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
 
 [6. Instagrab](https://github.com/pwikstrom/instagrab)
-Instagrab is a bot that mimics the behaviour of a human user and collects Instagram media objects and metadata without requiring access to the Instagram API. Note that this is fairly small-scale and focused data collection.
+
+> Instagrab is a bot that mimics the behaviour of a human user and collects Instagram media objects and metadata without requiring access to the Instagram API. Note that this is fairly small-scale and focused data collection.
 
 Python based Web API simulation tool.
 
