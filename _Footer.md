@@ -1,1 +1,1 @@
-https://leibniz-hbi.de/en
+[Leibnitz Institute / Hans Bredow Institute for Media Research](https://leibniz-hbi.de/en)
