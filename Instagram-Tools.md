@@ -28,12 +28,12 @@ Insert short list+explanation of the webtools
 > Instamancer is a new type of scraping tool that leverages Puppeteer's ability to intercept requests made by a webpage to an API.
 
 **Features:** 
-* hashtags, users' posts, and individual posts, 
-* Download images, albums, and videos
-* Output JSON/CSV, 
-* Batch scraping, 
-* Search hashtags, 
-* users and locations, 
+* hashtags, users posts and individual posts
+* Download images, albums and videos
+* Output JSON/CSV
+* Batch scraping
+* Search hashtags
+* users and locations
 * API response validation
 * Stream files to depot 
 
