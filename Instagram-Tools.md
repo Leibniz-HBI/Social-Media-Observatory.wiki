@@ -23,39 +23,43 @@ Insert short list+explanation of the webtools
 
 ## Description
 
-[1. Instaloader](https://instaloader.github.io/)
+[1. Instamancer](https://github.com/ScriptSmith/instamancer)
+
+> Instamancer is a new type of scraping tool that leverages Puppeteer's ability to intercept requests made by a webpage to an API.
+
+[2. Instaloader](https://instaloader.github.io/)
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
 
 Powerfull tool to scrape almost any kind of data from Instagram. Includes extraction into JSON.
 
-[2. Instagram Media Scraper](https://github.com/rarcega/instagram-scraper)
+[3. Instagram Media Scraper](https://github.com/rarcega/instagram-scraper)
 
 > instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
 
 Python Based Media Scraper.  
 
-[3. Instagram Scraper](https://github.com/realsirjoe/instagram-scraper)
+[4. Instagram Scraper](https://github.com/realsirjoe/instagram-scraper)
 
 > This is a minimalistic Instagram scraper written in Python.
 It can fetch media, accounts, videos, comments etc. `Comment` and `Like` actions are also supported.
 It is not easy to get Applications approved for Instagram's API therefore I created this tool inspired by instagram-php-scraper.
 
-[4. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
+[5. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
 
-[5. Instagram Private API](https://github.com/ping/instagram_private_api)
+[6. Instagram Private API](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
 
-[6. Instagrab](https://github.com/pwikstrom/instagrab)
+[7. Instagrab](https://github.com/pwikstrom/instagrab)
 
 > Instagrab is a bot that mimics the behaviour of a human user and collects Instagram media objects and metadata without requiring access to the Instagram API. Note that this is fairly small-scale and focused data collection.
 
 Python based Web API simulation tool.
 
-[7. Pinstapkg](https://github.com/eric88tchong/Rinstapkg)
+[8. Pinstapkg](https://github.com/eric88tchong/Rinstapkg)
 
 > This R package connects to the Instagram API to get feed and user information or to perform basic in-app functionalities such as liking, commenting, following and blocking without the need to register for an application.
 
