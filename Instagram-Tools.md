@@ -27,6 +27,15 @@ Insert short list+explanation of the webtools
 
 > Instamancer is a new type of scraping tool that leverages Puppeteer's ability to intercept requests made by a webpage to an API.
 
+Features: hashtags, users' posts, and individual posts, Download images, albums, and videos
+          Output JSON/CSV, Batch scraping, Search hashtags, users, and locations, API response validation
+          Stream files to depot 
+
+Metadata: Text, Timestamps, Tagged users, Accessibility captions, Like counts, Comment counts, Images (Thumbnails, Dimensions, URLs), Videos (URL, View count, Duration), Comments (Timestamp, Text, Like count, User)
+User (Username, Full name, Profile picture, Profile privacy), Location (Name, Street, Zip code, City, Region, Country), Sponsored status, Gating information, Fact checking, information
+
+    
+
 [2. Instaloader](https://instaloader.github.io/)
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
