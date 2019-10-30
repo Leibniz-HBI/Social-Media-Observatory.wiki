@@ -32,7 +32,7 @@ Insert short list+explanation of the webtools
           Stream files to depot 
 
 **Metadata:** Text, Timestamps, Tagged users, Accessibility captions, Like counts, Comment counts, Images (Thumbnails, Dimensions, URLs), Videos (URL, View count, Duration), Comments (Timestamp, Text, Like count, User)
-User (Username, Full name, Profile picture, Profile privacy), Location (Name, Street, Zip code, City, Region, Country), Sponsored status, Gating information, Fact checking, information
+User (Username, Full name, Profile picture, Profile privacy), Location (Name, Street, Zip code, City, Region, Country), Sponsored status, Gating information, Fact checking information
 
     
 
