@@ -68,7 +68,7 @@ Insert short list+explanation of the webtools
 
 > instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
 
-Basic scraper to download media from Instagram.  
+Downloads Media from Instagram. Easy to use script.   
 
 [4. Instagram Scraper](https://github.com/realsirjoe/instagram-scraper)
 
@@ -76,11 +76,28 @@ Basic scraper to download media from Instagram.
 It can fetch media, accounts, videos, comments etc. `Comment` and `Like` actions are also supported.
 It is not easy to get Applications approved for Instagram's API therefore I created this tool inspired by instagram-php-scraper.
 
-[5. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
+[5. Instagram Crawler](https://github.com/huaying/instagram-crawler)
+
+> Get Instagram posts/profile/hashtag data without using Instagram API 
+
+* Get Instagram posts/profile/hashtag data without using Instagram API. crawler.py
+* Like posts automatically. liker.py
+
+[6 Instaphyte](https://github.com/ScriptSmith/instaphyte)
+
+> Fast and simple Instagram hashtag scraper.
+
+Scrapes Instagram for: 
+* hashtag 
+* location feeds
+
+
+
+[7. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
 
-[6. Instagram Private API](https://github.com/ping/instagram_private_api)
+[8. Instagram Private API](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
 
