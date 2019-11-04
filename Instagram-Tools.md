@@ -62,13 +62,7 @@ Insert short list+explanation of the webtools
 * automatically detects profile name changes and renames the target directory accordingly,
 * allows fine-grained customization of filters and where to store downloaded media,
 * is free open source software written in Python.
-
-
-[4. Instagram Media Scraper](https://github.com/rarcega/instagram-scraper)
-
-> instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
-
-Downloads Media from Instagram. Easy to use script.   
+ 
 
 [4. Instagram Scraper](https://github.com/realsirjoe/instagram-scraper)
 
@@ -91,7 +85,11 @@ Scrapes Instagram for:
 * hashtag 
 * location feeds
 
+[7. Instalooter](https://github.com/althonos/InstaLooter)
 
+> InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access. It can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
+
+A complete documentation on InstaLooter can be found on the [Usage Site](https://instalooter.readthedocs.io/en/latest/usage.html)
 
 [7. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
 
