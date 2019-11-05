@@ -90,15 +90,16 @@ Scrapes Instagram for:
 
 A complete documentation on InstaLooter can be found on the [Usage Site](https://instalooter.readthedocs.io/en/latest/usage.html)
 
-[7. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
-
-> This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
 
 [8. Instagram Private API](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
 
-[8. Pinstapkg](https://github.com/eric88tchong/Rinstapkg)
+[9. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
+
+> This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
+
+[10. Pinstapkg](https://github.com/eric88tchong/Rinstapkg)
 
 > This R package connects to the Instagram API to get feed and user information or to perform basic in-app functionalities such as liking, commenting, following and blocking without the need to register for an application.
 
