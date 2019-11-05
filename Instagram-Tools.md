@@ -6,7 +6,7 @@ This list aims to provide a overview of all useful Tools that can be used to res
 ## Overview
 
 ### Useful Apps
-![Overview](https://abload.de/img/bildschirmfoto2019-11j6j3u.png)
+![Overview](https://abload.de/img/bildschirmfoto2019-11u5kaj.png)
 
 **Features**
 
@@ -47,7 +47,6 @@ Insert short list+explanation of the webtools
 * Sponsored status, Gating information
 * Fact checking information
 <br>
-<br>
 
 [**2. Instagrab**](https://github.com/pwikstrom/instagrab)
 
@@ -67,7 +66,6 @@ Insert short list+explanation of the webtools
 * allows fine-grained customization of filters and where to store downloaded media,
 * is free open source software written in Python.
 <br>
-<br>
 
 [**4. Instagram Scraper**](https://github.com/realsirjoe/instagram-scraper)
 
@@ -80,7 +78,6 @@ It is not easy to get Applications approved for Instagram's API therefore I crea
 * Comments
 * Hashtags
 <br>
-<br>
 
 [**5 Instaphyte**](https://github.com/ScriptSmith/instaphyte)
 
@@ -89,7 +86,6 @@ It is not easy to get Applications approved for Instagram's API therefore I crea
 Scrapes Instagram for: 
 * hashtag 
 * location feeds
-<br>
 <br>
 
 [**6. Instalooter**](https://github.com/althonos/InstaLooter)
@@ -103,13 +99,19 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 [**7. Instagram Private API**](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
-<br>
+
+* Multiple feeds, such as user feed, location feed, tag feed, popular feed
+* Post a photo or video to your feed or stories
+* Like/unlike posts
+* Get post comments
+* Post/delete comments
+* Like/unlike comments
+* Follow/unfollow users
 <br>
 
 [**8. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
-<br>
 <br>
 
 [**9. Pinstapkg**](https://github.com/eric88tchong/Rinstapkg)
@@ -117,4 +119,6 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 > This R package connects to the Instagram API to get feed and user information or to perform basic in-app functionalities such as liking, commenting, following and blocking without the need to register for an application.
 
 API based R-Package.  
+<br>
+<br>
 
