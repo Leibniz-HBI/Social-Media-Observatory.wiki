@@ -60,6 +60,8 @@ Insert short list+explanation of the webtools
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
 
+**Features:**
+
 * downloads public and private profiles, hashtags, user stories, feeds and saved media,
 * downloads comments, geotags and captions of each post,
 * automatically detects profile name changes and renames the target directory accordingly,
@@ -73,6 +75,8 @@ Insert short list+explanation of the webtools
 It can fetch media, accounts, videos, comments etc. `Comment` and `Like` actions are also supported.
 It is not easy to get Applications approved for Instagram's API therefore I created this tool inspired by instagram-php-scraper.
 
+**Features:**
+
 * Media
 * Basic Account Information
 * Comments
@@ -83,7 +87,8 @@ It is not easy to get Applications approved for Instagram's API therefore I crea
 
 > Fast and simple Instagram hashtag scraper.
 
-Scrapes Instagram for: 
+**Features:** 
+
 * hashtag 
 * location feeds
 <br>
@@ -100,6 +105,8 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
 
+**Features:**
+
 * Multiple feeds, such as user feed, location feed, tag feed, popular feed
 * Post a photo or video to your feed or stories
 * Like/unlike posts
@@ -112,6 +119,13 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 [**8. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
+
+**Features:**
+
+* Media
+* Basic Account Information
+* Comments
+* Hashtags
 <br>
 
 [**9. Pinstapkg**](https://github.com/eric88tchong/Rinstapkg)
