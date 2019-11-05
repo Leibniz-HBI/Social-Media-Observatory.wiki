@@ -5,10 +5,10 @@ Welcome to the Instagram Toollist.
 This list aims to provide a overview of all useful Tools that can be used to research on Instagram. If you face problems or issues with one of the apps within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
 ## Overview
 
-### Useful Apps
+### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2019-11u5kaj.png)
 
-**Features**
+**Keys**
 
 * _User Info_: In general, scraping number of Posts, Followers/Followings and Username. 
 * _Media_: Feature includes the scraping of videos and pictures. 
