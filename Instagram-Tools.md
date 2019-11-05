@@ -6,7 +6,7 @@ This list aims to provide a overview of all useful Tools that can be used to res
 ## Overview
 
 ### Useful Apps
-![Overview](https://abload.de/img/bildschirmfoto2019-11rcjou.png)
+![Overview](https://abload.de/img/bildschirmfoto2019-11j6j3u.png)
 
 **Features**
 
@@ -23,7 +23,7 @@ Insert short list+explanation of the webtools
 
 ## Description
 
-[1. Instamancer](https://github.com/ScriptSmith/instamancer)
+[**1. Instamancer**](https://github.com/ScriptSmith/instamancer)
 
 > Instamancer is a new type of scraping tool that leverages Puppeteer's ability to intercept requests made by a webpage to an API.
 
@@ -46,14 +46,18 @@ Insert short list+explanation of the webtools
 * Location (Name, Street, Zip code, City, Region, Country)
 * Sponsored status, Gating information
 * Fact checking information
+<br>
+<br>
 
-[2. Instagrab](https://github.com/pwikstrom/instagrab)
+[**2. Instagrab**](https://github.com/pwikstrom/instagrab)
 
 > Instagrab is a bot that mimics the behaviour of a human user and collects Instagram media objects and metadata without requiring access to the Instagram API. Note that this is fairly small-scale and focused data collection.
 
 “Instagrab” is a research tool developed for collecting and processing Instagram posts without access to the Instagram Web API. Instagrab allows automated/scheduled collection of Instagram posts (including media, comments, caption, user activity).
+<br>
+<br>
 
-[3. Instaloader](https://instaloader.github.io/)
+[**3. Instaloader**](https://instaloader.github.io/)
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
 
@@ -62,45 +66,53 @@ Insert short list+explanation of the webtools
 * automatically detects profile name changes and renames the target directory accordingly,
 * allows fine-grained customization of filters and where to store downloaded media,
 * is free open source software written in Python.
- 
+<br>
+<br>
 
-[4. Instagram Scraper](https://github.com/realsirjoe/instagram-scraper)
+[**4. Instagram Scraper**](https://github.com/realsirjoe/instagram-scraper)
 
 > This is a minimalistic Instagram scraper written in Python.
 It can fetch media, accounts, videos, comments etc. `Comment` and `Like` actions are also supported.
 It is not easy to get Applications approved for Instagram's API therefore I created this tool inspired by instagram-php-scraper.
 
-[5. Instagram Crawler](https://github.com/huaying/instagram-crawler)
+* Media
+* Basic Account Information
+* Comments
+* Hashtags
+<br>
+<br>
 
-> Get Instagram posts/profile/hashtag data without using Instagram API 
-
-* Get Instagram posts/profile/hashtag data without using Instagram API. crawler.py
-* Like posts automatically. liker.py
-
-[6 Instaphyte](https://github.com/ScriptSmith/instaphyte)
+[**5 Instaphyte**](https://github.com/ScriptSmith/instaphyte)
 
 > Fast and simple Instagram hashtag scraper.
 
 Scrapes Instagram for: 
 * hashtag 
 * location feeds
+<br>
+<br>
 
-[7. Instalooter](https://github.com/althonos/InstaLooter)
+[**6. Instalooter**](https://github.com/althonos/InstaLooter)
 
 > InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access. It can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
 
 A complete documentation on InstaLooter can be found on the [Usage Site](https://instalooter.readthedocs.io/en/latest/usage.html)
+<br>
+<br>
 
-
-[8. Instagram Private API](https://github.com/ping/instagram_private_api)
+[**7. Instagram Private API**](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
+<br>
+<br>
 
-[9. PHP Instagram Scraper](https://github.com/postaddictme/instagram-php-scraper)
+[**8. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
+<br>
+<br>
 
-[10. Pinstapkg](https://github.com/eric88tchong/Rinstapkg)
+[**9. Pinstapkg**](https://github.com/eric88tchong/Rinstapkg)
 
 > This R package connects to the Instagram API to get feed and user information or to perform basic in-app functionalities such as liking, commenting, following and blocking without the need to register for an application.
 
