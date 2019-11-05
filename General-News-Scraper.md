@@ -64,4 +64,10 @@ For the complete documentation of Scrapy's features, please visit the [Offical S
 <br>
 <br>
 
-[4. Scrape Bot]()
+[4. Scrape Bot](https://github.com/MarHai/ScrapeBot)
+
+> ScrapeBot is a tool for so-called "agent-based testing" to automatically visit, modify, and scrape a defined set of webpages regularly. It was built to automate various web-based tasks and keep track of them in a controllable way for academic research, primarily in the realm of computational social science.
+
+**Features:**
+
+
