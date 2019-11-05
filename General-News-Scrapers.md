@@ -1,1 +1,1 @@
-Info will follower!
+Info will follow!
