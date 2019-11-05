@@ -2,7 +2,7 @@
 
 # [[Tools]]
 
-# [[How To's]]
+# [[Tutorials]]
 
 # [[Ethics / Legal]]
 
