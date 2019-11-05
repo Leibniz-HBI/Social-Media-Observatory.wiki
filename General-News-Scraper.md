@@ -50,6 +50,7 @@ For the complete documentation of Scrapy's features, please visit the [Offical S
 
 > Inspired by requests for its simplicity and powered by lxml for its speed. Its worksd as a Python Library. 
 
+**Features:**
 
 * Multi-threaded article download framework
 * News url identification
