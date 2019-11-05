@@ -19,7 +19,7 @@ This site aims to provide a overview of all useful Tools that can be used to res
 
 ## Description
 
-[1. News Please](https://github.com/fhamborg/news-please)
+[**1. News Please**](https://github.com/fhamborg/news-please)
 
 > news-please is an open source, easy-to-use news crawler that extracts structured information from almost any news website. It can follow recursively internal hyperlinks and read RSS feeds to fetch both most recent and also old, archived articles. You only need to provide the root URL of the news website to crawl it completely.
 
@@ -36,7 +36,7 @@ This site aims to provide a overview of all useful Tools that can be used to res
 <br>
 <br>
 
-[2. Scrapy](https://github.com/scrapy/scrapy)
+[**2. Scrapy**](https://github.com/scrapy/scrapy)
 
 > Scrapy is a fast high-level web crawling and web scraping framework, used to crawl websites and extract structured data from their pages. It can be used for a wide range of purposes, from data mining to monitoring and automated testing
 
@@ -46,7 +46,7 @@ For the complete documentation of Scrapy's features, please visit the [Offical S
 <br>
 <br>
 
-[3. Newspaper3k](https://github.com/codelucas/newspaper)
+[**3. Newspaper3k**](https://github.com/codelucas/newspaper)
 
 > Inspired by requests for its simplicity and powered by lxml for its speed. Its worksd as a Python Library. 
 
@@ -65,7 +65,7 @@ For the complete documentation of Scrapy's features, please visit the [Offical S
 <br>
 <br>
 
-[4. Scrape Bot](https://github.com/MarHai/ScrapeBot)
+[**4. Scrape Bot**](https://github.com/MarHai/ScrapeBot)
 
 > ScrapeBot is a tool for so-called "agent-based testing" to automatically visit, modify, and scrape a defined set of webpages regularly. It was built to automate various web-based tasks and keep track of them in a controllable way for academic research, primarily in the realm of computational social science.
 
