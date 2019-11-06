@@ -1,1 +1,1 @@
-An introductory Shiny tutorial can be found in the public SMO-TMAS repository.
+An introductory Shiny tutorial can be found in the public [SMO-TMAS repository](https://github.com/Leibniz-HBI/SMO-TMAS).
