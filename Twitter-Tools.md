@@ -1,1 +1,3 @@
-# Page will Follow!
+[**9. SMO-TMAS**](https://jason-young.shinyapps.io/twitter-analysis/)
+
+In order to assist non-tech-savvy researchers in exploratory data analysis, a simple Shiny app was developed by the SMO team, which facilitates the collection, initial analysis and interpretation of small Twitter data sets. A running version of the app is available at: https://jason-young.shinyapps.io/twitter-analysis. In addition, the complete source code for the app can be found in the public [SMO-TMAS repository](https://github.com/Leibniz-HBI/SMO-TMAS) with a MIT developer license.
