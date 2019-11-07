@@ -85,7 +85,7 @@ It is not easy to get Applications approved for Instagram's API therefore I crea
 
 [**5 Instaphyte**](https://github.com/ScriptSmith/instaphyte)
 
-> Fast and simple Instagram hashtag scraper.
+> Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to Instamencer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations. For a more powerful scraper Instamancer is recommended.
 
 **Features:** 
 
