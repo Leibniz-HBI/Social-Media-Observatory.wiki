@@ -1,14 +1,6 @@
 [**7. Digital Methods Initiative Twitter Capture and Analysis Toolset [DMI-TCAT]**](https://github.com/digitalmethodsinitiative/dmi-tcat)
 
-> DMI-TCAT provides robust and reproducible data capture and analysis and interlinks with existing analytical software. DMI-TCAT connects to Twitter using the tmhOAuth library to retrieve tweets via both the streaming API and the REST API. This allows access to the following data:
-* 1%  random sample of all tweets passing through Twitter;
-* Live- tweets containing specific keywords (up to a maximum of 1% of all live tweets);
-* Live-tweets from specific locations (up to a maximum of 1% of all live tweets);
-* Live-tweets from a specified set of up to 5,000 users (up to a maximum of 1% of all live tweets);
-* Search specific tweets up to about a week old (Keep in mind that the REST API explicitly omits an unknown percentage of tweets);
-* The last 3,200 tweets of selected users; and
-* Rehydration and export of tweet IDs.
-Captured data sets can be refined in different ways (search queries, exclusions, date range, etc.) and the resulting selections of tweets can be analyzed in various ways, mainly by outputting files in standard formats (CSV for tabular files and GEXF for network files). 
+> DMI-TCAT provides robust and reproducible data capture and analysis and interlinks with existing analytical software. DMI-TCAT connects to Twitter using the tmhOAuth library which allows to retrieve tweets from both the streaming API and the REST API. Captured data sets can be refined in different ways (search queries, exclusions, date range, etc.) and the resulting selections of tweets can be analyzed in various ways, mainly by outputting files in standard formats (CSV for tabular files and GEXF for network files). 
 
 The big plus of TMI-TCAT is that it is written in PHP and organized around a MySQL database, which can run 24/7 without taking up any hard ware. However, setting up TMI-TCAT on a server requires basic programming skills. So researchers should weigh the extra implementation time this will require versus the hours of data it may save. Currently, an automated DMI-TCAT installation script is only available for Linux. Therefore DMI-TCAT has to be installed manually on Windows and Mac OS. This requires some knowledge of system administration, Apache, PHP and MySQL administration. With the automated installation script, it is relatively easy to set up DMI-TCAT on a virtual machine such as Amazon EC2. A respective tutorial can be found in the [Wiki](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/How-to-scrape-Twitter-data-using-DMI-TCAT).
 
