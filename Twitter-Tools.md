@@ -1,3 +1,8 @@
+[**6. Facepager**](https://github.com/strohne/Facepager)
+> Windows- and MacOS-based application (no binary release for Linux), which collects public available data  from JSON-based APIs.
+
+Facepager does not require any programming skills and offers good support through a comprehensive [Wiki](https://github.com/strohne/Facepager/wiki) and [Facebook group](https://www.facebook.com/groups/facepagerusers/). It is an open-source tool that can easily be installed on a local computer. However, the tool is not very intuitive and an in-depth understanding of the APIs and end points is indispensable. The tool is therefore only recommended for researchers with strong knowledge of Twitter's API structure.
+
 [**7. Digital Methods Initiative Twitter Capture and Analysis Toolset [DMI-TCAT]**](https://github.com/digitalmethodsinitiative/dmi-tcat)
 
 > DMI-TCAT provides robust and reproducible data capture and analysis and interlinks with existing analytical software. DMI-TCAT connects to Twitter using the tmhOAuth library which allows to retrieve tweets from both the streaming API and the REST API. Captured data sets can be refined in different ways (search queries, exclusions, date range, etc.) and the resulting selections of tweets can be analyzed in various ways, mainly by outputting files in standard formats (CSV for tabular files and GEXF for network files). 
