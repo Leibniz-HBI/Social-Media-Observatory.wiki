@@ -9,8 +9,8 @@
 - [[YouTube Tools]]
 
 # [[Tutorials]]
-- [[How to set up DMI-TCAT on a virtual machine]].
-- [Shiny tutorial](https://github.com/Leibniz-HBI/SMO-TMAS/wiki).
+- [[How to set up DMI-TCAT on a virtual machine]]
+- [Shiny tutorial](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
 
 # [[Ethics / Legal]]
 
