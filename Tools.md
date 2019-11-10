@@ -7,3 +7,4 @@ In this section we provide you with a list of useful tools to collect data from 
 * [[Facebook-Tools]]
 * [[Twitter-Tools]]
 * [[General News Scraper]]
+* [[YouTube Tools]]
