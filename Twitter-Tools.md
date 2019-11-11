@@ -1,4 +1,4 @@
-[**6. vosonSML**](https://github.com/strohne/Facepager)
+[**5. vosonSML**](https://github.com/vosonlab/vosonSML)
 > VosonSML is an R package that provides a suite of tools for collecting and analyzing public Twitter, YouTube and Reddit data.
 
 The big plus of vosonSML is that it is allows automated/scheduled collection of public posts and that it provides easy-to-use functions as well as a [Shiny Dashboard](https://github.com/vosonlab/VOSONDash) to generate different types of networks and text analyses of the collected data. However, because vosonSML is embedded in R, the automated/scheduled collection of data takes up hardware (i.e. a running R session) and knowledge of the R programming language. In addition, an authenticated app is required to collect data. Hence, vosonSML is only recommended for researchers with basic R knowledge and short-term automated/scheduled collection of data.
