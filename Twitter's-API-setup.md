@@ -1,3 +1,8 @@
+## What is an API
+An API (Application Programming Interface)[https://simple.wikipedia.org/wiki/Application_programming_interface] is a set of [routines], protocols, and tools for developing applications for a particular system. It may be a web based system, operating system, or database system. The API provides facilities to develop applications for that system using a programming language. Currently, most social media platforms require an authenticated app to collect data.
+
+In a nutshell: Many social media platforms provide an API that enables authenticated users to get data for free. 
+
 ## Twitter's API setup
 Twitter provides users’ data through two APIs, the streaming API and the REST API. The REST API provides access to past tweets, user metadata and account relationships. The streaming API provides access to data in real time and as far back as a week. Refer to [*Twitter's developer platform*](https://developer.twitter.com/en/docs/basics/getting-started) for more information.
 
