@@ -1,4 +1,4 @@
-## Twitter's API set-up
+## Twitter's API setup
 Twitter provides users’ data through two APIs, the streaming API and the REST API. The REST API provides access to past tweets, user metadata and account relationships. The streaming API provides access to data in real time and as far back as a week. Refer to [*Twitter's developer platform*](https://developer.twitter.com/en/docs/basics/getting-started) for more information.
 
 ## API access
