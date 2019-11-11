@@ -1,7 +1,10 @@
+
+
 [**6. Facepager**](https://github.com/strohne/Facepager)
 > Windows- and MacOS-based application (no binary release for Linux), which collects public available data from JSON-based APIs.
 
-Facepager does not require any programming skills and offers good support through a comprehensive [Wiki](https://github.com/strohne/Facepager/wiki) and [Facebook group](https://www.facebook.com/groups/facepagerusers/). It is an open-source tool that can easily be installed on a local computer. However, the tool is not very intuitive and an in-depth understanding of the APIs and end points is indispensable. The tool is therefore only recommended for researchers with strong knowledge of Twitter's API structure.
+Facepager does not require any programming skills and offers good support through a comprehensive [Wiki](https://github.com/strohne/Facepager/wiki) and [Facebook group](https://www.facebook.com/groups/facepagerusers/). It is an open-source tool that can easily be installed on a local computer. However, the tool is not very intuitive and an in-depth understanding of the APIs and end points is indispensable. The tool is therefore only recommended for researchers with strong knowledge of Twitter's API structure. A short explanation of Twitter's API structure can be found in the [Wiki][[Twitter's API set up]].
+
 
 [**7. Digital Methods Initiative Twitter Capture and Analysis Toolset [DMI-TCAT]**](https://github.com/digitalmethodsinitiative/dmi-tcat)
 
