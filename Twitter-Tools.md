@@ -1,3 +1,7 @@
+[**3. Rtweet**](https://rtweet.info)
+> A package designed to connect to Twitter's REST and stream APIs.
+Rtweet is the only regularly updated R-package, which allows to connect both to Twitter’s REST and stream APIs. The big plus of Rtweet is that it is allows automated/scheduled collection of public posts and that it does not require an authenticated app is to collect data. However, because Rtweet is embedded in R, the automated/scheduled collection of data takes up hardware and requires knowledge of the R programming language.
+
 [**4. twarc**](https://github.com/vosonlab/vosonSML)
 > twarc is a command line tool and Python library for archiving Twitter JSON data. Each tweet is represented as a JSON object that is exactly what was returned from the Twitter API. Tweets are stored as line-oriented JSON. Twarc will handle Twitter API's rate limits for you. In addition to letting you collect tweets Twarc can also help you collect users, trends and hydrate tweet ids.
 
@@ -6,7 +10,7 @@ Easy to use and currently one of the best Python tools to query both Twitter's [
 [**5. vosonSML**](https://github.com/vosonlab/vosonSML)
 > VosonSML is an R package that provides a suite of tools for collecting and analyzing public Twitter, YouTube and Reddit data.
 
-The big plus of vosonSML is that it is allows automated/scheduled collection of public posts and that it provides easy-to-use functions as well as a [Shiny Dashboard](https://github.com/vosonlab/VOSONDash) to generate different types of networks and text analyses of the collected data. However, because vosonSML is embedded in R, the automated/scheduled collection of data takes up hardware (i.e. a running R session) and knowledge of the R programming language. In addition, an authenticated app is required to collect data. Hence, vosonSML is only recommended for researchers with basic R knowledge and short-term automated/scheduled collection of data.
+The big plus of vosonSML is that it is allows automated/scheduled collection of public posts and that it provides easy-to-use functions as well as a [Shiny Dashboard](https://github.com/vosonlab/VOSONDash) to generate different types of networks and text analyses of the collected data. However, because vosonSML is embedded in R, the automated/scheduled collection of data takes up hardware and knowledge of the R programming language. In addition, an authenticated app is required to collect data.
 
 [**6. Facepager**](https://github.com/strohne/Facepager)
 > Windows- and MacOS-based application (no binary release for Linux), which collects public available data from JSON-based APIs.
