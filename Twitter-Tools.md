@@ -1,7 +1,7 @@
 [**4. twarc**](https://github.com/vosonlab/vosonSML)
 > twarc is a command line tool and Python library for archiving Twitter JSON data. Each tweet is represented as a JSON object that is exactly what was returned from the Twitter API. Tweets are stored as line-oriented JSON. Twarc will handle Twitter API's rate limits for you. In addition to letting you collect tweets Twarc can also help you collect users, trends and hydrate tweet ids.
 
-Easy to use and currently one of the best Python tools to query the Twitter API. However, because twarc is embedded in python, the automated/scheduled collection of data takes up hardware (i.e. a running python session) and knowledge of the python programming language.
+Easy to use and currently one of the best Python tools to query both Twitter's REST and STREAM API [[Twitter's API setup]]. However, twarc requires basic knowledge of the python programming language and an authenticated app to collect data.
 
 [**5. vosonSML**](https://github.com/vosonlab/vosonSML)
 > VosonSML is an R package that provides a suite of tools for collecting and analyzing public Twitter, YouTube and Reddit data.
