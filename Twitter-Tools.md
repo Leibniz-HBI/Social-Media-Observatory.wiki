@@ -1,5 +1,6 @@
 [**3. Rtweet**](https://rtweet.info)
-> A package designed to connect to Twitter's REST and stream APIs.
+> A package designed to connect to Twitter's REST and stream APIs which contains a variety of easy-to-use calls to collect and organize Twitter data.
+
 Rtweet is the only regularly updated R-package, which allows to connect both to Twitter’s REST and stream APIs. The big plus of Rtweet is that it is allows automated/scheduled collection of public posts and that it does not require an authenticated app is to collect data. However, because Rtweet is embedded in R, the automated/scheduled collection of data takes up hardware and requires knowledge of the R programming language.
 
 [**4. twarc**](https://github.com/vosonlab/vosonSML)
