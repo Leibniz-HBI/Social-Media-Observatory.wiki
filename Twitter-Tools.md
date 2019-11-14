@@ -38,7 +38,7 @@ SMO-TMAS allows users to pull tweets of specified Twitter handles and tweets con
 
 SMO-TMAS is suitable for exploratory data analysis of small Twitter data sets (≈18,000 tweets or 3,200 user statuses). The big plus of SMO-TMAS is it’s easy use, which allows researcher without any prior computing knowledge to get first insights into Twitter data with the simple click of a button. In addition, the source code is fully transparent and available for free for customization and further development.
 
-[**10. Historical PowerTrack]**](https://developer.twitter.com/en/docs/tweets/batch-historical/overview)
+[**10. Historical PowerTrack**](https://developer.twitter.com/en/docs/tweets/batch-historical/overview)
 > Historical Twitter data can be purchased directly from Twitter, using the Historical PowerTrack enterprise product. The way this works is that you provide a set of query terms and other limiters and a Twitter sales rep replies with a cost estimate. Historical Twitter data was previously also available from Gnip, a data service provider purchased by Twitter. Gnip has now been folded into Twitter's Historical PowerTrack.
 
 If there is enough research budget, Twitter as plattform provider can offer the most complete data. However, the data acquision process is intransparent and can be very expensive.
