@@ -124,7 +124,7 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 * Hashtags
 <br>
 
-[**9. Pinstapkg**](https://github.com/eric88tchong/Rinstapkg)
+[**9. Rinstapkg**](https://github.com/eric88tchong/Rinstapkg)
 
 > This R package connects to the Instagram API to get feed and user information or to perform basic in-app functionalities such as liking, commenting, following and blocking without the need to register for an application.
 
