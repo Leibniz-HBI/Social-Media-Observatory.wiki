@@ -17,10 +17,6 @@ This list aims to provide a overview of all useful Tools that can be used to res
 * _Posts_ and _Hashtags_: In general the function to scrape posts and seek posts for a certain hashtag. 
 * _MetaData_: Includes all data other than the actual Posts, User Info, Media or Followers. This includes Location and User-ID, which is crucial to maintain a DB.
 
-### Useful Webtools
-
-Insert short list+explanation of the webtools
-
 ## Description
 
 [**1. Instamancer**](https://github.com/ScriptSmith/instamancer)
