@@ -10,8 +10,10 @@ So far we already have some collections of handy data collection helpers under [
 
 We are working on and invite contributions to the [[Ethics / Legal]] section, where we plan to collect advice on common issues when working with (social) media data.
 
-Also, if you have interesting general handy social media knowledge to share or examples of (un)succesful case studies (not necessarily your own), feel free to create the first pages in the [[]]
+Also, if you have interesting general handy social media knowledge to share or examples of (un)succesful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base & Case Studies]] section.
 
-Under [[Tutorials]] you also find instructions how to add or edit pages.
+Here you will find instructions how to add or edit pages:
+
+[[How to use and maintain the wiki]]
 
 Any questions? Raise an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues)! :)
