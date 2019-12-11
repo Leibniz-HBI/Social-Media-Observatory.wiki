@@ -67,9 +67,7 @@ This list aims to provide an overview of useful Tools that can be used for resea
 
 [**4. Instagram Scraper**](https://github.com/realsirjoe/instagram-scraper)
 
-> This is a minimalistic Instagram scraper written in Python.
-It can fetch media, accounts, videos, comments etc. `Comment` and `Like` actions are also supported.
-It is not easy to get Applications approved for Instagram's API therefore I created this tool inspired by instagram-php-scraper.
+> instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
 
 **Features:**
 
@@ -77,6 +75,8 @@ It is not easy to get Applications approved for Instagram's API therefore I crea
 * Basic Account Information
 * Comments
 * Hashtags
+* location ID
+* Location Search
 <br>
 
 [**5 Instaphyte**](https://github.com/ScriptSmith/instaphyte)
