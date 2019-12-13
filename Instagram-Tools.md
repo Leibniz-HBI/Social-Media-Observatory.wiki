@@ -65,18 +65,19 @@ This list aims to provide an overview of useful Tools that can be used for resea
 * is free open source software written in Python.
 <br>
 
-[**4. Instagram Scraper**](https://github.com/realsirjoe/instagram-scraper)
+[**4. Instagram Scraper**](https://github.com/rarcega/instagram-scraper)
 
 > instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
 
 **Features:**
 
+* User Info
 * Media
 * Basic Account Information
 * Comments
 * Hashtags
 * location ID
-* Location Search
+* Search by Location/User
 <br>
 
 [**5 Instaphyte**](https://github.com/ScriptSmith/instaphyte)
