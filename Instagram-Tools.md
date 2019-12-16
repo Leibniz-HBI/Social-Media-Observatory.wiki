@@ -54,15 +54,7 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 * Fact checking information
 <br>
 
-[**2. Instagrab**](https://github.com/pwikstrom/instagrab)
-
-> Instagrab is a bot that mimics the behaviour of a human user and collects Instagram media objects and metadata without requiring access to the Instagram API. Note that this is fairly small-scale and focused data collection.
-
-“Instagrab” is a research tool developed for collecting and processing Instagram posts without access to the Instagram Web API. Instagrab allows automated/scheduled collection of Instagram posts (including media, comments, caption, user activity).
-<br>
-<br>
-
-[**3. Instaloader**](https://instaloader.github.io/)
+[**2. Instaloader**](https://instaloader.github.io/)
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
 
@@ -75,7 +67,7 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 * is free open source software written in Python.
 <br>
 
-[**4. Instagram Scraper**](https://github.com/rarcega/instagram-scraper)
+[**3. Instagram Scraper**](https://github.com/rarcega/instagram-scraper)
 
 > instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
 
@@ -90,7 +82,7 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 * Search by Location/User
 <br>
 
-[**5 Instaphyte**](https://github.com/ScriptSmith/instaphyte)
+[**4. Instaphyte**](https://github.com/ScriptSmith/instaphyte)
 
 > Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to Instamencer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations. For a more powerful scraper Instamancer is recommended.
 
@@ -100,7 +92,7 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 * location feeds
 <br>
 
-[**6. Instalooter**](https://github.com/althonos/InstaLooter)
+[**5. Instalooter**](https://github.com/althonos/InstaLooter)
 
 > InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access. It can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
 
@@ -108,7 +100,7 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 <br>
 <br>
 
-[**7. Instagram Private API**](https://github.com/ping/instagram_private_api)
+[**6. Instagram Private API**](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
 
@@ -123,7 +115,7 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 * Follow/unfollow users
 <br>
 
-[**8. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
+[**7. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
 
@@ -135,7 +127,7 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 * Hashtags
 <br>
 
-[**9. Rinstapkg**](https://github.com/eric88tchong/Rinstapkg)
+[**8. Rinstapkg**](https://github.com/eric88tchong/Rinstapkg)
 
 > This R package connects to the Instagram API to get feed and user information or to perform basic in-app functionalities such as liking, commenting, following and blocking without the need to register for an application.
 
