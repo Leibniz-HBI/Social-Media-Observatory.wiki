@@ -180,7 +180,7 @@ API based R-Package.
 <br>
 <br>
 
-[**Instagram Java Scraper**](https://github.com/postaddictme/instagram-java-scraper)
+[**9. Instagram Java Scraper**](https://github.com/postaddictme/instagram-java-scraper)
 
 > This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
 Java knowledge needed to use this Module. 
