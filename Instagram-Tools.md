@@ -2,7 +2,7 @@
 
 
 Welcome to the Instagram Tools. 
-This list aims to provide an overview of useful Tools that can be used for research on Instagram. If you face problems or issues with one of the apps within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
+This list aims to provide an overview of useful tools that can be used for research on Instagram. If you face problems or issues with one of the apps within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
 ## Overview
 
 ### Useful Scrapers
@@ -10,12 +10,12 @@ This list aims to provide an overview of useful Tools that can be used for resea
 
 **Keys**
 
-* _User Info_: In general, scraping number of Posts, Followers/Followings and Username. 
+* _User Info_: In general, scraping number of posts, followers/followings and username. 
 * _Media_: Feature includes the scraping of videos and pictures. 
-* _Followers/Followings_: Allows you to download a list of all Followers/Followings from one or more accounts. 
+* _Followers/Followings_: Allows you to download a list of all followers/followings from one or more accounts. 
 * _Login Module_: The scraper can log you into an account. 
 * _Posts_ and _Hashtags_: In general the function to scrape posts and seek posts for a certain hashtag. 
-* _MetaData_: Includes all data other than the actual Posts, User Info, Media or Followers. This includes Location and User-ID, which is crucial to maintain a DB.
+* _MetaData_: Includes all data other than the actual posts, user-info, media or followers. This includes location and user-ID, which is crucial to maintain a DB.
 
 ## Description
 
@@ -25,13 +25,13 @@ This list aims to provide an overview of useful Tools that can be used for resea
 
 **What can be searched for:**
 
-Instamancer can search by Hashtag, User or even Post (All by ID or actual Tag)!
+Instamancer can search by hashtag, user or even post (All by ID or actual tag)!
 
 **What can be collected:**
 
-Instamancer has the ability to collect posts by hashtah, user or post. Also it fetches all Userdata (see bellow) while doing so. If the Post/Picture has a Location, also this will be fetched and sorted by ZIP code and more. 
+Instamancer has the ability to collect posts by hashtag, user or post. Also it fetches all userdata (see bellow) while doing so. If the post/picture has a location, also this will be fetched and sorted by ZIP code and more. 
 
-Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or data than can be fetched during the scraping process. 
+Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or data  can be fetched during the scraping process. 
 
 **Features:** 
 * hashtags, users posts and individual posts
@@ -60,11 +60,11 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 
 **What can be searched for:**
 
-Has the ability to search by User or Hashtag.
+Has the ability to search by user or hashtag.
 
 **What can be collected:**
 
-It collects comments (+ID's), all sorts of Userinfo, Media of all sorts and geotags.
+It collects comments (+ID's), all sorts of userinfo, media of all sorts and geotags.
 
 **Features:**
 
@@ -81,11 +81,11 @@ It collects comments (+ID's), all sorts of Userinfo, Media of all sorts and geot
 
 **What can be searched for:**
 
-Instagram Scraoper has the ability to search by location, userprofile, comment or even hastag.
+Instagram scraper has the ability to search by location, userprofile, comment or even hashtag.
 
 **What can be collected:**
 
-The scraper collects a variety of data as in: Tags, User Info, Media of all sorts, location ID's, Hashtags and more. 
+The scraper collects a variety of data as in: Tags, user-info, media of all sorts, location ID's, hashtags and more. 
 
 
 **Features:**
@@ -101,16 +101,16 @@ The scraper collects a variety of data as in: Tags, User Info, Media of all sort
 
 [**4. Instaphyte**](https://github.com/ScriptSmith/instaphyte)
 
-> Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to Instamencer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations. For a more powerful scraper Instamancer is recommended.
+> Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to the Instamancer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations. For a more powerful scraper Instamancer is recommended.
 
 
 **What can be searched for:**
 
-Has the ability to search by Hashtag.
+Has the ability to search by hashtag and username.
 
 **What can be collected:**
 
-Since this scraper is a lightweight version of the Instamancer is simply downloads the comments of a certain hashtag. very quick and reliable. 
+Since this scraper is a lightweight version of the Instamancer. is simply downloads the media of a certain hashtag or location. very quick and reliable. 
 
 **Features:** 
 
@@ -123,7 +123,7 @@ Since this scraper is a lightweight version of the Instamancer is simply downloa
 > InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access. It can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
 
 **What can be searched for:**
-Instalooter has the ability to search by User, Hashtag or post.
+Instalooter has the ability to search by user, hashtag or post.
 
 **What can be collected:**
 Simple MEDIA ONLY scraper.
@@ -139,11 +139,11 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 
 ** What can be searched for:**
 
-Since this tool connects to the official API of Instagram, you can search by anything.User, Post, hastag and geotags.
+Since this tool connects to the official API of Instagram, you can search by anything. User, post, hashtag and geotags.
 
 **What can be collected?:**
 
-It can collect all avalable dat from Instagram. Again only if a official API Key from Instagram is used. 
+It can collect all available dat from Instagram. Again only if a official API Key from Instagram is used. 
 
 **Features:**
 
