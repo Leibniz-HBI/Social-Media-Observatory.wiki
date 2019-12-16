@@ -58,6 +58,14 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
 
+**What can be searched for:**
+
+Has the ability to search by User or Hashtag.
+
+**What can be collected:**
+
+It collects comments (+ID's), all sorts of Userinfo, Media of all sorts and geotags.
+
 **Features:**
 
 * downloads public and private profiles, hashtags, user stories, feeds and saved media,
@@ -70,6 +78,15 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 [**3. Instagram Scraper**](https://github.com/rarcega/instagram-scraper)
 
 > instagram-scraper is a command-line application written in Python that scrapes and downloads an instagram user's photos and videos. Use responsibly.
+
+**What can be searched for:**
+
+Instagram Scraoper has the ability to search by location, userprofile, comment or even hastag.
+
+**What can be collected:**
+
+The scraper collects a variety of data as in: Tags, User Info, Media of all sorts, location ID's, Hashtags and more. 
+
 
 **Features:**
 
@@ -86,6 +103,15 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 
 > Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to Instamencer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations. For a more powerful scraper Instamancer is recommended.
 
+
+**What can be searched for:**
+
+Has the ability to search by Hashtag.
+
+**What can be collected:**
+
+Since this scraper is a lightweight version of the Instamancer is simply downloads the comments of a certain hashtag. very quick and reliable. 
+
 **Features:** 
 
 * hashtag 
@@ -96,6 +122,12 @@ Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamance
 
 > InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access. It can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
 
+**What can be searched for:**
+Instalooter has the ability to search by User, Hashtag or post.
+
+**What can be collected:**
+Simple MEDIA ONLY scraper.
+
 A complete documentation on InstaLooter can be found on the [Usage Site](https://instalooter.readthedocs.io/en/latest/usage.html)
 <br>
 <br>
@@ -103,6 +135,15 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 [**6. Instagram Private API**](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
+** Please Know that this application needs a API-Key from Instagram. This is not easy to acomplish. If you have one, this tool is very powerful.**
+
+** What can be searched for:**
+
+Since this tool connects to the official API of Instagram, you can search by anything.User, Post, hastag and geotags.
+
+**What can be collected?:**
+
+It can collect all avalable dat from Instagram. Again only if a official API Key from Instagram is used. 
 
 **Features:**
 
@@ -115,9 +156,13 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 * Follow/unfollow users
 <br>
 
+## Advanced User Librarys: 
+
+The following Librarys need advanced programming skills to make them function. Only use these if your a researcher who has already had programming experience within the desired programming language. You can find Applications, which use Python, java, php or other languages. 
+
 [**7. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
 
-> This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
+> This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support. PHP Skills needed to use this.
 
 **Features:**
 
@@ -135,3 +180,14 @@ API based R-Package.
 <br>
 <br>
 
+[**Instagram Java Scraper**](https://github.com/postaddictme/instagram-java-scraper)
+
+> This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
+Java knowledge needed to use this Module. 
+
+**Features:**
+
+* Media
+* Basic Account Information
+* Comments
+* Hashtags
