@@ -23,13 +23,15 @@ This list aims to provide an overview of useful Tools that can be used for resea
 
 > Instamancer is a new type of scraping tool that leverages Puppeteer's ability to intercept requests made by a webpage to an API.
 
-What can be searched for:
-Instamancer can search by Hashtag, User or even Post!
+**What can be searched for:**
 
-What can be collected:
-Instamancer has the ability to collect posts by hashtah, user or post. 
+Instamancer can search by Hashtag, User or even Post (All by ID or actual Tag)!
 
-Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) than can change the behavior or data than can be fetched during the scraping process. 
+**What can be collected:**
+
+Instamancer has the ability to collect posts by hashtah, user or post. Also it fetches all Userdata (see bellow) while doing so. If the Post/Picture has a Location, also this will be fetched and sorted by ZIP code and more. 
+
+Instamancer has a variety of [Plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or data than can be fetched during the scraping process. 
 
 **Features:** 
 * hashtags, users posts and individual posts
