@@ -158,7 +158,7 @@ It can collect all available dat from Instagram. Again only if a official API Ke
 
 ## Advanced User Librarys: 
 
-The following Librarys need advanced programming skills to make them function. Only use these if your a researcher who has already had programming experience within the desired programming language. You can find Applications, which use Python, java, php or other languages. Most of these tools cannot be supported by the SMO. 
+The following Librarys need advanced programming skills to make them function. Only use these if your a researcher who has already had programming experience within the desired programming language. You can find applications, which use python, java, php or other programming languages. **Most of these tools cannot be supported by the SMO.** 
 
 [**7. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
 
