@@ -31,7 +31,7 @@ Instamancer can search by hashtag, user or even post (All by ID or actual tag)!
 
 Instamancer has the ability to collect posts by hashtag, user or post. Also it fetches all userdata (see bellow) while doing so. If the post/picture has a location, also this will be fetched and sorted by ZIP code and more. 
 
-Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or data  can be fetched during the scraping process. 
+Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or the data can be fetched during the scraping process. 
 
 **Features:** 
 * hashtags, users posts and individual posts
