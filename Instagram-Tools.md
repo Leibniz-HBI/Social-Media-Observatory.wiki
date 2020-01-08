@@ -34,18 +34,15 @@ Instamancer has the ability to collect posts by hashtag, user or post. Also it f
 Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or the data can be fetched during the scraping process. 
 
 **Features:** 
-* hashtags, users posts and individual posts
 * Download images, albums and videos
 * Output JSON/CSV
-* users and locations
 * API response validation
-* Stream files to depot 
+* Stream files to a depot 
 
 **Metadata:** 
 * Text, Timestamps, Tagged users, Accessibility captions, Like counts, Comment counts, Images 
 * Videos (URL, View count, Duration)
 * Location (Name, Street, Zip code, City, Region, Country)
-* Sponsored status, Gating information
 * Fact checking information
 <br>
 
