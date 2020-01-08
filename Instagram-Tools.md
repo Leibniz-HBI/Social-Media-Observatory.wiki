@@ -37,18 +37,13 @@ Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamance
 * hashtags, users posts and individual posts
 * Download images, albums and videos
 * Output JSON/CSV
-* Batch scraping
-* Search hashtags
 * users and locations
 * API response validation
 * Stream files to depot 
 
 **Metadata:** 
 * Text, Timestamps, Tagged users, Accessibility captions, Like counts, Comment counts, Images 
-* (Thumbnails, Dimensions, URLs)
 * Videos (URL, View count, Duration)
-* Comments (Timestamp, Text, Like count, User)
-* User (Username, Full name, Profile picture, Profile privacy)
 * Location (Name, Street, Zip code, City, Region, Country)
 * Sponsored status, Gating information
 * Fact checking information
@@ -68,8 +63,6 @@ It collects comments (+ID's), all sorts of userinfo, media of all sorts and geot
 
 **Features:**
 
-* downloads public and private profiles, hashtags, user stories, feeds and saved media,
-* downloads comments, geotags and captions of each post,
 * automatically detects profile name changes and renames the target directory accordingly,
 * allows fine-grained customization of filters and where to store downloaded media,
 * is free open source software written in Python.
@@ -90,13 +83,10 @@ The scraper collects a variety of data as in: Tags, user-info, media of all sort
 
 **Features:**
 
-* User Info
-* Media
 * Basic Account Information
 * Comments
 * Hashtags
 * location ID
-* Search by Location/User
 <br>
 
 [**4. Instaphyte**](https://github.com/ScriptSmith/instaphyte)
@@ -143,20 +133,17 @@ Since this tool connects to the official API of Instagram, you can search by any
 
 **What can be collected?:**
 
-It can collect all available dat from Instagram. Again only if a official API Key from Instagram is used. 
+It can collect all available data from Instagram. **Again only if a official API Key from Instagram is used.** 
 
 **Features:**
 
 * Multiple feeds, such as user feed, location feed, tag feed, popular feed
 * Post a photo or video to your feed or stories
-* Like/unlike posts
 * Get post comments
-* Post/delete comments
-* Like/unlike comments
 * Follow/unfollow users
 <br>
 
-## Advanced User Librarys: 
+## Advanced Librarys: 
 
 The following Librarys need advanced programming skills to make them function. Only use these if your a researcher who has already had programming experience within the desired programming language. You can find applications, which use python, java, php or other programming languages. **Most of these tools cannot be supported by the SMO.** Although we can provide resources for learning such languages.
 
