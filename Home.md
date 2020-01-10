@@ -2,7 +2,7 @@
 
 This wiki is the central knowledge and documentation base of the SMO. 
 
-Please find the navigation menu on the right.
+Please find the navigation menu on the right or below (depending on your window size/screen resolution).
 
 ## Landing Page
 
