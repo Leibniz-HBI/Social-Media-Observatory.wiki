@@ -33,7 +33,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 * Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or the format of data, that can be fetched during the scraping process. 
 
-**Also Features:**
+**Additional Features:**
 
 * Download images, albums and videos (URL, View count, Duration)
 * Output JSON/CSV
@@ -56,7 +56,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 * It collects comments (+ID's), all sorts of userinfo, media of all sorts and geotags.
 
-**Also Features:**
+**Additional Features:**
 
 * automatically detects profile name changes and renames the target directory accordingly,
 * allows fine-grained customization of filters and where to store downloaded media,
