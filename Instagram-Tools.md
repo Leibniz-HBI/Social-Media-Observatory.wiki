@@ -125,7 +125,7 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 * Get post comments
 <br>
 
-## Advanced Librarys: 
+## Advanced Libraries: 
 
 The following Libraries need advanced knowledge of programming to make these applications  function. Only use these if you are a researcher who has already had programming experience within the desired programming language. You can find applications, which use python, java, php or other programming languages. **Most of these tools cannot be supported by the SMO.** However, we will be able to give you limited assistance in finding resources that could help you understand a programming language. 
 
