@@ -25,25 +25,23 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 **What can be searched for:**
 
-Instamancer can search by hashtag, user or even post (All by ID or actual tag)!
+* Instamancer can search by hashtag, user or even post (All by ID or actual tag)!
 
 **What can be collected:**
 
-Instamancer has the ability to collect posts by hashtag, user or post. Also it fetches all userdata (see bellow) while doing so. If the post/picture has a location, also this will be fetched and sorted by ZIP code and more. 
+* Instamancer has the ability to collect posts by hashtag, user or post. Also it fetches all userdata (see bellow) while doing so. If the post/picture has a location, also this will be fetched and sorted by ZIP code and more. 
 
-Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or the data can be fetched during the scraping process. 
+* Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) that can change the behavior or the format of data, that can be fetched during the scraping process. 
 
-**Features:** 
-* Download images, albums and videos
+**Also Features:**
+
+* Download images, albums and videos (URL, View count, Duration)
 * Output JSON/CSV
 * API response validation
 * Stream files to a depot 
-
-**Metadata:** 
 * Text, Timestamps, Tagged users, Accessibility captions, Like counts, Comment counts, Images 
-* Videos (URL, View count, Duration)
 * Location (Name, Street, Zip code, City, Region, Country)
-* Fact checking information
+
 <br>
 
 [**2. Instaloader**](https://instaloader.github.io/)
@@ -52,13 +50,13 @@ Instamancer has a variety of [plugins](https://github.com/ScriptSmith/instamance
 
 **What can be searched for:**
 
-Has the ability to search by user or hashtag.
+* Has the ability to search by user or hashtag.
 
 **What can be collected:**
 
-It collects comments (+ID's), all sorts of userinfo, media of all sorts and geotags.
+* It collects comments (+ID's), all sorts of userinfo, media of all sorts and geotags.
 
-**Features:**
+**Also Features:**
 
 * automatically detects profile name changes and renames the target directory accordingly,
 * allows fine-grained customization of filters and where to store downloaded media,
@@ -71,19 +69,11 @@ It collects comments (+ID's), all sorts of userinfo, media of all sorts and geot
 
 **What can be searched for:**
 
-Instagram scraper has the ability to search by location, userprofile, comment or even hashtag.
+* Instagram scraper has the ability to search by location, userprofile, comment or even hashtag.
 
 **What can be collected:**
 
-The scraper collects a variety of data as in: Tags, user-info, media of all sorts, location ID's, hashtags and more. 
-
-
-**Features:**
-
-* Basic Account Information
-* Comments
-* Hashtags
-* location ID
+* The scraper collects a variety of data as in: Tags, user-info, media of all sorts, location ID's, hashtags and more. 
 <br>
 
 [**4. Instaphyte**](https://github.com/ScriptSmith/instaphyte)
@@ -93,16 +83,11 @@ The scraper collects a variety of data as in: Tags, user-info, media of all sort
 
 **What can be searched for:**
 
-Has the ability to search by hashtag and username.
+* Has the ability to search by hashtag and username.
 
 **What can be collected:**
 
-Since this scraper is a lightweight version of the Instamancer. is simply downloads the media of a certain hashtag or location. very quick and reliable. 
-
-**Features:** 
-
-* hashtag 
-* location feeds
+* Since this scraper is a lightweight version of the Instamancer. is simply downloads the media of a certain hashtag or location. very quick and reliable. 
 <br>
 
 [**5. Instalooter**](https://github.com/althonos/InstaLooter)
@@ -110,10 +95,12 @@ Since this scraper is a lightweight version of the Instamancer. is simply downlo
 > InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access. It can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
 
 **What can be searched for:**
-Instalooter has the ability to search by user, hashtag or post.
+
+* Instalooter has the ability to search by user, hashtag or post.
 
 **What can be collected:**
-Simple MEDIA ONLY scraper.
+
+* Simple MEDIA ONLY scraper.
 
 A complete documentation on InstaLooter can be found on the [Usage Site](https://instalooter.readthedocs.io/en/latest/usage.html)
 <br>
@@ -124,25 +111,24 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
 ** Please Know that this application needs a API-Key from Instagram. This is not easy to acomplish. If you have one, this tool is very powerful.**
 
-** What can be searched for:**
+**What can be searched for:**
 
-Since this tool connects to the official API of Instagram, you can search by anything. User, post, hashtag and geotags.
+* Since this tool connects to the official API of Instagram, you can search by anything. User, post, hashtag and geotags.
 
 **What can be collected?:**
 
-It can collect all available data from Instagram. **Again only if a official API Key from Instagram is used.** 
+* It can collect all available data from Instagram. **Again only if a official API Key from Instagram is used.
 
 **Features:**
 
 * Multiple feeds, such as user feed, location feed, tag feed, popular feed
-* Post a photo or video to your feed or stories
 * Get post comments
-* Follow/unfollow users
 <br>
 
 ## Advanced Librarys: 
 
-The following Librarys need advanced programming skills to make them function. Only use these if your a researcher who has already had programming experience within the desired programming language. You can find applications, which use python, java, php or other programming languages. **Most of these tools cannot be supported by the SMO.** Although we can provide resources for learning such languages.
+The following Libraries need advanced knowledge of programming to make these applications  function. Only use these if you are a researcher who has already had programming experience within the desired programming language. You can find applications, which use python, java, php or other programming languages. **Most of these tools cannot be supported by the SMO.** However, we will be able to give you limited assistance in finding resources that could help you understand a programming language. 
+
 
 [**7. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
 
