@@ -117,7 +117,7 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 
 **What can be collected?:**
 
-* It can collect all available data from Instagram. **Again only if a official API Key from Instagram is used.
+* It can collect all available data from Instagram. **Only if a official API Key from Instagram is used**.
 
 **Features:**
 
