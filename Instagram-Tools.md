@@ -87,7 +87,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 **What can be collected:**
 
-* Since this scraper is a lightweight version of the Instamancer. is simply downloads the media of a certain hashtag or location. very quick and reliable. 
+* Since this scraper is a lightweight version of the Instamancer. It simply downloads the media of a certain hashtag or location. very quick and reliable. 
 <br>
 
 [**5. Instalooter**](https://github.com/althonos/InstaLooter)
