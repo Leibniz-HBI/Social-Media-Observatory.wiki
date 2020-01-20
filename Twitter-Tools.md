@@ -7,7 +7,7 @@ This list aims to provide a overview of all useful Tools that can be used for re
 ## Overview
 
 ### Useful Scrapers
-![Overview](https://abload.de/img/bildschirmfoto2019-1192k61.png)
+![Overview](https://abload.de/img/bildschirmfoto2020-01dxj79.png)
 
 **Keys**
 * _User Info_: In general, scraping number of Posts, Followers/Followings and Username.
