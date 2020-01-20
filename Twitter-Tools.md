@@ -36,6 +36,23 @@ This list aims to provide a overview of all useful Tools that can be used for re
 * Subs and Followers
 * All sorts of Lists
 
-** Additional Features: **
+** Additional Features:**
 
-Facepager is a very powerful program, which is maintained almost every day. So the features and always being ennhanced. It is very important to check out their [Wiki](https://github.com/strohne/Facepager/wiki) before starting any project. 
+Facepager is a very powerful program, which is maintained almost every day. So the features are always being enhanced. It is very important to check out their [Wiki](https://github.com/strohne/Facepager/wiki) before starting any project. 
+
+[**2. Twitter Archiving Google Sheet (TAGS)**](https://tags.hawksey.info/)
+
+> TAGS is a free Google Sheet template which lets you setup and run automated collection of search results from Twitter.
+
+**What can be Searched for:**
+
+* Tweets (You can also monitor a TAG) 
+
+**What can be collected?**
+
+* Tweets of the last 6-9 days (Limitation by the Twitter API)
+
+[**3. Digital Methods Initiative - Twitter Capture and Analysis Toolset**](https://github.com/digitalmethodsinitiative/dmi-tcat)
+> The Digital Methods Initiative Twitter Capture and Analysis Toolset (DMI-TCAT) allows one to retrieve and collect tweets from Twitter and to analyze them in various ways.
+
+
