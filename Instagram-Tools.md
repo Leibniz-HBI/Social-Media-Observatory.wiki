@@ -87,7 +87,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 * Hashtags
 * Userinfo
-* Media of all sorts
+* Media 
 * Location (by ID)
 
 <br>
@@ -121,7 +121,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 **What can be collected:**
 
-* MEDIA ONLY scraper.
+* Media
 
 A complete documentation on InstaLooter can be found on the [Usage Site](https://instalooter.readthedocs.io/en/latest/usage.html)
 <br>
