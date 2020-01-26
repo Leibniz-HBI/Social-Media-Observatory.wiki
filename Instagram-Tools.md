@@ -101,10 +101,12 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 * By Hashtag
 * Username
+* Location ID
 
 **What can be collected:**
 
-* Media by Hashtag/Location
+* Media 
+* Feeds
 <br>
 
 [**5. Instalooter**](https://github.com/althonos/InstaLooter)
