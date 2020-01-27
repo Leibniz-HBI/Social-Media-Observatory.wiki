@@ -1,12 +1,12 @@
 # Instagram Tool List
 
 
-Welcome to the Instagram Tools. 
+Welcome to the Instagram Tools. 2
 This list aims to provide an overview of useful tools that can be used for research on Instagram. If you face problems or issues with one of the apps within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
 ## Overview
 
 ### Useful Scrapers
-![Overview](https://abload.de/img/bildschirmfoto2020-016rksk.png)
+![Overview](https://abload.de/img/bildschirmfoto2020-01xmj0x.png)
 
 **Keys**
 
