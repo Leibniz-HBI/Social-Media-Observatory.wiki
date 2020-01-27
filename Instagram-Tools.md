@@ -25,7 +25,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 **What can be searched for:**
 
-* by Hashtag
+* Hashtag
 * User
 * Post
 * Location
@@ -34,8 +34,8 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 * Posts by Hashtag/User
 * Hashtags
-* User(s) Info
-* Location (By ZIP)
+* Userinfo
+* Location 
 * Check [plugins](https://github.com/ScriptSmith/instamancer/tree/master/plugins) for more! 
 
 **Additional Features:**
@@ -60,7 +60,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 **What can be collected:**
 
-* Comments (+ ID's)
+* Comments
 * Userinfos
 * Media
 * Location
@@ -88,7 +88,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 * Hashtags
 * Userinfo
 * Media 
-* Location (by ID)
+* Location
 
 <br>
 
@@ -101,7 +101,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 * By Hashtag
 * Username
-* Location ID
+* Location 
 
 **What can be collected:**
 
