@@ -28,7 +28,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 * by Hashtag
 * User
 * Post
-* ID or Tag
+* Location
 
 **What can be collected:**
 
