@@ -6,7 +6,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 ## Overview
 
 ### Useful Scrapers
-![Overview](https://abload.de/img/bildschirmfoto2020-012rjq0.png)
+![Overview](https://abload.de/img/bildschirmfoto2020-016rksk.png)
 
 **Keys**
 
