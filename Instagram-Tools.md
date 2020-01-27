@@ -6,7 +6,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 ## Overview
 
 ### Useful Scrapers
-![Overview](https://abload.de/img/bildschirmfoto2020-01j8jev.png)
+![Overview](https://abload.de/img/bildschirmfoto2020-012rjq0.png)
 
 **Keys**
 
@@ -149,40 +149,3 @@ A complete documentation on InstaLooter can be found on the [Usage Site](https:/
 * Multiple feeds, such as user feed, location feed, tag feed, popular feed
 * Get post comments
 <br>
-
-## Advanced Libraries: 
-
-The following Libraries need advanced knowledge of programming to make these applications  function. Only use these if you are a researcher who has already had programming experience within the desired programming language. You can find applications, which use python, java, php or other programming languages. **Most of these tools cannot be supported by the SMO.** However, we will be able to give you limited assistance in finding resources that could help you understand a programming language. 
-
-
-[**7. PHP Instagram Scraper**](https://github.com/postaddictme/instagram-php-scraper)
-
-> This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support. PHP Skills needed to use this.
-
-**Features:**
-
-* Media
-* Basic Account Information
-* Comments
-* Hashtags
-<br>
-
-[**8. Rinstapkg**](https://github.com/eric88tchong/Rinstapkg)
-
-> This R package connects to the Instagram API to get feed and user information or to perform basic in-app functionalities such as liking, commenting, following and blocking without the need to register for an application.
-
-API based R-Package.  
-<br>
-<br>
-
-[**9. Instagram Java Scraper**](https://github.com/postaddictme/instagram-java-scraper)
-
-> This library is based on the Instagram web version. We develop it because nowadays it is hard to get an approved Instagram application. The purpose is to support every feature that the web desktop and mobile version support.
-Java knowledge needed to use this Module. 
-
-**Features:**
-
-* Media
-* Basic Account Information
-* Comments
-* Hashtags
