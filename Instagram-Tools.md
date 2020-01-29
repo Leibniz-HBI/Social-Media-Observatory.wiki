@@ -106,7 +106,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 **What can be collected:**
 
 * Media 
-* Feeds
+* Posts
 <br>
 
 [**5. Instalooter**](https://github.com/althonos/InstaLooter)
