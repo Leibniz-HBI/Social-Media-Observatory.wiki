@@ -43,7 +43,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 * Download images, albums and videos (URL, View count, Duration)
 * Output JSON/CSV
 * API response validation
-* Stream files to a depot 
+* Stream files to [depot](https://github.com/ScriptSmith/depot) 
 * Text, Timestamps, Tagged users, Accessibility captions, Like counts, Comment counts, Images 
 * Location (Name, Street, Zip code, City, Region, Country)
 
