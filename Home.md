@@ -10,7 +10,7 @@ We plan to create a landing page with a mission statement and a more refined lay
 
 ## [[Data Collection Tools]] and [[Tutorials]]
 
-So far we already have some collections of handy data collection helpers under [[Tools]] and some [[Tutorials]] how to use them.
+So far we already have some collections of handy data collection helpers under [[Data Collection Tools]] and some [[Tutorials]] how to use them.
 
 ## [[Ethics / Legal]]
 
