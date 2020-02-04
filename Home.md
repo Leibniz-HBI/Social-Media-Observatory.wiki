@@ -8,7 +8,7 @@ Please find the navigation menu on the right or below (depending on your window 
 
 We plan to create a landing page with a mission statement and a more refined layout for the contents in here, but to get or contribute to the latest bleeding edge version of everything, [stay awhile and listen](https://www.youtube.com/watch?v=tAVVy_x3Erg).
 
-## [[Tools]] and [[Tutorials]]
+## [[Data Collection Tools]] and [[Tutorials]]
 
 So far we already have some collections of handy data collection helpers under [[Tools]] and some [[Tutorials]] how to use them.
 
