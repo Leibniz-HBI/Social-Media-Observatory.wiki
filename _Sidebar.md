@@ -1,12 +1,17 @@
 # [Home](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki)
 
-# [[Tools]]
+# [[Data Collection Tools]]
 - [[Instagram-Tools]]
 - [[Wikipedia-Tools]]
 - [[Facebook-Tools]]
 - [[Twitter-Tools]]
 - [[General News Scraper]]
 - [[YouTube Tools]]
+
+# [[Analysis Tools]]
+- [[Network Analysis]]
+- [[Content Analysis]]
+- [[Statistics]]
 
 # [[Tutorials]]
 - [[How to set up DMI-TCAT on a virtual machine]]
@@ -16,3 +21,8 @@
 # [[Ethics / Legal]]
 
 # [[Knowledge Base & Case Studies]]
+
+# [[Datasets]]
+- [[Open Access]]
+- [[Access on Request]]
+
