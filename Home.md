@@ -30,4 +30,4 @@ Any questions? Raise an [Issue](https://github.com/Leibniz-HBI/Social-Media-Obse
 
 ## Code of Conduct
 
-By contributing to this repository (this includes use of the issue tracker) you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+By contributing to this Wiki (this includes use of the issue tracker) you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
