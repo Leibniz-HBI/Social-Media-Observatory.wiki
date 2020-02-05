@@ -84,7 +84,7 @@ instagram photos and videos. Use responsibly.
 [**6. Instagram Private API**](https://github.com/ping/instagram_private_api)
 
 > A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode.
-** Please note, that this application needs a API-Key from Instagram. This is not easy to acomplish. If you have one, this tool is very powerful.**
+**Please note, that this application needs a API-Key from Instagram. This is not easy to acomplish. If you have one, this tool is very powerful.**
 
 **Known Issues and Limitations:**
 * The Instagram Private API only functions with a [Business API from Instagram](https://www.instagram.com/developer/). This is very hard to get as a simple researcher. Therefore this aplication is at the end of our list. 
@@ -92,6 +92,5 @@ instagram photos and videos. Use responsibly.
 **Noteable Features:**
 * If you have a API Key from Instagram, your restrictions are very limited towards what you can scrape and how fast. You can check the requirement and how to request one right here on the [developers page from Instagram](https://www.instagram.com/developer/)
 
-[Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)
+[Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)<br>
 [GitHub and Download](https://github.com/ping/instagram_private_api)
-<br>
