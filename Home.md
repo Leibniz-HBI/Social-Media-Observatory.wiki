@@ -27,3 +27,7 @@ Yay! Here you will find instructions how to add or edit pages:
 [[How to use and maintain the wiki]]
 
 Any questions? Raise an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues)! :)
+
+## Code of Conduct
+
+By contributing to this repository (this includes use of the issue tracker) you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
