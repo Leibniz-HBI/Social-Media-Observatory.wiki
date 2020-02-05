@@ -91,4 +91,7 @@ instagram photos and videos. Use responsibly.
 
 **Noteable Features:**
 * If you have a API Key from Instagram, your restrictions are very limited towards what you can scrape and how fast. You can check the requirement and how to request one right here on the [developers page from Instagram](https://www.instagram.com/developer/)
+
+[Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)
+[GitHub and Download](https://github.com/ping/instagram_private_api)
 <br>
