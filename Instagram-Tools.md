@@ -94,3 +94,5 @@ instagram photos and videos. Use responsibly.
 
 [Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)<br>
 [GitHub and Download](https://github.com/ping/instagram_private_api)
+
+# Other usefull Instagram Tools
