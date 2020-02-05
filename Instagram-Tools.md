@@ -8,7 +8,7 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 The following tools all have the ability to search for a certain Username, Hashtag, Location or Post and collect the connected data from your search query. All tools download the connected Media, Comments and related Hashtags. The List below is prioritized by the Tools we would recommend the most to the one we would recommend the least. 
 
-All following Instragram Tools are so called Scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Use](https://help.instagram.com/581066165581870) from Instagram. Ensure to inform yourself about and to follow data protection laws and other ethical guidelines that apply to your research before starting your data collection.
+All following Instragram Tools are so called Scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Use](https://help.instagram.com/581066165581870) from Instagram. Despite being public, Instagram data can be very personal. Ensure to inform yourself about and to follow data protection laws and other ethical guidelines that apply to your research before starting your data collection.
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-02hljxy.png)
