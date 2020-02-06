@@ -6,9 +6,9 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 ## Overview
 
-The following tools all have the ability to search for a certain Username, Hashtag, Location or Post and collect the connected data from your search query. All tools download the connected Media, Comments and related Hashtags. The List below is prioritized by the Tools we would recommend the most to the one we would recommend the least. 
+The following tools all have the ability to search for a certain username, hashtag, location or post and collect the connected data from your search query. All tools download the connected media, comments and related hashtags. The list below is prioritized by the tools we would recommend the most to the one we would recommend the least. 
 
-All following Instragram Tools are so called Scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Use](https://help.instagram.com/581066165581870) from Instagram. Despite being public, Instagram data can be very personal. Ensure to inform yourself about and to follow data protection laws and other ethical guidelines that apply to your research *before* starting your data collection.
+All following Instragram tools are so called scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Use](https://help.instagram.com/581066165581870) from Instagram. Despite being public, Instagram data can be very personal. Ensure to inform yourself about and to follow data protection laws and other ethical guidelines that apply to your research *before* starting your data collection.
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-02hljxy.png)
@@ -20,7 +20,7 @@ All following Instragram Tools are so called Scrapers, which work without an off
 * _Followers/Followings_: Allows you to download a list of all followers/followings from one or more accounts. 
 * _Login Module_: The scraper can log you into an account. 
 * _Posts_ and _Hashtags_: In general the function to scrape posts and seek posts for a certain hashtag. 
-* _MetaData_: Includes all data other than the actual posts, user-info, media or followers. This includes location and user-ID, which is crucial to maintain a Database.
+* _MetaData_: Includes all data other than the actual posts, user-info, media or followers. This includes location and user-ID, which is crucial to maintain a database.
 
 ## Description
 
@@ -61,7 +61,7 @@ instagram photos and videos. Use responsibly.
 
 **Notable Features:**
 
-* Simple Media Scraper. It will download the MetadataYou can scrape media by searching a Hashtag, Location or username. 
+* Simple Media Scraper. It will download the metadata You can scrape media by searching a hashtag, location or username. 
 
 **Installation via:** pip 
 
@@ -73,7 +73,7 @@ instagram photos and videos. Use responsibly.
 > Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to the Instamancer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations. For a more powerful scraper [Instamancer](https://adamsm.com/instamancer/) is recommended.
 
 **Known Issues and Limitations**
-* You can only search by Hashtag and Location.
+* You can only search by hashtag and location.
 
 **Installation via:** pip or git
 
@@ -95,7 +95,7 @@ instagram photos and videos. Use responsibly.
 **Please note, that this application needs a API-Key from Instagram. This is not easy to accomplish. If you have one, this tool is very powerful.**
 
 **Known Issues and Limitations:**
-* The Instagram Private API only functions with a [Business API from Instagram](https://www.instagram.com/developer/). This is very hard to get as a simple researcher. Therefore this application is at the end of our list. 
+* The Instagram Private API only functions with a [Business API from Instagram](https://www.instagram.com/developer/). This is very hard to get, as a simple researcher. Therefore this application is at the end of our list. 
 
 **Notable Features:**
 * If you have a API Key from Instagram, your restrictions are very limited towards what you can scrape and how fast. You can check the requirement and how to request one right here on the [developers page from Instagram](https://www.instagram.com/developer/)
