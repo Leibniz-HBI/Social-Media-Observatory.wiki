@@ -1,13 +1,17 @@
 # Twitter Tool List
 
 
-Welcome to the Twitter tools. 
-This list aims to provide a overview of all useful Tools that can be used for research on Twitter. If you face problems or issues with one of the apps within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
+Welcome to the Twitter Tools.
+This list aims to provide an overview of useful tools that can be used for research on Twitter. If you face problems or issues with one of the applications within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
 
 ## Overview
 
+The following tools all have the ability to search for a certain username, hashtag, location or post and collect the connected data from your search query. All tools download the connected media, comments and related hashtags. The list below is prioritized by the tools we would recommend the most to the one we would recommend the least. 
+
+Most following Twitter tools are so called scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Service](https://twitter.com/en/tos) from Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly and to follow data protection laws and other ethical guidelines that apply to your research *before* starting your data collection.
+
 ### Useful Scrapers
-![Overview](https://abload.de/img/bildschirmfoto2020-01dxj79.png)
+![Overview](https://abload.de/img/bildschirmfoto2020-02hljxy.png)
 
 **Keys**
 * _User Info_: In general, scraping number of Posts, Followers/Followings and Username.
@@ -16,43 +20,33 @@ This list aims to provide a overview of all useful Tools that can be used for re
 * _Login Module_: The scraper can log you into an account. 
 * _Posts_ and _Hashtags_: In general the function to scrape posts and seek posts for a certain hashtag. 
 * _MetaData_: Includes all data other than the actual Posts, User Info, Media or Followers. This includes Location and User-ID, which is crucial to maintain a DB.
-* _(Rest/Stream)API Based_: Determents if the svcraper uses the official Twitter-API.
+* _API Based_: Determents if the scraper uses the official Twitter-API.
 * _Scheduled Data collection_: Allows you to plan and update data sets during a certain amount of time. 
 
 
-[**1. Facepager**](https://github.com/strohne/Facepager)
+### [1. Facepager](https://github.com/strohne/Facepager)
 > Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. This app has a Graphic Unit Interface, which makes it extremly easy to use. Official API from Twitter is needed.
 
-**What can be Searched for:**
+**Notable Features:**
 
-* Users
-* Locations 
-* Tweets
+* Program with a Grafic Unit Interface (GUI) making the use easy for unexperienced users.
+* works with API only and is limited to the Twitter API limitations
 
-**What can be collected?**
+**Installation via:** Simple download the executionable for the Operation System you are using.
 
-* User Info
-* Comments
-* Subs and Followers
-* All sorts of Lists
+[Documentation and Usage](https://github.com/strohne/Facepager/wiki)<br>
+[Github](https://github.com/strohne/Facepager) and [Download](https://github.com/strohne/Facepager/releases)
 
-** Additional Features:**
+### [TwitterScraper](https://github.com/taspinar/twitterscraper)
 
-Facepager is a very powerful program, which is maintained almost every day. So the features are always being enhanced. It is very important to check out their [Wiki](https://github.com/strohne/Facepager/wiki) before starting any project. 
+> A simple script to scrape for Tweets using the Python package requests to retrieve the content and Beautifulsoup4 to parse the retrieved content.
 
-[**2. Twitter Archiving Google Sheet (TAGS)**](https://tags.hawksey.info/)
+**Notable Features:**
 
-> TAGS is a free Google Sheet template which lets you setup and run automated collection of search results from Twitter.
+* Ability to scrape retweets
+* Works without an API key, therefore no limitations through Twitter
 
-**What can be Searched for:**
+[Documentation and Usage](https://github.com/taspinar/twitterscraper)<br>
+[Github](https://github.com/taspinar/twitterscraper) and [Download](https://github.com/taspinar/twitterscraper)
 
-* Tweets (You can also monitor a TAG) 
-
-**What can be collected?**
-
-* Tweets of the last 6-9 days (Limitation by the Twitter API)
-
-[**3. Digital Methods Initiative - Twitter Capture and Analysis Toolset**](https://github.com/digitalmethodsinitiative/dmi-tcat)
-> The Digital Methods Initiative Twitter Capture and Analysis Toolset (DMI-TCAT) allows one to retrieve and collect tweets from Twitter and to analyze them in various ways.
-
-
+**Installation Through:** Pip
