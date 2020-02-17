@@ -11,7 +11,7 @@ The following tools all have the ability to search for a certain username, hasht
 Most following Twitter tools are so called scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Service](https://twitter.com/en/tos) from Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly and to follow data protection laws and other ethical guidelines that apply to your research *before* starting your data collection.
 
 ### Useful Scrapers
-![Overview](https://abload.de/img/bildschirmfoto2020-02hljxy.png)
+![Overview](https://abload.de/img/bildschirmfoto2020-02wykyw.png)
 
 **Keys**
 * _User Info_: In general, scraping number of Posts, Followers/Followings and Username.
@@ -50,3 +50,5 @@ Most following Twitter tools are so called scrapers, which work without an offic
 [Github](https://github.com/taspinar/twitterscraper) and [Download](https://github.com/taspinar/twitterscraper)
 
 **Installation Through:** Pip
+
+### [Twint](https://github.com/twintproject/twint)
