@@ -2,13 +2,13 @@
 
 
 Welcome to the Instagram Tools.
-This list aims to provide an overview of useful tools that can be used for research on Instagram. If you face problems or issues with one of the applications within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
+This list provides an overview of useful tools that can be used for research on Instagram. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
 
 ## Overview
 
-The following tools all have the ability to search for a certain username, hashtag, location or post and collect the connected data from your search query. All tools download the connected media, comments and related hashtags. The list below is prioritized by the tools we would recommend the most to the one we would recommend the least. 
+All of the following tools have the ability to search for a certain username, hashtag, location or post and collect associated data from Instagram. All tools download the associated media (i.e. pictures and videos), comments and related hashtags. The list below is sorted by in an opinionated way in the order of what we would recommend first.
 
-Most of the following Instragram tools are so called scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Use](https://help.instagram.com/581066165581870) from Instagram. Despite being public, Instagram data can be very personal. Ensure to inform yourself thoroughly and to follow data protection laws and other ethical guidelines that apply to your research *before* starting your data collection.
+Most of these Instragram tools are so called scrapers that work without an official API Key. Please be aware that the use of these tools, might violate the [Terms of Use](https://help.instagram.com/581066165581870) of Instagram. Despite being public Instagram data can be very personal. Ensure to inform yourself thoroughly in order to follow data protection laws and other ethical guidelines that apply to your research **before** starting your data collection.
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-02hljxy.png)
@@ -30,10 +30,11 @@ Most of the following Instragram tools are so called scrapers, which work withou
 
 **Notable Features:**
 
-* Stream files to a [depot](https://github.com/ScriptSmith/depot)  
-* creates timestamps, collects Tagged users
+* Stream files to [depot](https://github.com/ScriptSmith/depot)  
+* creates timestamps (time of collection)
+* can collect users tagged in a post
 
-**Installation via:** npm, npx and git
+**Installation via:** npm, npx
 
 [Documentation and Usage](https://adamsm.com/instamancer/)<br>
 [Github and Download](https://github.com/ScriptSmith/instamancer)
@@ -48,7 +49,7 @@ Most of the following Instragram tools are so called scrapers, which work withou
 * automatically detects profile name changes and renames the target directory accordingly
 * allows fine-grained customization of filters and where to store downloaded media
 
-**Installation via:** pip3
+**Installation via:** pip
 
 [Documentation and Usage](https://instaloader.github.io/)<br>
 [Github and Download](https://github.com/instaloader/instaloader)
@@ -61,12 +62,11 @@ instagram photos and videos. Use responsibly.
 
 **Notable Features:**
 
-* Simple Media Scraper. Youou can scrape media by searching a hashtag, location or username. It will download the metadata alongside. 
+* Simple Media Scraper. You can scrape media by searching a hashtag, location or username. It will download the metadata alongside. 
 
 **Installation via:** pip 
 
-[Documentation and Usage](https://github.com/rarcega/instagram-scraper)<br>
-[Github and Download](https://github.com/rarcega/instagram-scraper)
+[Documentation and Usage, Github and Download](https://github.com/rarcega/instagram-scraper)
 
 ### [4. Instaphyte](https://github.com/ScriptSmith/instaphyte)
 
@@ -75,7 +75,7 @@ instagram photos and videos. Use responsibly.
 **Known Issues and Limitations**
 * You can only search by hashtag and location.
 
-**Installation via:** pip or git
+**Installation via:** pip
 
 [Documentation and Usage, Github and Download](https://github.com/ScriptSmith/instaphyte)
 <br>
@@ -95,10 +95,10 @@ instagram photos and videos. Use responsibly.
 **Please note, that this application needs a API-Key from Instagram. This is not easy to accomplish. If you have one, this tool is very powerful.**
 
 **Known Issues and Limitations:**
-* The Instagram Private API only functions with a [Business API from Instagram](https://www.instagram.com/developer/). This is very hard to get, as a simple researcher. Therefore this application is at the end of our list. 
+* The Instagram Private API only functions with [Business API access to Instagram](https://www.instagram.com/developer/), that is unlikely to be granted to academic researchers.
 
 **Notable Features:**
-* If you have a API Key from Instagram, your restrictions are very limited towards what you can scrape and how fast. You can check the requirement and how to request one right here on the [developers page from Instagram](https://www.instagram.com/developer/)
+* If you have a API Key from Instagram, you have only few restrictions regarding what and how much you can scrape. You can check the requirements and how to request one on the [Instagram developers page](https://www.instagram.com/developer/)
 
 **Installation via:** pip
 
