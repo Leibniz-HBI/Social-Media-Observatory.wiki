@@ -61,7 +61,7 @@ instagram photos and videos. Use responsibly.
 
 **Notable Features:**
 
-* Simple Media Scraper. It will download the metadata You can scrape media by searching a hashtag, location or username. 
+* Simple Media Scraper. Youou can scrape media by searching a hashtag, location or username. It will download the metadata alongside. 
 
 **Installation via:** pip 
 
