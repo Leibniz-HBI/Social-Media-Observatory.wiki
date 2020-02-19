@@ -51,10 +51,10 @@ Most following Twitter tools are so called scrapers, which work without an offic
 * Ability to scrape retweets
 * Works without an API key, therefore no limitations through Twitter
 
+**Installation Through:** Pip
+
 [Documentation and Usage](https://github.com/taspinar/twitterscraper)<br>
 [Github](https://github.com/taspinar/twitterscraper) and [Download](https://github.com/taspinar/twitterscraper)
-
-**Installation Through:** Pip
 
 ### [Twint](https://github.com/twintproject/twint)
 
@@ -63,9 +63,13 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Notable Features:**
 
-* Can fetch more than 3200 Tweets, since it doesnt require a Twitter API.
+* Can fetch more than 3200 Tweets, since it doesnt require an API access.
 * Can be used completely anonymously without a API or even an Twitter account
 * Built-In graphics analysis tool. 
 
+**Installation Through:** pip3
+
 [Documentation and Usage](https://github.com/twintproject/twint/wiki)<br>
+[Download and Installation](https://github.com/twintproject/twint)<br>
 [Tutorial by Null-Byte](https://null-byte.wonderhowto.com/how-to/mine-twitter-for-targeted-information-with-twint-0193853/)
+
