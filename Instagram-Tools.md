@@ -15,8 +15,9 @@ Most of these Instagram tools are so called scrapers that work without an offici
 
 **Keys**
 
-* _-_: The scraper will only partially pull the Data but not fully.
+* _-_: The scraper will only partially pull the Data but not fully.<br>
 *_x_: The scraper has the option to download 
+*_√_: The scraper is able to fetch the described data
 
 * _User Info_: In general, scraping number of posts, number of followers/followings, username and description. 
 * _Media_: Feature includes the scraping of videos and pictures. 
@@ -109,4 +110,3 @@ instagram photos and videos. Use responsibly.
 [Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)<br>
 [Download and Installation Instructions](https://github.com/ping/instagram_private_api)
 
-# Other useful Instagram Tools
