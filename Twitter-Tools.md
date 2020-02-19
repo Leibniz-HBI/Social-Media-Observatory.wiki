@@ -14,6 +14,11 @@ Most following Twitter tools are so called scrapers, which work without an offic
 ![Overview](https://abload.de/img/bildschirmfoto2020-02wykyw.png)
 
 **Keys**
+
+* _-_: The scraper will only partially pull the Data but not fully.<br>
+* _x_: The scraper is not able to fetch the described data <br>
+* _√_: The scraper is able to fetch the described data
+
 * _User Info_: In general, scraping number of Posts, Followers/Followings and Username.
 * _Media_: Feature includes the scraping of videos and pictures. 
 * _Followers/Followings_: Allows you to download a list of all Followers/Followings from one or more accounts. 
