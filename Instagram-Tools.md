@@ -15,12 +15,16 @@ Most of these Instagram tools are so called scrapers that work without an offici
 
 **Keys**
 
-* _User Info_: In general, scraping number of posts, followers/followings and username. 
+* _-_: The scraper will only partially pull the Data but not fully.
+*_x_: The scraper has the option to download 
+
+* _User Info_: In general, scraping number of posts, number of followers/followings, username and description. 
 * _Media_: Feature includes the scraping of videos and pictures. 
 * _Followers/Followings_: Allows you to download a list of all followers/followings from one or more accounts. 
 * _Login Module_: The scraper can log you into an account. 
 * _Posts_ and _Hashtags_: In general the function to scrape posts and seek posts for a certain hashtag. 
 * _MetaData_: Includes all data other than the actual posts, user-info, media or followers. This includes location and user-ID, which is crucial to maintain a database.
+
 
 ## Description
 
@@ -37,7 +41,7 @@ Most of these Instagram tools are so called scrapers that work without an offici
 **Installation via:** npm, npx
 
 [Documentation and Usage](https://adamsm.com/instamancer/)<br>
-[Github and Download](https://github.com/ScriptSmith/instamancer)
+[Download and Installation Instructions](https://github.com/ScriptSmith/instamancer)
 
 
 ### [2. Instaloader](https://instaloader.github.io/)<br>
@@ -52,7 +56,7 @@ Most of these Instagram tools are so called scrapers that work without an offici
 **Installation via:** pip
 
 [Documentation and Usage](https://instaloader.github.io/)<br>
-[Github and Download](https://github.com/instaloader/instaloader)
+[Download and Installation Instructions](https://github.com/instaloader/instaloader)
 <br>
 
 ### [3. Instagram Scraper](https://github.com/rarcega/instagram-scraper)<br>
@@ -66,7 +70,7 @@ instagram photos and videos. Use responsibly.
 
 **Installation via:** pip 
 
-[Documentation and Usage, Github and Download](https://github.com/rarcega/instagram-scraper)
+[Documentation and Usage, Download and Installation Instructions](https://github.com/rarcega/instagram-scraper)
 
 ### [4. Instaphyte](https://github.com/ScriptSmith/instaphyte)
 
@@ -77,7 +81,7 @@ instagram photos and videos. Use responsibly.
 
 **Installation via:** pip
 
-[Documentation and Usage, Github and Download](https://github.com/ScriptSmith/instaphyte)
+[Documentation and Usage, Download and Installation Instructions](https://github.com/ScriptSmith/instaphyte)
 <br>
 
 ### [5. Instalooter](https://github.com/althonos/InstaLooter)
@@ -85,7 +89,7 @@ instagram photos and videos. Use responsibly.
 > InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access. It can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
 
 [Documentation and Usage](https://instalooter.readthedocs.io/en/latest/usage.html)<br>
-[Github and Download](https://github.com/althonos/InstaLooter)
+[Download and Installation Instructions](https://github.com/althonos/InstaLooter)
 
 **Installation via:** pip
 
@@ -95,7 +99,7 @@ instagram photos and videos. Use responsibly.
 **Please note, that this application needs a API-Key from Instagram. This is not easy to accomplish. If you have one, this tool is very powerful.**
 
 **Known Issues and Limitations:**
-* The Instagram Private API only functions with [Business API access to Instagram](https://www.instagram.com/developer/), that is unlikely to be granted to academic researchers.
+* The Instagram Private API only functions with [Business API access to Instagram](https://www.instagram.com/developer/), that is unlikely to be granted to academic researchers. 
 
 **Notable Features:**
 * If you have a API Key from Instagram, you have only few restrictions regarding what and how much you can scrape. You can check the requirements and how to request one on the [Instagram developers page](https://www.instagram.com/developer/)
@@ -103,6 +107,6 @@ instagram photos and videos. Use responsibly.
 **Installation via:** pip
 
 [Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)<br>
-[GitHub and Download](https://github.com/ping/instagram_private_api)
+[Download and Installation Instructions](https://github.com/ping/instagram_private_api)
 
 # Other useful Instagram Tools
