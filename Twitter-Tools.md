@@ -29,7 +29,7 @@ Most following Twitter tools are so called scrapers, which work without an offic
 
 **Notable Features:**
 
-* Program with a Grafic Unit Interface (GUI) making the use easy for unexperienced users.
+* Program with a Grafic User Interface (GUI) making the use easy for unexperienced users.
 * works with API only and is limited to the Twitter API limitations
 
 **Installation via:** Simple download the executionable for the Operation System you are using.
@@ -58,5 +58,9 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Notable Features:**
 
-* Works without API nor Browser simulation, which makes it very fluent to run 
-* Can be used completely anonymously without a API or even an Twitter Account
+* Can fetch more than 3200 Tweets, since it doesnt require a Twitter API.
+* Can be used completely anonymously without a API or even an Twitter account
+* Built-In graphics analysis tool. 
+
+[Documentation and Usage](https://github.com/twintproject/twint/wiki)<br>
+[Tutorial by Null-Byte](https://null-byte.wonderhowto.com/how-to/mine-twitter-for-targeted-information-with-twint-0193853/)
