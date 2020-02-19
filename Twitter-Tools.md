@@ -40,9 +40,9 @@ Most following Twitter tools are so called scrapers, which work without an offic
 **Installation via:** Simple download the executionable for the Operation System you are using.
 
 [Documentation and Usage](https://github.com/strohne/Facepager/wiki)<br>
-[Github](https://github.com/strohne/Facepager) and [Download](https://github.com/strohne/Facepager/releases)
+[Instructions](https://github.com/strohne/Facepager) and [Download](https://github.com/strohne/Facepager/releases)
 
-### [TwitterScraper](https://github.com/taspinar/twitterscraper)
+### [2. TwitterScraper](https://github.com/taspinar/twitterscraper)
 
 > A simple script to scrape for Tweets using the Python package requests to retrieve the content and Beautifulsoup4 to parse the retrieved content.
 
@@ -54,9 +54,9 @@ Most following Twitter tools are so called scrapers, which work without an offic
 **Installation Through:** Pip
 
 [Documentation and Usage](https://github.com/taspinar/twitterscraper)<br>
-[Github](https://github.com/taspinar/twitterscraper) and [Download](https://github.com/taspinar/twitterscraper)
+[Download and Installation Instructions](https://github.com/taspinar/twitterscraper)
 
-### [Twint](https://github.com/twintproject/twint)
+### [3. Twint](https://github.com/twintproject/twint)
 
 > Twint is an advanced Twitter scraping tool written in Python that allows for scraping Tweets from Twitter profiles without using Twitter's API.
 Twint utilizes Twitter's search operators to let you scrape Tweets from specific users, scrape Tweets relating to certain topics, hashtags & trends, or sort out sensitive information from Tweets like e-mail and phone numbers. I find this very useful, and you can get really creative with it too.
@@ -70,6 +70,17 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 **Installation Through:** pip3
 
 [Documentation and Usage](https://github.com/twintproject/twint/wiki)<br>
-[Download and Installation](https://github.com/twintproject/twint)<br>
+[Download and Installation Instructions](https://github.com/twintproject/twint)<br>
 [Tutorial by Null-Byte](https://null-byte.wonderhowto.com/how-to/mine-twitter-for-targeted-information-with-twint-0193853/)
 
+### [4. Twarc](https://github.com/DocNow/twarc)
+
+> twarc is a command line tool and Python library for archiving Twitter JSON data. Each tweet is represented as a JSON object that is exactly what was returned from the Twitter API. Tweets are stored as line-oriented JSON. Twarc will handle Twitter API's rate limits for you. In addition to letting you collect tweets Twarc can also help you collect users, trends and hydrate tweet ids.
+
+**Noteable Features:**
+
+* Limits all API limitations by itself
+* Developed for the [DocNow](https://www.docnow.io/) project
+
+[Documentation and Usage](https://github.com/DocNow/twarc)<br>
+[Download and Installation Instructions](https://github.com/twintproject/twint)<br>
