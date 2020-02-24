@@ -94,7 +94,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * Build in visualisation possibilities
 * cannot be used with Facebook do to its API changes back in 2018
 
-[Documentation and Usage](http://vosonlab.net/teaching-training)
+[Documentation and Usage](http://vosonlab.net/teaching-training)<br>
 [Download and Installation Instructions](https://vosonlab.github.io/vosonSML/articles/Intro-to-vosonSML.html)
 
 ### [6. TAGS ](tags.hawksey.info) 
@@ -106,7 +106,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * easy to use, without command line
 * very limited information you can scrape
 
-[Documentation and Usage](https://tags.hawksey.info/forums/)
+[Documentation and Usage](https://tags.hawksey.info/forums/)<br>
 [Download and Installation Instructions](https://tags.hawksey.info/get-tags/)
 
 ### [7. SMO-TMAS](https://github.com/Leibniz-HBI/SMO-TMAS)
