@@ -10,7 +10,7 @@ The following tools all have the ability to search for a certain username, hasht
 Most of these Twitter tools are so called scrapers that work without an official API Key. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) of Twitter. Despite being public Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection
 
 ### Useful Scrapers
-![Overview](https://abload.de/img/bildschirmfoto2020-02wykyw.png)
+![Overview](https://abload.de/img/bildschirmfoto2020-024bkn4.png)
 
 **Keys**
 
