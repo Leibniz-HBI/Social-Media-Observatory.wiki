@@ -84,3 +84,37 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 [Documentation and Usage](https://github.com/DocNow/twarc)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
+
+### [5. vosonSML](http://vosonlab.net/SocialMediaLab)
+
+> vosonSML is an R package that provides a suite of tools for collecting and constructing networks from social media data. It provides easy-to-use functions for collecting data across popular platforms (Twitter, YouTube and Reddit) and generating different types of networks for analysis.
+
+**Noteable Features:**
+
+* extremly powerful package for R, that can scrape nearly any social network.
+* Build in visualisation possibilities
+* cannot be used with Facebook do to its API changes back in 2018
+
+[Documentation and Usage](http://vosonlab.net/teaching-training)
+[Download and Installation Instructions](https://vosonlab.github.io/vosonSML/articles/Intro-to-vosonSML.html)
+
+### [6. TAGS ](tags.hawksey.info) 
+
+> TAGS is a free Google Sheet template which lets you setup and run automated collection of search results from Twitter.
+
+**Noteable Features:** 
+
+* easy to use, without command line
+* very limited information you can scrape
+
+[Documentation and Usage](https://tags.hawksey.info/forums/)
+[Download and Installation Instructions](https://tags.hawksey.info/get-tags/)
+
+### [7. SMO-TMAS](https://github.com/Leibniz-HBI/SMO-TMAS)
+
+> SMO-TMAS allows users to pull tweets of specified Twitter handles and tweets containing specified keywords by querying Twitter's REST API GET search/tweets endpoint and statuses/user_timeline endpoint as well as Twitter's STREAM API. The collected tweets can be downloaded as .csv file and SMO-TMAS also provides data analysis components that can be used to analyze and visualize the collected data right away.
+
+**Noteable Features:**
+
+* Only for small datasets
+* Does pull data and can 
