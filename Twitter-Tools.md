@@ -6,9 +6,8 @@ This list aims to provide an overview of useful tools that can be used for resea
 
 ## Overview
 
-The following tools all have the ability to search for a certain username, hashtag, location or post and collect the connected data from your search query. All tools download the connected media, comments and related hashtags. The list below is prioritized by the tools we would recommend the most to the one we would recommend the least. 
-
-Most following Twitter tools are so called scrapers, which work without an official API Key. Please be aware that with the use of these Tools, you might violate the [Terms of Service](https://twitter.com/en/tos) from Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly and to follow data protection laws and other ethical guidelines that apply to your research *before* starting your data collection.
+The following tools all have the ability to search for a certain username, hashtag, location or post and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos), comments and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
+Most of these Twitter tools are so called scrapers that work without an official API Key. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) of Twitter. Despite being public Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-02wykyw.png)
