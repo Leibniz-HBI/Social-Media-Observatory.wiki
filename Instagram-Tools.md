@@ -110,3 +110,7 @@ instagram photos and videos. Use responsibly.
 [Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)<br>
 [Download and Installation Instructions](https://github.com/ping/instagram_private_api)
 
+#
+
+Since we didnt add every application to our list due to the complexity or maintainability of the application. If you still feel like you need more resources, check out our [Google Doc!](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing)
+
