@@ -1,13 +1,14 @@
 # Twitter Tool List
 
 
-Welcome to the Twitter Tools.
-This list aims to provide an overview of useful tools that can be used for research on Twitter. If you face problems or issues with one of the applications within the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues) on our repo. It helps us to maintain this list. 
+Welcome to the Instagram Tools.
+This list provides an overview of useful tools that can be used for research on Instagram. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
 
 ## Overview
 
-The following tools all have the ability to search for a certain username, hashtag, location or post and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos), comments and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
-Most of these Twitter tools are so called scrapers that work without an official API Key. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) of Twitter. Despite being public Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection
+All of the following tools all have the ability to search for a certain username, hashtag, location or post and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos), comments and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
+
+Most of these Twitter tools are so called scrapers that work without an official API Key. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) of Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-024bkn4.png)
@@ -33,10 +34,10 @@ Most of these Twitter tools are so called scrapers that work without an official
 
 **Notable Features:**
 
-* Program with a Grafic User Interface (GUI) making the use easy for unexperienced users.
-* works with API only and is limited to the Twitter API limitations
+* Program with a Grafic User Interface (GUI) making it easy to use unexperienced users.
+* works with API **only** and is limited to the Twitter API limitations
 
-**Installation via:** Simple download the executionable for the Operation System you are using.
+**Installation via:** The application is avelable for Windows, Linux and MacOS
 
 [Documentation and Usage](https://github.com/strohne/Facepager/wiki)<br>
 [Instructions](https://github.com/strohne/Facepager) and [Download](https://github.com/strohne/Facepager/releases)
