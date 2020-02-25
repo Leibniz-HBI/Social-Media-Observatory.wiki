@@ -48,7 +48,6 @@ Most of these Twitter tools are so called scrapers that work without an official
 
 **Notable Features:**
 
-* Ability to scrape retweets
 * Works without an API key, therefore no limitations through Twitter
 
 **Installation Through:** Pip
@@ -63,7 +62,6 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Notable Features:**
 
-* Can fetch more than 3200 Tweets, since it doesnt require an API access.
 * Can be used completely anonymously without a API or even an Twitter account
 * Built-In graphics analysis tool. 
 
@@ -80,7 +78,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 **Noteable Features:**
 
 * Limits all API limitations by itself
-* Developed for the [DocNow](https://www.docnow.io/) project
+* Part of the [DocNow](https://www.docnow.io/) project
 
 [Documentation and Usage](https://github.com/DocNow/twarc)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
@@ -91,8 +89,8 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Noteable Features:**
 
-* extremly powerful package for R, that can scrape nearly any social network.
-* Build in visualisation possibilities
+* powerful package for R, that can scrape nearly any social network
+* Build-In graphics analysis tool
 * cannot be used with Facebook do to its API changes back in 2018
 
 [Documentation and Usage](http://vosonlab.net/teaching-training)<br>
@@ -118,3 +116,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * Only for small datasets
 * Does pull data and can 
+
+#
+
+Since we did not add every application to our list due to the complexity or maintainability of the application, you can still check out our [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that we do not support. 
