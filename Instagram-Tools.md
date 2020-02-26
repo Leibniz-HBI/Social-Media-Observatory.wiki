@@ -112,5 +112,5 @@ instagram photos and videos. Use responsibly.
 
 #
 
-Since we did not add every application to our list due to the complexity or maintainability of the application, you can still check out our [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that we do not support. 
+There are even more tools out there and we keep gathering more. You can check out out  [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that you wont find in this list.
 
