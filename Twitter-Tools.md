@@ -1,14 +1,16 @@
 # Twitter Tool List
 
 
-Welcome to the Instagram Tools.
-This list provides an overview of useful tools that can be used for research on Instagram. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
+Welcome to the Twitter Tools.
+This list provides an overview of useful tools that can be used for research on Twitter. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
 
 ## Overview
 
-All of the following tools all have the ability to search for a certain username, hashtag, location or post and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos), comments and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
+All of the following tools all have the ability to search for a certain username, hashtag, location or tweets and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos) and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
 
-Most of these Twitter tools are so called scrapers that work without an official API Key. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) of Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection
+Most of these Twitter tools are so called API Wrapper and therefore need an API Key from Twitter. You can retrieve a API key from Twitter easily, just follow the [documentation](https://developer.twitter.com/en/docs). You are bound to the restrictions and possibilities given by Twitter. You can read about the possibilities and restrictions [right here](https://developer.twitter.com/en/docs/basics/getting-started). 
+
+Few of the tools are scrapers. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) of Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection. 
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-024bkn4.png)
