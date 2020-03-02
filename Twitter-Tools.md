@@ -6,7 +6,7 @@ This list provides an overview of useful tools that can be used for research on 
 
 ## Overview
 
-All of the following tools all have the ability to search for a certain username, hashtag, location or tweets and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos) and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
+All of the following tools have the ability to search for a specific username, hashtag, location or tweet and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos) and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
 
 Most of these Twitter tools are so called API Wrapper and therefore need an API Key from Twitter. You can retrieve a API key from Twitter easily, just follow the [documentation](https://developer.twitter.com/en/docs). You are bound to the restrictions and possibilities given by Twitter. You can read about the possibilities and restrictions [right here](https://developer.twitter.com/en/docs/basics/getting-started). 
 
