@@ -118,6 +118,14 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * Only for small datasets
 * visualize the data you retrieve
 
+## Other Useful Tools
+
+### [1. Hydrator](https://github.com/DocNow/hydrator)
+
+> Hydrator is an Electron based desktop application for hydrating Twitter ID datasets. Twitter's Terms of Service do not allow the full JSON for datasets of tweets to be distributed to third parties. However they do allow datasets of tweet IDs to be shared. Hydrator helps you turn these tweet IDs back into JSON and also CSV from the comfort of your desktop.
+
+* Hydrator helps you to turn the retrieves dataset from Twitter to a anonymous dataset, where you can only see the Twitter-ID but not the actual name.
+
 #
 
 There are even more tools and we keep gathering. You can check out our [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that you wont find in this list.
