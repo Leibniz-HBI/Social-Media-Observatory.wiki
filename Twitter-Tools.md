@@ -10,7 +10,7 @@ All of the following tools have the ability to search for a specific username, h
 
 Most of these Twitter tools are so called API Wrapper and therefore need an API Key from Twitter. You can retrieve a API key from Twitter easily, just follow the [documentation](https://developer.twitter.com/en/docs). You are bound to the restrictions and possibilities given by Twitter. You can read about the possibilities and restrictions [right here](https://developer.twitter.com/en/docs/basics/getting-started). 
 
-Few of the tools are scrapers. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) of Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection. 
+Few of the tools are scrapers. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) from Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection. 
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-024bkn4.png)
@@ -32,14 +32,14 @@ Few of the tools are scrapers. Please be aware that the use of these tools might
 
 
 ### [1. Facepager](https://github.com/strohne/Facepager)
-> Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. This app has a Graphic Unit Interface, which makes it extremly easy to use. Official API from Twitter is needed.
+> Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. This app has a Graphic Unit Interface, which makes it extremely easy to use. Official API from Twitter is needed.
 
 **Notable Features:**
 
-* Program with a Grafic User Interface (GUI) making it easy to use unexperienced users.
+* Program with a Graphic User Interface (GUI) making it easy to use unexperienced users.
 * works with API **only** and is limited to the Twitter API limitations
 
-**Installation via:** The application is avelable for Windows, Linux and MacOS
+**Installation via:** The application is available for Windows, Linux and MacOS
 
 [Documentation and Usage](https://github.com/strohne/Facepager/wiki)<br>
 [Instructions](https://github.com/strohne/Facepager) and [Download](https://github.com/strohne/Facepager/releases)
@@ -117,7 +117,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 **Noteable Features:**
 
 * Only for small datasets
-* Does pull data and can 
+* visualize the data you retrieve
 
 #
 
