@@ -10,7 +10,7 @@ All of the following tools have the ability to search for a specific username, h
 
 Most of these Twitter tools are so called API Wrapper and therefore need an API Key from Twitter. You can retrieve a API key from Twitter easily, just follow the [documentation](https://developer.twitter.com/en/docs). You are bound to the restrictions and possibilities given by Twitter. You can read about these [right here](https://developer.twitter.com/en/docs/basics/getting-started). 
 
-Few of the tools are scrapers. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) from Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection. 
+Few of the tools are scrapers, which do not use the official API. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) from Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection. 
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-024bkn4.png)
