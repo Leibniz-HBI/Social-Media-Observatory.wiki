@@ -121,4 +121,4 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 #
 
-There are even more tools out there and we keep gathering more. You can check out out  [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that you wont find in this list.
+There are even more tools out there and we keep gathering more. You can check out our  [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that you wont find in this list.
