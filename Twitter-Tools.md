@@ -64,7 +64,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Notable Features:**
 
-* Can be used completely anonymously without a API or even an Twitter account
+* Can be used completely anonymously without an API or even an Twitter account
 * Built-In graphics analysis tool. 
 
 **Installation Through:** pip3
@@ -91,9 +91,8 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Noteable Features:**
 
-* powerful package for R, that can scrape nearly any social network
+* powerful package for R, that can communicate with different social media APIs
 * Build-In graphics analysis tool
-* cannot be used with Facebook do to its API changes back in 2018
 
 [Documentation and Usage](http://vosonlab.net/teaching-training)<br>
 [Download and Installation Instructions](https://vosonlab.github.io/vosonSML/articles/Intro-to-vosonSML.html)
@@ -121,4 +120,4 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 #
 
-There are even more tools out there and we keep gathering more. You can check out our  [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that you wont find in this list.
+There are even more tools and we keep gathering . You can check out our  [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that you wont find in this list.
