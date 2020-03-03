@@ -17,17 +17,17 @@ Few of the tools are scrapers, which do not use the official API. Please be awar
 
 **Keys**
 
-* _-_: The tool will only partially pull the Data but not fully.<br>
+* _-_: The tool will only partially pull the data.<br>
 * _x_: The tool is not able to fetch the described data. <br>
 * _√_: The tool is able to fetch the described data.
 
-* _User Info_: In general, retrieving number of Posts, Followers/Followings and Username.
+* _User Info_: In general, retrieving number of posts, followers/followings and username.
 * _Media_: Feature includes the scraping of videos and pictures. 
-* _Followers/Followings_: Allows you to download a list of all Followers/Followings from one or more accounts. 
+* _Followers/Followings_: Allows you to download a list of all followers/followings from one or more accounts. 
 * _Login Module_: The tool can log you into an account. 
 * _Posts_ and _Hashtags_: In general the function to retrieve posts and seek posts for a certain hashtag. 
-* _MetaData_: Includes all data other than the actual Posts, User Info, Media or Followers. This includes Location and User-ID, which is crucial to maintain a DB.
-* _API Based_: Determents if the tool uses the official Twitter-API.
+* _MetaData_: Includes all data other than the actual posts, user info, media or followers. This includes location and user-ID, which is crucial to maintain a DB.
+* _API Based_: Determents if the tool uses the official Twitter API.
 * _Scheduled Data collection_: Allows you to plan and update data sets during a certain amount of time. 
 
 
