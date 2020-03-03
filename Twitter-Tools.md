@@ -36,7 +36,7 @@ Few of the tools are scrapers, which do not use the official API. Please be awar
 
 **Notable Features:**
 
-* Program with a Graphic User Interface (GUI) making it easy to use unexperienced users.
+* Program with a Graphic User Interface (GUI) making it easy to use for unexperienced users.
 * works with API **only** and is limited to the Twitter API limitations
 
 **Installation via:** The application is available for Windows, Linux and MacOS
@@ -64,7 +64,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Notable Features:**
 
-* Can be used completely anonymously without an API or even an Twitter account
+* Can be used completely anonymously without an API or Twitter account
 * Built-In graphics analysis tool. 
 
 **Installation Through:** pip3
@@ -91,7 +91,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Noteable Features:**
 
-* powerful package for R, that can communicate with different social media APIs
+* powerful R package, that can communicate with different social media APIs
 * Build-In graphics analysis tool
 
 [Documentation and Usage](http://vosonlab.net/teaching-training)<br>
@@ -104,7 +104,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 **Noteable Features:** 
 
 * easy to use, without command line
-* very limited information you can scrape
+* limited to search queries
 
 [Documentation and Usage](https://tags.hawksey.info/forums/)<br>
 [Download and Installation Instructions](https://tags.hawksey.info/get-tags/)
