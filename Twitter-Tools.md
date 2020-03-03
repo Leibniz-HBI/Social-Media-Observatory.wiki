@@ -82,6 +82,8 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * Limits all API limitations by itself
 * Part of the [DocNow](https://www.docnow.io/) project
 
+**Installation Through:** Pip
+
 [Documentation and Usage](https://github.com/DocNow/twarc)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
 
@@ -93,6 +95,8 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * powerful R package, that can communicate with different social media APIs
 * Build-In graphics analysis tool
+
+**Installation Through:** CRAN
 
 [Documentation and Usage](http://vosonlab.net/teaching-training)<br>
 [Download and Installation Instructions](https://vosonlab.github.io/vosonSML/articles/Intro-to-vosonSML.html)
