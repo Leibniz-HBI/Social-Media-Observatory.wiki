@@ -18,8 +18,8 @@ Few of the tools are scrapers, which do not use the official API. Please be awar
 **Keys**
 
 * _-_: The tool will only partially pull the Data but not fully.<br>
-* _x_: The tool is not able to fetch the described data <br>
-* _√_: The tool is able to fetch the described data
+* _x_: The tool is not able to fetch the described data. <br>
+* _√_: The tool is able to fetch the described data.
 
 * _User Info_: In general, retrieving number of Posts, Followers/Followings and Username.
 * _Media_: Feature includes the scraping of videos and pictures. 
