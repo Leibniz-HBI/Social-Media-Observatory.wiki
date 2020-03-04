@@ -122,7 +122,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * Only for small datasets
 * visualize the data you retrieve
 
-[Documentation, Installation and Usage](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
+[Documentation, Installation and Usage](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)<br>
 [Download](https://github.com/Leibniz-HBI/SMO-TMAS)
 
 ## Other Useful Tools
