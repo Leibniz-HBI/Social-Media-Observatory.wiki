@@ -80,7 +80,6 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 **Noteable Features:**
 
 * Controls all API limitations by itself
-* Part of the [DocNow](https://www.docnow.io/) project
 
 **Installation Through:** Pip
 
