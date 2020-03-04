@@ -1,7 +1,7 @@
 # Twitter Tool List
 
 
-Welcome to the Twitter Tools.
+Welcome to the Twitter tools.<br>
 This list provides an overview of useful tools that can be used for research on Twitter. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
 
 ## Overview
