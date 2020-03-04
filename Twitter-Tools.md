@@ -115,12 +115,15 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 ### [7. SMO-TMAS](https://github.com/Leibniz-HBI/SMO-TMAS)
 
-> SMO-TMAS allows users to pull tweets of specified Twitter handles and tweets containing specified keywords by querying Twitter's REST API GET search/tweets endpoint and statuses/user_timeline endpoint as well as Twitter's STREAM API. The collected tweets can be downloaded as .csv file and SMO-TMAS also provides data analysis components that can be used to analyze and visualize the collected data right away.
+> SMO-TMAS allows users to pull tweets of specified Twitter handles and tweets containing specified keywords by querying Twitter's REST API GET search/tweets endpoint and statuses/user_timeline endpoint as well as Twitter's STREAM API. The collected tweets can be downloaded as .csv file and SMO-TMAS also provides data analysis components that can be used to analyze and visualize the collected data right away. 
 
 **Noteable Features:**
 
 * Only for small datasets
 * visualize the data you retrieve
+
+[Documentation, Installation and Usage](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
+[Download](https://github.com/Leibniz-HBI/SMO-TMAS)
 
 ## Other Useful Tools
 
