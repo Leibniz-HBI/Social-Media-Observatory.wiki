@@ -1,35 +1,32 @@
 # Twitter Tool List
 
-
-Welcome to the Twitter tools.<br>
-This list provides an overview of useful tools that can be used for research on Twitter. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
+This list provides an overview of useful data collection tools that can be used for research on Twitter. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
 
 ## Overview
 
-All of the following tools have the ability to search for a specific username, hashtag, location or tweet and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos) and related hashtags. The list below is sorted in an opinionated way in the order of what we would recommend first. 
+All of the following tools have the ability to search for a specific username, hashtag, location or tweet and collect the associated data from Twitter. All tools download the associated media (i.e. pictures and videos) and related hashtags. The list below is sorted in an opinionated way, roughly in the order of what we think might help the most people. But all tools might be ideal for your specific use case, so have a look at the whole list. 
 
-Most of these Twitter tools are so called API Wrapper and therefore need an API Key from Twitter. You can retrieve a API key from Twitter easily, just follow the [documentation](https://developer.twitter.com/en/docs). You are bound to the restrictions given by Twitter. You can read about these [right here](https://developer.twitter.com/en/docs/basics/getting-started). 
+Most of these Twitter tools connect to official Twitter APIs and therefore need an API Key from Twitter. You can retrieve an API key from Twitter easily, just follow the [documentation](https://developer.twitter.com/en/docs). You are bound to the restrictions given by Twitter. You can read about these [here](https://developer.twitter.com/en/docs/basics/getting-started). 
 
-Few of the tools are scrapers, which do not use the official API. Please be aware that the use of these tools might violate the [Terms of Service](https://twitter.com/de/tos) from Twitter. Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow protection laws and other ethical guidelines that apply to your research **before** starting your data collection. 
+Some of the tools are scrapers, which do not use the official APIs. Please be aware that the use of these tools might violate Twitter's [Terms of Service](https://twitter.com/de/tos). Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow data protection laws and ethical guidelines that apply to your research **before** starting your data collection. 
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-024bkn4.png)
 
 **Keys**
 
-* _-_: The tool will only partially pull the data.<br>
-* _x_: The tool is not able to fetch the described data. <br>
+* _-_: The tool will only partially pull the data.
+* _x_: The tool is not able to fetch the described data.
 * _√_: The tool is able to fetch the described data.
 
-* _User Info_: In general, retrieving number of posts, followers/followings and username.
+* _User Info_: In general, retrieving number of posts, followers/followings, creation date, username, etc..
 * _Media_: Feature includes the scraping of videos and pictures. 
 * _Followers/Followings_: Allows you to download a list of all followers/followings from one or more accounts. 
 * _Login Module_: The tool can log you into an account. 
 * _Posts_ and _Hashtags_: In general the function to retrieve tweets and seek tweets for a certain hashtag. 
 * _MetaData_: Includes all data other than the actual tweets, user info, media or followers. This includes location and user-ID, which is crucial to maintain a DB.
-* _API Based_: Determents if the tool uses the official Twitter API.
-* _Scheduled Data collection_: Allows you to plan and update data sets during a certain amount of time. 
-
+* _API Based_: The tool uses the official Twitter API.
+* _Scheduled Data collection_: Allows you to plan updates to data sets at/after a certain time. 
 
 ### [1. Facepager](https://github.com/strohne/Facepager)
 > Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. This app has a Graphic Unit Interface, which makes it extremely easy to use. Official API from Twitter is needed.
@@ -37,7 +34,7 @@ Few of the tools are scrapers, which do not use the official API. Please be awar
 **Notable Features:**
 
 * Program with a Graphic User Interface (GUI) making it easy to use for unexperienced users.
-* works with API **only** and is limited to the Twitter API limitations
+* is limited by the Twitter API limitations
 
 **Installation via:** The application is available for Windows, Linux and MacOS
 
@@ -52,7 +49,7 @@ Few of the tools are scrapers, which do not use the official API. Please be awar
 
 * Works without an API key, therefore no limitations through Twitter
 
-**Installation Through:** Pip
+**Installation via:** Pip
 
 [Documentation and Usage](https://github.com/taspinar/twitterscraper)<br>
 [Download and Installation Instructions](https://github.com/taspinar/twitterscraper)
@@ -67,7 +64,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * Can be used completely anonymously without an API or Twitter account
 * Built-In graphics analysis tool. 
 
-**Installation Through:** pip3
+**Installation Through:** pip
 
 [Documentation and Usage](https://github.com/twintproject/twint/wiki)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
@@ -81,7 +78,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * Controls all API limitations by itself
 
-**Installation Through:** Pip
+**Installation Through:** pip
 
 [Documentation and Usage](https://github.com/DocNow/twarc)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
