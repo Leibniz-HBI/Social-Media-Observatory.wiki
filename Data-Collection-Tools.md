@@ -6,5 +6,5 @@ In this section we provide you with a list of useful tools to collect data from 
 * [[Wikipedia-Tools]]
 * [[Facebook-Tools]]
 * [[Twitter-Tools]]
-* [[General News Scraper]]
+* [[General News Scrapers]]
 * [[YouTube Tools]]
