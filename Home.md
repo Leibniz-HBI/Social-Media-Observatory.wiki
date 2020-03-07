@@ -6,7 +6,7 @@ Please find the navigation menu on the right or below (depending on your window 
 
 ## Landing Page
 
-We plan to create a landing page with a mission statement and a more refined layout for the contents in here, but to get or contribute to the latest bleeding edge version of everything, [stay awhile and listen](https://www.youtube.com/watch?v=tAVVy_x3Erg).
+If you want to share this project with others, we have a [landing page](https://leibniz-hbi.github.io/SMO). We are thinking about presenting iterative versions of this wiki in a more refined layout there, but to benefit from or contribute to the latest bleeding edge version of everything, [stay awhile and listen](https://www.youtube.com/watch?v=tAVVy_x3Erg).
 
 ## [[Data Collection Tools]] and [[Tutorials]]
 
@@ -18,7 +18,7 @@ We are working on and invite contributions to the [[Ethics / Legal]] section, wh
 
 ## [[Knowledge Base & Case Studies]]
 
-Also, if you have interesting general handy social media knowledge to share or examples of (un)succesful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base & Case Studies]] section.
+Also, if you have basic, but crucial, social media knowledge to share (for example overall measurement baselines for certain platforms or demographics) or examples of instructive (un)successful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base & Case Studies]] section.
 
 ## I want to contribute!
 
