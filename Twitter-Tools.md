@@ -31,10 +31,13 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 ### [1. Facepager](https://github.com/strohne/Facepager)
 > Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. This app has a Graphic Unit Interface, which makes it extremely easy to use. Official API from Twitter is needed.
 
+**known issues and limitations:**
+
+* is limited by the Twitter API limitations
+
 **Notable Features:**
 
 * Program with a Graphic User Interface (GUI) making it easy to use for unexperienced users.
-* is limited by the Twitter API limitations
 
 **Installation via:** The application is available for Windows, Linux and MacOS
 
@@ -73,6 +76,10 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 ### [4. Twarc](https://github.com/DocNow/twarc)
 
 > twarc is a command line tool and Python library for archiving Twitter JSON data. Each tweet is represented as a JSON object that is exactly what was returned from the Twitter API. Tweets are stored as line-oriented JSON. Twarc will handle Twitter API's rate limits for you. In addition to letting you collect tweets Twarc can also help you collect users, trends and hydrate tweet ids.
+
+**known issues and limitations:**
+
+* is limited by the Twitter API limitations
 
 **Noteable Features:**
 
@@ -128,6 +135,9 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 > Hydrator is an Electron based desktop application for hydrating Twitter ID datasets. Twitter's Terms of Service do not allow the full JSON for datasets of tweets to be distributed to third parties. However they do allow datasets of tweet IDs to be shared. Hydrator helps you turn these tweet IDs back into JSON and also CSV from the comfort of your desktop.
 
 * Hydrator helps you to turn the retrieves dataset from Twitter to a anonymous dataset, where you can only see the Twitter-ID but not the actual name.
+
+[Download](https://github.com/DocNow/hydrator/releases)
+[Documentation and Usage](https://github.com/DocNow/hydrator/)
 
 #
 
