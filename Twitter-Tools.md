@@ -33,7 +33,7 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 
 **known issues and limitations:**
 
-* is limited by the Twitter API limitations
+* is limited by the Twitter API 
 
 **Notable Features:**
 
@@ -79,7 +79,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **known issues and limitations:**
 
-* is limited by the Twitter API limitations
+* is limited by the Twitter API 
 
 **Noteable Features:**
 
