@@ -106,7 +106,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * easy to use, without command line
 * limited to search queries
 
-[Documentation and Usage](https://tags.hawksey.info/forums/)<br>
+[Documentation and Usage](https://tags.hawksey.info/get-tags//)<br>
 [Download and Installation Instructions](https://tags.hawksey.info/get-tags/)
 
 ### [7. SMO-TMAS](https://github.com/Leibniz-HBI/SMO-TMAS)
