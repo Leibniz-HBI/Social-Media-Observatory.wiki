@@ -67,7 +67,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * Can be used completely anonymously without an API or Twitter account
 * Built-In graphics analysis tool. 
 
-**Installation Through:** pip
+**Installation via:** pip
 
 [Documentation and Usage](https://github.com/twintproject/twint/wiki)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
@@ -85,7 +85,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * Controls all API limitations by itself
 
-**Installation Through:** pip
+**Installation via:** pip
 
 [Documentation and Usage](https://github.com/DocNow/twarc)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
@@ -99,7 +99,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * powerful R package, that can communicate with different social media APIs
 * Build-In graphics analysis tool
 
-**Installation Through:** CRAN
+**Installation via:** CRAN
 
 [Documentation and Usage](http://vosonlab.net/teaching-training)<br>
 [Download and Installation Instructions](https://vosonlab.github.io/vosonSML/articles/Intro-to-vosonSML.html)
@@ -135,6 +135,8 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 > Hydrator is an Electron based desktop application for hydrating Twitter ID datasets. Twitter's Terms of Service do not allow the full JSON for datasets of tweets to be distributed to third parties. However they do allow datasets of tweet IDs to be shared. Hydrator helps you turn these tweet IDs back into JSON and also CSV from the comfort of your desktop.
 
 * Hydrator helps you to turn the retrieves dataset from Twitter to a anonymous dataset, where you can only see the Twitter-ID but not the actual name.
+
+**Installation via:** The application is available for Windows, Linux and MacOS
 
 [Download](https://github.com/DocNow/hydrator/releases)
 [Documentation and Usage](https://github.com/DocNow/hydrator/)
