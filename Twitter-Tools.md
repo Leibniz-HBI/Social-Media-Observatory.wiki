@@ -29,11 +29,11 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 * _Scheduled Data collection_: Allows you to plan updates to data sets at/after a certain time. 
 
 ### [1. Facepager](https://github.com/strohne/Facepager)
-> Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. 
+> Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. This app has a Graphic Unit Interface, which makes it extremely easy to use. Official API from Twitter is needed.
 
 **known issues and limitations:**
 
-* is limited by the Twitter API 
+* is limited by the Twitter API limitations
 
 **Notable Features:**
 
@@ -79,7 +79,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **known issues and limitations:**
 
-* is limited by the Twitter API 
+* is limited by the Twitter API limitations
 
 **Noteable Features:**
 
@@ -125,6 +125,8 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 * Ideal for small datasets
 * visualize the data you retrieve
 
+** Installation via:** It is possible to access the tool through a web application accecable here
+
 [Documentation, Installation and Usage](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)<br>
 [Download](https://github.com/Leibniz-HBI/SMO-TMAS)
 
@@ -138,7 +140,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Installation via:** The application is available for Windows, Linux and MacOS
 
-[Download](https://github.com/DocNow/hydrator/releases)
+[Download](https://github.com/DocNow/hydrator/releases)<br>
 [Documentation and Usage](https://github.com/DocNow/hydrator/)
 
 #
