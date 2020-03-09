@@ -29,7 +29,7 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 * _Scheduled Data collection_: Allows you to plan updates to data sets at/after a certain time. 
 
 ### [1. Facepager](https://github.com/strohne/Facepager)
-> Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. This app has a Graphic Unit Interface, which makes it extremely easy to use. Official API from Twitter is needed.
+> Facepager was made for fetching public available data from YouTube, Twitter and other JSON-based APIs. All data is stored in a SQLite database and may be exported to csv. 
 
 **known issues and limitations:**
 
