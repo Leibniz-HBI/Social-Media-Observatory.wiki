@@ -79,7 +79,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **known issues and limitations:**
 
-* is limited by the Twitter API limitations
+* limited to the Twitter API
 
 **Noteable Features:**
 
@@ -90,28 +90,36 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 [Documentation and Usage](https://github.com/DocNow/twarc)<br>
 [Download and Installation Instructions](https://github.com/twintproject/twint)<br>
 
-### [5. vosonSML](http://vosonlab.net/SocialMediaLab)
+### [5. VOSONDash](https://github.com/vosonlab/VOSONDash)
 
-> vosonSML is an R package that provides a suite of tools for collecting and constructing networks from social media data. It provides easy-to-use functions for collecting data across popular platforms (Twitter, YouTube and Reddit) and generating different types of networks for analysis.
+> VOSONDash is an interactive R Shiny web application for the visualisation and analysis of social network data. The app has a dashboard layout with sections for visualising and manipulating network graphs, performing text analysis, displaying network metrics and the collection of network data using the vosonSML R package.
+
+**known issues and limitations:**
+
+* is limited by the Twitter API limitations
 
 **Noteable Features:**
 
-* powerful R package, that can communicate with different social media APIs
-* Build-In graphics analysis tool
+* powerful web-interface R application, which can connect to different social media APIs
+* Build-In graphics analysis, accessable through an web interface 
+* Cross-platform analysis
 
 **Installation via:** CRAN
 
 [Documentation and Usage](http://vosonlab.net/teaching-training)<br>
-[Download and Installation Instructions](https://vosonlab.github.io/vosonSML/articles/Intro-to-vosonSML.html)
+[Download and Installation Instructions](https://github.com/vosonlab/VOSONDash)
 
 ### [6. TAGS ](tags.hawksey.info) 
 
 > TAGS is a free Google Sheet template which lets you setup and run automated collection of search results from Twitter.
 
+**known issues and limitations:** 
+
+* limited to search queries
+
 **Noteable Features:** 
 
 * easy to use, without command line
-* limited to search queries
 
 [Documentation and Usage](https://tags.hawksey.info/get-tags//)<br>
 [Download and Installation Instructions](https://tags.hawksey.info/get-tags/)
@@ -120,15 +128,19 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 > SMO-TMAS allows users to pull tweets of specified Twitter handles and tweets containing specified keywords by querying Twitter's REST API GET search/tweets endpoint and statuses/user_timeline endpoint as well as Twitter's STREAM API. The collected tweets can be downloaded as .csv file and SMO-TMAS also provides data analysis components that can be used to analyze and visualize the collected data right away. 
 
+**known issues and limitations:**
+
+* is limited by the Twitter API limitations
+
 **Noteable Features:**
 
 * Ideal for small datasets
-* visualize the data you retrieve
+* Accessable through the web
 
-** Installation via:** It is possible to access the tool through a web application accecable here
+**Installation via:** Accessable through a [Web Application](https://jason-young.shinyapps.io/twitter-analysis)
 
-[Documentation, Installation and Usage](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)<br>
-[Download](https://github.com/Leibniz-HBI/SMO-TMAS)
+[Documentation and Development](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)<br>
+[Access](https://jason-young.shinyapps.io/twitter-analysis)
 
 ## Other Useful Tools
 
@@ -136,11 +148,13 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 > Hydrator is an Electron based desktop application for hydrating Twitter ID datasets. Twitter's Terms of Service do not allow the full JSON for datasets of tweets to be distributed to third parties. However they do allow datasets of tweet IDs to be shared. Hydrator helps you turn these tweet IDs back into JSON and also CSV from the comfort of your desktop.
 
-* Hydrator helps you to turn the retrieves dataset from Twitter to a anonymous dataset, where you can only see the Twitter-ID but not the actual name.
+**Notable Features:**
+
+* Program with a Graphic User Interface (GUI) making it easy to use for unexperienced users.
 
 **Installation via:** The application is available for Windows, Linux and MacOS
 
-[Download](https://github.com/DocNow/hydrator/releases)<br>
+[Downloads](https://github.com/DocNow/hydrator/releases)<br>
 [Documentation and Usage](https://github.com/DocNow/hydrator/)
 # 
 
