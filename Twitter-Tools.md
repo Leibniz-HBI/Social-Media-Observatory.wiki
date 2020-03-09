@@ -52,7 +52,7 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 
 * Works without an API key, therefore no limitations through Twitter
 
-**Installation via:** Pip
+**Installation via:** pip
 
 [Documentation and Usage](https://github.com/taspinar/twitterscraper)<br>
 [Download and Installation Instructions](https://github.com/taspinar/twitterscraper)
@@ -106,8 +106,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Installation via:** CRAN
 
-[Documentation and Usage](http://vosonlab.net/teaching-training)<br>
-[Download and Installation Instructions](https://github.com/vosonlab/VOSONDash)
+[Download, installation and usage instructions](https://github.com/vosonlab/VOSONDash)
 
 ### [6. TAGS ](tags.hawksey.info) 
 
