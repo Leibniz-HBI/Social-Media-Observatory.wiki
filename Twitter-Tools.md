@@ -87,8 +87,8 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Installation via:** pip
 
-[Documentation and Usage](https://github.com/DocNow/twarc)<br>
-[Download and Installation Instructions](https://github.com/twintproject/twint)<br>
+[Download](https://github.com/twintproject/twint)<br>
+[Documentation, Installation and Usage](https://github.com/DocNow/twarc/blob/master/README.md)<br>
 
 ### [5. VOSONDash](https://github.com/vosonlab/VOSONDash)
 
