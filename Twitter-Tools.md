@@ -54,8 +54,8 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 
 **Installation via:** pip
 
-[Documentation and Usage](https://github.com/taspinar/twitterscraper/blob/master/README.rst)<br>
-[Download and Installation Instructions](https://github.com/taspinar/twitterscraper)
+[Documentation, Usage and Installation Instructions](https://github.com/taspinar/twitterscraper/blob/master/README.rst)<br>
+[Download](https://github.com/taspinar/twitterscraper)
 
 ### [3. Twint](https://github.com/twintproject/twint)
 
