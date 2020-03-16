@@ -151,7 +151,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * Program with a Graphic User Interface (GUI) making it easy to use for unexperienced users.
 
-**Installation via:** The application is available for Windows, Linux and MacOS
+**Installation via:** An installation package is available for Windows, Linux and MacOS
 
 [Downloads](https://github.com/DocNow/hydrator/releases)<br>
 [Documentation and Usage](https://github.com/DocNow/hydrator/)
