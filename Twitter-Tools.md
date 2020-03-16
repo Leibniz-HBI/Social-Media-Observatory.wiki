@@ -42,7 +42,7 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 **Installation via:** An installation package is available for Windows, Linux and MacOS
 
 [Documentation and Usage](https://github.com/strohne/Facepager/wiki)<br>
-[Instructions](https://github.com/strohne/Facepager) and [Download](https://github.com/strohne/Facepager/releases)
+[Instructions](https://github.com/strohne/Facepager/blob/master/README.md) and [Download](https://github.com/strohne/Facepager/releases)
 
 ### [2. TwitterScraper](https://github.com/taspinar/twitterscraper)
 
