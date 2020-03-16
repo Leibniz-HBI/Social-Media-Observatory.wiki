@@ -39,7 +39,7 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 
 * Program with a Graphic User Interface (GUI) making it easy to use for unexperienced users.
 
-**Installation via:** The application is available for Windows, Linux and MacOS
+**Installation via:** An installation package is available for Windows, Linux and MacOS
 
 [Documentation and Usage](https://github.com/strohne/Facepager/wiki)<br>
 [Instructions](https://github.com/strohne/Facepager) and [Download](https://github.com/strohne/Facepager/releases)
