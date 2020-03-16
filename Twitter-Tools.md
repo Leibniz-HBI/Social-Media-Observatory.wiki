@@ -106,7 +106,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Installation via:** CRAN
 
-[Download](https://cran.r-project.org/web/packages/VOSONDash/index.html)
+[Download](https://cran.r-project.org/web/packages/VOSONDash/index.html)<br>
 [Installation and Usage](https://vosonlab.github.io/VOSONDash/)
 
 ### [6. TAGS ](tags.hawksey.info) 
