@@ -100,7 +100,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Noteable Features:**
 
-* powerful web-interface R application, which can connect to different social media APIs
+* R application that connect to different social media APIs
 * Build-In graphics analysis, accessable through an web interface 
 * Cross-platform analysis
 
