@@ -65,7 +65,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 **Notable Features:**
 
 * Can be used completely anonymously without an API or Twitter account
-* Built-In graphics analysis tool. 
+* Built-In visual analysis tool. 
 
 **Installation via:** pip
 
@@ -81,7 +81,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * limited to the Twitter API
 
-**Noteable Features:**
+**Notable Features:**
 
 * Controls all API limitations by itself
 
@@ -98,10 +98,10 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * is limited by the Twitter API limitations
 
-**Noteable Features:**
+**Notable Features:**
 
 * R application that connect to different social media APIs
-* Build-In graphics analysis, accessable through an web interface 
+* Built-in visual analysis, accessible through an web interface 
 * Cross-platform analysis
 
 **Installation via:** CRAN
@@ -117,7 +117,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * limited to search queries
 
-**Noteable Features:** 
+**Notable Features:** 
 
 * easy to use, without command line
 
@@ -134,12 +134,12 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * is limited by the Twitter API limitations
 
-**Noteable Features:**
+**Notable Features:**
 
 * Ideal for small datasets
-* Accessable through the web
+* Accessible through the web
 
-**Installation via:** Accessable through a [Web Application](https://jason-young.shinyapps.io/twitter-analysis), no local installation needed.
+**Installation via:** Accessible through a [Web Application](https://jason-young.shinyapps.io/twitter-analysis), no local installation needed.
 
 [Documentation and Development](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)<br>
 [Access](https://jason-young.shinyapps.io/twitter-analysis)
@@ -152,7 +152,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 **Notable Features:**
 
-* Program with a Graphic User Interface (GUI) making it easy to use for unexperienced users.
+* Program with a Graphic User Interface (GUI) making it easy to use for inexperienced users.
 
 **Installation via:** An installation package is available for Windows, Linux and MacOS
 
