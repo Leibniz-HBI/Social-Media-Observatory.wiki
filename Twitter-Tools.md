@@ -138,6 +138,7 @@ Twint utilizes Twitter's search operators to let you scrape Tweets from specific
 
 * Ideal for small datasets
 * Accessible through the web
+* No local installation needed
 
 **Installation via:** Accessible through a [Web Application](https://jason-young.shinyapps.io/twitter-analysis), no local installation needed.
 
