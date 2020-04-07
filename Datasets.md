@@ -1,1 +1,1 @@
-Over the course of the build up of the SMO we will present here a growing collection of useful (social) media datasets. These will comprise [[Open Access Datasets]] and [[Access on Request Datasets]], both collected by ourselves as well as collections by other projects.
+Over the course of the build up of the SMO we will present a growing collection of useful (social) media datasets. These will comprise [[Open Access Datasets]] and [[Access on Request Datasets]], both collected by ourselves as well as collections by other projects.
