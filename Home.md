@@ -20,6 +20,10 @@ We are working on and invite contributions to the [[Ethics / Legal]] section, wh
 
 Also, if you have basic, but crucial, social media knowledge to share (for example overall measurement baselines for certain platforms or demographics) or examples of instructive (un)successful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base & Case Studies]] section.
 
+## [[Datasets]]
+
+Here we curate a growing collection of useful datasets, self-collected or provided by other projects.
+
 ## I want to contribute!
 
 Yay! Here you will find instructions how to add or edit pages:
