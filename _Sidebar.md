@@ -24,6 +24,6 @@
 # [[Knowledge Base & Case Studies]]
 
 # [[Datasets]]
-- [[Open Access]]
-- [[Access on Request]]
+- [[Open Access Datasets]]
+- [[Access on Request Datasets]]
 
