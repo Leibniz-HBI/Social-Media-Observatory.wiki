@@ -1,1 +1,1 @@
-[Leibnitz Institute / Hans Bredow Institute for Media Research](https://leibniz-hbi.de/en)
+Presented by the [Social Media Observatory](https://leibniz-hbi.github.io/SMO) hosted by the [Leibniz Institute for Media Research | Hans-Bredow-Institut](https://leibniz-hbi.de/en)
