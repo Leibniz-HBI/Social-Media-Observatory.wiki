@@ -10,10 +10,10 @@
 - [[Miscellaneous Tools]]
 
 # [[Analysis Tools]]
-- [[General Analysis]]
 - [[Network Analysis]]
 - [[Content Analysis]]
 - [[Statistics]]
+- [[Visualisation & Charts]]
 
 # [[Tutorials]]
 - [[How to set up DMI-TCAT on a virtual machine]]
