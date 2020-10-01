@@ -10,6 +10,7 @@
 - [[Miscellaneous Tools]]
 
 # [[Analysis Tools]]
+- [[General Analysis]]
 - [[Network Analysis]]
 - [[Content Analysis]]
 - [[Statistics]]
