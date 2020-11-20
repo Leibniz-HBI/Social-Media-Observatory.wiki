@@ -16,7 +16,7 @@
 - [[Visualisation & Charts]]
 
 # [[Tutorials]]
-- [[How to set up DMI-TCAT on a virtual machine]]
+- [[How to set up the DMI-Twitter Capture and Analysis Toolset (TCAT) on a virtual machine]]
 - [Shiny tutorial](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
 - [How to use and maintain this wiki](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/How-to-use-and-maintain-the-wiki)
 
