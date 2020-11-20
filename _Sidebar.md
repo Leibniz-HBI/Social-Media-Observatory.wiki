@@ -16,7 +16,6 @@
 - [[Visualisation & Charts]]
 
 # [[Tutorials]]
-- [[DMI-Twitter Capture and Analysis Toolset (TCAT) Setup]]
 - [Shiny tutorial](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
 - [How to use and maintain this wiki](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/How-to-use-and-maintain-the-wiki)
 
