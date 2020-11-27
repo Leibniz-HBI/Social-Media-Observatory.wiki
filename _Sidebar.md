@@ -21,6 +21,8 @@
 
 # [[Ethics / Legal]]
 
-# [[Knowledge Base & Case Studies]]
-
-# [[Datasets]]
+# [[Knowledge Base]]
+- [[Technical instructions]]
+- [[Case Studies]]
+- [[Datasets]]
+- [[Projects]]
