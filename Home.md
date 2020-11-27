@@ -16,11 +16,12 @@ So far we already have some collections of handy data collection helpers under [
 
 We are working on and invite contributions to the [[Ethics / Legal]] section, where we plan to collect advice on common issues when working with (social) media data.
 
-## [[Knowledge Base & Case Studies]]
+## [[Knowledge Base]]
 
 Also, if you have basic, but crucial, social media knowledge to share (for example overall measurement baselines for certain platforms or demographics) or examples of instructive (un)successful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base & Case Studies]] section.
-
-## [[Datasets]]
+* [[Technical instructions]]: HowTos for technical setups
+* [[Case Studies]]: Examples for data analytics in computational communication research
+* [[Datasets]]: Useful public dataset
 
 Here we curate a growing collection of useful datasets, self-collected or provided by other projects.
 
