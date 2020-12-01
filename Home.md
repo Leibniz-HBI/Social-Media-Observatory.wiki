@@ -18,7 +18,7 @@ We are working on and invite contributions to the [[Ethics / Legal]] section, wh
 
 ## [[Knowledge Base]]
 
-Also, if you have basic, but crucial, social media knowledge to share (for example overall measurement baselines for certain platforms or demographics) or examples of instructive (un)successful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base & Case Studies]] section.
+Also, if you have basic, but crucial, social media knowledge to share (for example overall measurement baselines for certain platforms or demographics) or examples of instructive (un)successful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base]] section.
 * [[Technical instructions]]: HowTos for technical setups
 * [[Case Studies]]: Examples for data analytics in computational communication research
 * [[Datasets]]: Useful public dataset
