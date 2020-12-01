@@ -22,6 +22,7 @@ Also, if you have basic, but crucial, social media knowledge to share (for examp
 * [[Technical instructions]]: HowTos for technical setups
 * [[Case Studies]]: Examples for data analytics in computational communication research
 * [[Datasets]]: Useful public dataset
+* [[Projects]]: A selection of current projects to be aware of
 
 Here we curate a growing collection of useful datasets, self-collected or provided by other projects.
 
