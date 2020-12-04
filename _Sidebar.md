@@ -21,7 +21,7 @@
 
 # [[Ethics / Legal]]
 
-# [[Knowledge Base]]
+# Knowledge Base
 - [[Technical instructions]]
 - [[Case Studies]]
 - [[Datasets]]
