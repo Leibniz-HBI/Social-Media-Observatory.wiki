@@ -16,13 +16,13 @@
 - [[Visualisation & Charts]]
 
 # Technical Tutorials
+- [[Development setup for Python with the Windows Linux Subsystem (WSL)]]
 - [Shiny tutorial](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
 - [How to use and maintain this wiki](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/How-to-use-and-maintain-the-wiki)
 
 # [[Ethics / Legal]]
 
 # Knowledge Base
-- [[Development setup for Python with the Windows Linux Subsystem (WSL)]]
 - [[Technical instructions]]
 - [[Case Studies]]
 - [[Datasets]]
