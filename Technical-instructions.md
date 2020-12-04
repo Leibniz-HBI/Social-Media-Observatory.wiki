@@ -1,1 +1,0 @@
-* [[Development setup for Python with the Windows Linux Subsystem (WSL)]]
