@@ -20,17 +20,16 @@ Any questions? Raise an [Issue](https://github.com/Leibniz-HBI/Social-Media-Obse
 
 By contributing to this wiki you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
-# Blank Spots in the Wiki
+## Blank Spots in the Wiki
 
 Because we're just starting out, some sections are not much more than a heading. So here are some explanations what to expect there.
 
-## [[Ethics / Legal]]
+### [[Ethics / Legal]]
 
 We are working on and invite contributions to the [[Ethics / Legal]] section, where we plan to collect advice on common issues when working with (social) media data.
 
-## [[Knowledge Base]]
+### [[Knowledge Base]]
 
 Also, if you have basic, but crucial, social media knowledge to share (for example overall measurement baselines for certain platforms or demographics) or examples of instructive (un)successful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base]] section.
 * [[Case Studies]]: Examples for data analytics in computational communication research
 * [[Projects]]: A selection of current projects to be aware of
-
