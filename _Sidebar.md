@@ -9,7 +9,7 @@
 - [[General News Scrapers]]
 - [[Miscellaneous Tools]]
 
-# Analysis Tools
+# Analysis Tools and Tutorials
 - [[Network Analysis]]
 - [[Content Analysis]]
 - [[Statistics]]
