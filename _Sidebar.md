@@ -23,7 +23,6 @@
 # [[Ethics / Legal]]
 
 # Knowledge Base
-- [[Technical instructions]]
 - [[Case Studies]]
 - [[Datasets]]
 - [[Projects]]
