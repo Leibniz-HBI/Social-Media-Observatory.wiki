@@ -22,6 +22,7 @@
 # [[Ethics / Legal]]
 
 # Knowledge Base
+- [[Development setup for Python with the Windows Linux Subsystem (WSL)]]
 - [[Technical instructions]]
 - [[Case Studies]]
 - [[Datasets]]
