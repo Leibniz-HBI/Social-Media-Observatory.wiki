@@ -15,7 +15,7 @@
 - [[Statistics]]
 - [[Visualisation & Charts]]
 
-# [[Ethics / Legal]]
+# [[Ethics Legal]]
 
 # Knowledge Base
 
