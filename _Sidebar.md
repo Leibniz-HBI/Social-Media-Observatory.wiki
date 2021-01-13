@@ -1,4 +1,5 @@
 # [[Data Collection Tools]]
+
 - [[Instagram-Tools]]
 - [[Twitter-Tools]]
 - [[Wikipedia-Tools]]
@@ -8,6 +9,7 @@
 - [[Miscellaneous Tools]]
 
 # Analysis Tools and Tutorials
+
 - [[Network Analysis]]
 - [[Content Analysis]]
 - [[Statistics]]
@@ -16,11 +18,13 @@
 # [[Ethics / Legal]]
 
 # Knowledge Base
+
 - [[Case Studies]]
 - [[Datasets]]
 - [[Projects]]
 
 # Technical Tutorials
+
 - [[Development setup for Python with the Windows Linux Subsystem (WSL)]]
 - [[Development setup for Python in macOS]]
 - [Shiny tutorial](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
