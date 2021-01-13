@@ -1,4 +1,4 @@
-# [Home](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki)
+# [Home](/)
 
 # [[Data Collection Tools]]
 - [[Instagram-Tools]]
