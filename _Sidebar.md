@@ -1,5 +1,3 @@
-# [Home](/)
-
 # [[Data Collection Tools]]
 - [[Instagram-Tools]]
 - [[Twitter-Tools]]
