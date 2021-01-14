@@ -8,6 +8,7 @@
 - [[General News Scrapers]]
 - [[Miscellaneous Tools]]
 
+
 # Analysis Tools and Tutorials
 
 - [[Network Analysis]]
@@ -15,13 +16,16 @@
 - [[Statistics]]
 - [[Visualisation & Charts]]
 
+
 # [[Ethics Legal]]
+
 
 # Knowledge Base
 
 - [[Case Studies]]
 - [[Datasets]]
 - [[Projects]]
+
 
 # Technical Tutorials
 
