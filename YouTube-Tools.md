@@ -50,6 +50,6 @@ devtools::install_github("soodoku/tuber", build_vignettes = TRUE)
 * views 
 * likes  
 
-[Documentation and Usage](https://cran.rstudio.com/web/packages/tuber/tuber.pdf)
+*[Documentation and Usage](https://cran.rstudio.com/web/packages/tuber/tuber.pdf)
 
 Last tested: 14/01/2021
