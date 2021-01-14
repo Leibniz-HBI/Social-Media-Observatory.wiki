@@ -1,12 +1,12 @@
 # [[Data Collection Tools]]
 
-## [[Instagram-Tools]]
-## [[Twitter-Tools]]
-## [[Wikipedia-Tools]]
-## [[Facebook-Tools]]
-## [[YouTube Tools]]
-## [[General News Scrapers]]
-## [[Miscellaneous Tools]]
+- [[Instagram-Tools]]
+- [[Twitter-Tools]]
+- [[Wikipedia-Tools]]
+- [[Facebook-Tools]]
+- [[YouTube Tools]]
+- [[General News Scrapers]]
+- [[Miscellaneous Tools]]
 
 
 # Analysis Tools and Tutorials
