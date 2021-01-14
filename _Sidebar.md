@@ -14,7 +14,7 @@
 - [[Network Analysis]]
 - [[Content Analysis]]
 - [[Statistics]]
-- [[Visualisation & Charts]]
+- [[Visualisation]]
 
 
 # [[Ethics Legal]]
