@@ -53,3 +53,39 @@ devtools::install_github("soodoku/tuber", build_vignettes = TRUE)
  [Documentation and Usage](https://cran.rstudio.com/web/packages/tuber/tuber.pdf)
 
 Last tested: 14/01/2021
+
+[**YouTube Data API 0.0.20**](https://pypi.org/project/youtube-data-api/)
+
+> This package seeks to make thisdata source more accessible, while introducing new applications and methods to analyze this platform.This client is built for GET requests from public data on YouTube.  It does not work for updating data on YouTubeChannels you own, or getting data from managed accounts from the Reporting API.
+
+Installation
+
+To get the current development version from GitHub:
+
+```
+pip install youtube-data-api
+
+```
+
+Quickstart
+
+In order to access the API, you'll need to get a service key from the Google Cloud Console.
+
+Once you have it you can use the API key to initiate the youtube data api classs
+
+```
+from youtube_api import YouTubeDataAPI
+
+api_key = 'AKAIXXXXXXXX'
+yt = YouTubeDataAPI(api_key)
+
+yt.search('Hans Bredow Institut')
+
+```
+**Notable Features:**
+* Information about subscription
+* Comments 
+* Time stamp
+
+ [Documentations](https://github.com/mabrownnyu/youtube-data-api)
+Last tested: 14/01/2021
