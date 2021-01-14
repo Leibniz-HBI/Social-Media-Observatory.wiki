@@ -17,7 +17,7 @@
 - [[Visualisation]]
 
 
-# [[Ethics and GDPR]]
+# [[Research Ethics and Law]]
 
 
 # Knowledge Base
