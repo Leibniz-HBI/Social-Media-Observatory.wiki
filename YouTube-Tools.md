@@ -45,3 +45,6 @@ To get the current development version from GitHub:
 # install.packages("devtools")
 devtools::install_github("soodoku/tuber", build_vignettes = TRUE)
 ```
+[Documentation and Usage](https://cran.rstudio.com/web/packages/tuber/tuber.pdf)
+
+Last tested: 14/01/2021
