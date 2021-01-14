@@ -54,7 +54,7 @@ devtools::install_github("soodoku/tuber", build_vignettes = TRUE)
 
 Last tested: 14/01/2021
 
-[**4YouTube Data API 0.0.20**](https://pypi.org/project/youtube-data-api/)
+[**4.YouTube Data API 0.0.20**](https://pypi.org/project/youtube-data-api/)
 
 > This package seeks to make thisdata source more accessible, while introducing new applications and methods to analyze this platform.This client is built for GET requests from public data on YouTube.  It does not work for updating data on YouTubeChannels you own, or getting data from managed accounts from the Reporting API.
 
@@ -89,3 +89,4 @@ yt.search('Hans Bredow Institut')
 
  [Documentations](https://github.com/mabrownnyu/youtube-data-api)
 Last tested: 14/01/2021
+
