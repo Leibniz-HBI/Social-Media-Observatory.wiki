@@ -12,6 +12,15 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 
 ### Useful Scrapers
 ![Overview](https://abload.de/img/bildschirmfoto2020-03vqj3x.png)
+| Twitter        | API based   | Last Tested    | Laguage      | GUI | Comments              |
+|----------------|-------------|----------------|--------------|-----|-----------------------|
+| Facepager      | Ver 1 and 2 | 2/2/2021       |        -     | Yes | No programming needed |
+| Twitterscraper | ver 1       | 2/2/2021       | Python       | No  | Programming needed    |
+| Twint          | x           | 2/2/2021       | Pyhton       | No  | Programming needed    |
+| twarc          | Ver 1       | 2/2/2021       | Command Line | No  | Programming needed    |
+| TwitterAPI     | Ver 2       | 2/2/2021       | Pyhton       | No  | Programming needed    |
+| tweepy         | Ver1        | 2/2/2021       | Pyhton       | No  | Programming needed    |
+| rtweet         | ver 1       | not tested yet | R            | No  | Programming needed    |
 
 **Keys**
 
