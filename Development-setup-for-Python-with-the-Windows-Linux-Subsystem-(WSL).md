@@ -2,6 +2,7 @@ How to setup a Python development environment on Windows 10? The Windows Linux s
 
 To get your Linux-based setup in Windows 10, follow these steps:
 * [Install the Windows Linux Subsystem (WSL) v2 ](https://docs.microsoft.com/de-de/windows/wsl/install-win10)
+  * In case you are experiencing issues with this step, here is some additional troubleshooting advice: login with your admin account and check again for updates; make sure to execute the kernel update as admin; if the kernel update doesn't execute, de-install and reinstall it
 * [Install Ubuntu in WSL](https://docs.microsoft.com/de-de/windows/wsl/install-win10#step-6---install-your-linux-distribution-of-choice)
 * Start and update Ubuntu: `sudo apt update`
 * [Install Miniconda within ubuntu]
