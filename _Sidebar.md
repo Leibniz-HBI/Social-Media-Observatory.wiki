@@ -18,8 +18,9 @@
 - [[Visualisation]]
 
 
-# [[Research Ethics and Law]]
-
+# Research Ethics and Law
+* [Helpful resources](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/Research-Ethics-and-Law)
+* [[SOCRATES ethics guide]]
 
 # Knowledge Base
 
