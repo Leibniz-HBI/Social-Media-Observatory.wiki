@@ -29,7 +29,7 @@
 
 # Technical Tutorials
 
-- [[Development setup for Python with the Windows Linux Subsystem (WSL)]]
+- [Windows Linux Subsystem](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/Development-setup-for-Python-with-the-Windows-Linux-Subsystem-%28WSL%29)
 - [[Development setup for Python in macOS]]
 - [Shiny tutorial](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
 - [How to use and maintain this wiki](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/How-to-use-and-maintain-the-wiki)
