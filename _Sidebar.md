@@ -1,4 +1,4 @@
-# [[Data Collection Tools]]
+# Data Collection Tools
 
 - [[Data preparation and cleaning]]
 - [[Instagram-Tools]]
