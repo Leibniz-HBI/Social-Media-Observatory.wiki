@@ -27,6 +27,7 @@
 - [[Case Studies]]
 - [[Datasets]]
 - [[Projects]]
+- [[Courses]]
 
 
 # HowTos
