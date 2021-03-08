@@ -11,7 +11,7 @@ Most of these Twitter tools connect to official Twitter APIs and therefore need 
 Some of the tools are scrapers, which do not use the official APIs. Please be aware that the use of these tools might violate Twitter's [Terms of Service](https://twitter.com/de/tos). Despite being public, Twitter data can be very personal. Ensure to inform yourself thoroughly in order to follow data protection laws and ethical guidelines that apply to your research **before** starting your data collection. 
 
 ### Useful Scrapers
-<-- ![Overview](https://abload.de/img/bildschirmfoto2020-03vqj3x.png) -->
+<!-- ![Overview](https://abload.de/img/bildschirmfoto2020-03vqj3x.png) -->
 
 | Twitter        | API based | Last Tested    | Laguage             | Interface     | Comments              |
 |----------------|-----------|----------------|---------------------|---------------|-----------------------|
