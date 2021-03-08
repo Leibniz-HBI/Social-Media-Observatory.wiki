@@ -11,13 +11,13 @@ Most of these Facebook tools are so called scrapers that work without an officia
 
 ### Useful Scrapers
 <!--- ![Overview](/image/facebook.png) -->
-| FaceBook                  | User Info | Media | Followers/ings | Location | Login | Posts | Hashtags | Metadata | Shares | API Based |
-|---------------------------|-----------|-------|----------------|----------|-------|-------|----------|----------|--------|-----------|
-| facepager                 | √         | √     | √              | √        | √     | √     | √        | √        | √      | √         |
-| Crowtangle                | √         | √     | √              | √        | √     | √     | √        | √        | √      |           |
-| FB Crawler                | √         | √     | √              | √        | √     | √     | √        | √        | √      | x         |
-| Facebook Scraper          | -         | √     | x              | x        | √     | √     | x        | x        | -      | x         |
-| Ultimate Facebook Scraper | √         | √     | √              |          |       |       |          |          | x      | x         |
+| FaceBook                                                                              | User Info | Media | Followers/ings | Location | Login | Posts | Hashtags | Metadata | Shares | API Based |
+| ------------------------------------------------------------------------------------- | --------- | ----- | -------------- | -------- | ----- | ----- | -------- | -------- | ------ | --------- |
+| [facepager](https://github.com/strohne/Facepager/)                                    | √         | √     | √              | √        | √     | √     | √        | √        | √      | √         |
+| [Crowtangle](https://www.crowdtangle.com/)                                            | √         | √     | √              | √        | √     | √     | √        | √        | √      |           |
+| [FB Crawler](https://github.com/Charleswyt/crawler)                                   | √         | √     | √              | √        | √     | √     | √        | √        | √      | x         |
+| [Facebook Scraper](https://github.com/kevinzg/facebook-scraper)                       | \-        | √     | x              | x        | √     | √     | x        | x        | \-     | x         |
+| [Ultimate Facebook Scraper](https://github.com/harismuneer/Ultimate-Facebook-Scraper) | √         | √     | √              |          |       |       |          |          | x      | x         |
 
 **Keys**
 
