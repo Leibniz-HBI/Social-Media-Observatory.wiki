@@ -17,9 +17,9 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 | ------------------------------------------------------------------- | --------- | -------------- | ------------------- | ------------- | --------------------- |
 | [Facepager](https://github.com/strohne/Facepager/)                  | V1 and V2 | 2/2/2021       | \-                  | GUI           | No programming needed |
 | [Twitterscraper](https://github.com/taspinar/twitterscraper)        | V1        | 2/2/2021       | Python              | Python Module | Programming needed    |
-| [Twint](https://github.com/twintproject/twint)                      | Scraping  | 2/2/2021       | Pyhton              | Python Module | Programming needed    |
+| [Twint](https://github.com/twintproject/twint)                      | Scraping  | 2/2/2021       | Python              | Python Module | Programming needed    |
 | [twarc](https://github.com/DocNow/twarc)                            | V1        | 2/2/2021       | Command Line/Python | Python Module | Programming needed    |
-| [TwitterAPI](https://developer.twitter.com/en/docs/twitter-api)     | V2        | 2/2/2021       | Pyhton              | Python Module | Programming needed    |
+| [TwitterAPI](https://developer.twitter.com/en/docs/twitter-api)     | V2        | 2/2/2021       | Python              | Python Module | Programming needed    |
 | [tweepy](https://www.tweepy.org/)                                   | V1        | 2/2/2021       | Python              | Python Module | Programming needed    |
 | [rtweet](https://cran.r-project.org/web/packages/rtweet/rtweet.pdf) | V1        | Not Tested Yet | R                   | R Module      | Programming needed    | 
 
