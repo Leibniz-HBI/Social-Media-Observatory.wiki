@@ -9,7 +9,7 @@ This site aims to provide a overview of all useful Tools that can be used to res
 | [Scrapy](https://github.com/scrapy/scrapy)             | √         | √              | √       | √              | \-    | √      | √    | \-       |
 | [Newspaper3k](https://github.com/codelucas/newspaper)  | √         | √              | √       | √              | x     | √      | √    | \-       |
 | [Scrape Bot](https://github.com/MarHai/ScrapeBot)      | √         | √              | √       | √              | x     | √      | √    | \-       |
-| Media Cloud                                            |           |                |         |                |       |        |      |
+| [Media Cloud](https://mediacloud.org/)                 |           |                |         |                |       |        |      |
 
 **Keys**
 * _Headline_: Scraped the Headline of an Article
