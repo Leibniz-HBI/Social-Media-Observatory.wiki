@@ -26,5 +26,4 @@ GESIS - Leibniz Institute for the Social Sciences. Data Archiving.
 
 **Researchers Saftey**
 
-Marwick, A. , Blackwell, L., & Lo, K. (2016). Best Practices for Conducting Risky Research and Protecting Yourself from Online Harassment (Data & Society Guide). New York: Data & Society Research Institute. [[https://datasociety.net/library/best-practices-for-conducting-risky-
-research]] (accessed: 08.10.2020)
+Marwick, A. , Blackwell, L., & Lo, K. (2016). Best Practices for Conducting Risky Research and Protecting Yourself from Online Harassment (Data & Society Guide). New York: Data & Society Research Institute. [[https://datasociety.net/library/best-practices-for-conducting-risky-research]] (accessed: 08.10.2020)
