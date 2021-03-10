@@ -6,7 +6,7 @@ We are currently writing an ethics guide for researching online communication an
 
 franzke, alineshakti, Bechmann, Anja, Zimmer, Michael, Ess, Charles and the Association of Internet Researchers (2020). Internet Research: Ethical Guidelines 3.0. [[https://aoir.org/reports/ethics3.pdf]] (accessed: 10.02.2020)
 
-Central University Research Ethics Committee (CUREC). Internet based research (IBR). Best Practice Guidance 06_Version 6.2.[[https://researchsupport.admin.ox.ac.uk/files/bpg06internet-basedresearchpdf]] (accessed: 08.10.2020)
+Central University Research Ethics Committee (CUREC). Internet based research (IBR). Best Practice Guidance 06_Version 6.2. [[https://researchsupport.admin.ox.ac.uk/files/bpg06internet-basedresearchpdf]] (accessed: 08.10.2020)
 
 **Data Protection**
 
