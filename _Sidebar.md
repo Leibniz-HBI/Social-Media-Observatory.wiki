@@ -19,8 +19,8 @@
 
 
 # Research Ethics and Law
-* [[Helpful resources]]
-* [[SOCRATES ethics guide]]
+* [[Helpful Resources]]
+* [[SOCRATES Ethics Guide]]
 
 # Knowledge Base
 
