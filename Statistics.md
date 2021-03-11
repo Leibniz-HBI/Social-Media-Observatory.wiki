@@ -23,6 +23,8 @@ R can be found in GNU General Public license so that its user can copy, modify o
 - Less speed 
 - Bad way to handle data
 
+* [Documentation](https://www.r-project.org/other-docs.html)
+
 # Python + pandas
 
 Pandas is a python library contains high level data structure and manipulation tools to analysis data in python easily.Build on the top of the Numpy, pandas have advantages to use all Numpy supported applications.
