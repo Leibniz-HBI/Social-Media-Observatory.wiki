@@ -80,7 +80,7 @@ The difference between all of the version is how many variables is allowed in me
 
 ## References:
 
- [1] Roger D Peng. 2015. R Programming for Data Science, 1st ed. Leanpub
- [2] Chambers, J. 2008. Software for Data Analysis: Programming with R. New York: Springer. 
- [3] Wes Mckinney. 2012 . Python for Data Analysis, Sebaastopol: O'Reilly
- [4] Sophia Rabe H, Brian E. 2007. A Handbook of Statistical Analysis Using Stata. Chapman & Hall
+##### [1] Roger D Peng. 2015. R Programming for Data Science, 1st ed. Leanpub
+##### [2] Chambers, J. 2008. Software for Data Analysis: Programming with R. New York: Springer. 
+##### [3] Wes Mckinney. 2012 . Python for Data Analysis, Sebaastopol: O'Reilly
+##### [4] Sophia Rabe H, Brian E. 2007. A Handbook of Statistical Analysis Using Stata. Chapman & Hall
