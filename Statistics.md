@@ -1,22 +1,22 @@
 # R for statistics
 
-R is a programming language which is widely used in all over the world.It is mostly popular for its open source resources. The source code of 
-R can be found in GNU General Public license so that its user can copy, modify or redistributed the software as long as the source code made available.[1][2] 
+R is a programming language that is widely used all over the world. It is mostly popular for its open-source resources. The source code of 
+R can be found in the GNU General Public license so that its user can copy, modify, or redistributed the software as long as the source code is made available.[1][2] 
 
 ### The basics features of R
 
 - Opens source 
 - Many statistical packages with graphics capabilities 
 - Various machine learning operation libraries 
-- Sophisticates graphics using ggplot2
+- Sophisticated graphics using ggplot2
 
 ### Packages of R
 
-- Base package contains all fundamental functions including utils, stats,datasets, graphics,
-  grDevices, grid, methods, toolsm parallel, compiler, splines etc.
+- Base package contains all fundamental functions including utils, stats, datasets, graphics,
+  grDevices, grid, methods, toolsm parallel, compiler, splines, etc.
 
-- More recommender package would be boot, class, cluster, codetools, foreign, lattice, mgcd, 
-  Matirx, nnet, MASS, spatial, survival, rpart etc
+- More recommender package would be boot, class, cluster, code tools, foreign, lattice, mgcd, 
+  Matrix, nnet, MASS, spatial, survival, rpart, etc
 
 ### Limitation of R
 
@@ -28,14 +28,14 @@ R can be found in GNU General Public license so that its user can copy, modify o
 
 # Python + pandas
 
-Pandas is a python library contains high level data structure and manipulation tools to analysis data in python easily.Build on the top of the Numpy, pandas have advantages to use all Numpy supported applications.[3]
+Pandas is a python library that contains high-level data structure and manipulation tools to analyze data in python easily. Build on the top of the Numpy, pandas have the advantage to use all Numpy supported applications.[3]
 
 Advantages of pandas:
 
 - Labeled axes supported data structure 
 - Time series functionality 
-- Merge or other common operation which is popular in other data bases like SQL
-- Arithmeic operation in meta data
+- Merge or other common operation which is popular in other databases like SQL
+- Arithmetic operation in metadata
 - Easy to handle missing  data
 
 * Installing Pandas
@@ -51,19 +51,19 @@ pip install pandas
 
 # [Stata](https://www.stata.com/)
 
-Stata is statistical programing language which is very popular all over the world. It is referrered as stat package like SPSS, SAS or eViews. Stata can be found in following version.[4]
+Stata is a statistical programing language that is very popular all over the world. It is referred to as stat packages like SPSS, SAS, or eViews. Stata can be found in the following version.[4]
 
 - Standard version (Stata/IC) limited to 2047 variable in memory
 - Extended version (Stata/SE) more than 2047 variable in memory
 - Multiprocessing version (Stata/MP) more than 2047 variable in memory
 
-The difference between all of the version is how many variables is allowed in memory. Stata is a command line driven system that has a graphical environment
+The difference between all of the version is how many variables are allowed in memory. Stata is a command-line driven system that has a graphical environment
 
 ### Advantages of STATA:
 
 - Data manipulation: 
 
-  Cleaning up, creating new variable, summary data sets, merging data sets, reshaping data from long to wide can be data very easily using some        
+  Cleaning up, creating a new variable, summary data sets, merging data sets, reshaping data from long to wide can be data very easily using some        
   simple command
 
 
@@ -76,11 +76,11 @@ The difference between all of the version is how many variables is allowed in me
 
   Can produce 2-D Graphs in several methods. Also produce heatmaps 
 
-- New Stata v16 has option to integrate python in the interface   
+- New Stata v16 has the option to integrate python into the interface   
 
 ## References:
 
 ##### [1] Roger D Peng. 2015. R Programming for Data Science, 1st ed. Leanpub
 ##### [2] Chambers, J. 2008. Software for Data Analysis: Programming with R. New York: Springer. 
-##### [3] Wes Mckinney. 2012 . Python for Data Analysis, Sebaastopol: O'Reilly
+##### [3] Wes Mckinney. 2012. Python for Data Analysis, Sebastopol: O'Reilly
 ##### [4] Sophia Rabe H, Brian E. 2007. A Handbook of Statistical Analysis Using Stata. Chapman & Hall
