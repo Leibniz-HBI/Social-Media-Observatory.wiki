@@ -59,25 +59,6 @@ Stata is a statistical programing language that is very popular all over the wor
 
 The difference between all of the version is how many variables are allowed in memory. Stata is a command-line driven system that has a graphical environment
 
-### Advantages of STATA:
-
-- Data manipulation: 
-
-  Cleaning up, creating a new variable, summary data sets, merging data sets, reshaping data from long to wide can be data very easily using some        
-  simple command
-
-
-- Statistics:
-
- Using Stata we can solve very complex statistical operation like t-test, regression, ANOVA, univariate, multivariate data analysis, time series  
- simulations etc.
-
-- Graphics:
-
-  Can produce 2-D Graphs in several methods. Also produce heatmaps 
-
-- New Stata v16 has the option to integrate python into the interface   
-
 ## References:
 
 ##### [1] Roger D Peng. 2015. R Programming for Data Science, 1st ed. Leanpub
