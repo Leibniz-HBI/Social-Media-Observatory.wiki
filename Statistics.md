@@ -5,7 +5,7 @@ R can be found in the GNU General Public license so that its user can copy, modi
 
 ### The basics features of R
 
-- Opens source 
+- Open source 
 - Many statistical packages with graphics capabilities 
 - Various machine learning operation libraries 
 - Sophisticated graphics using ggplot2
