@@ -49,15 +49,6 @@ pip install pandas
 ```
 * [Documentation](https://pandas.pydata.org/docs/)
 
-# [Stata](https://www.stata.com/)
-
-Stata is a statistical programing language that is very popular all over the world. It is referred to as stat packages like SPSS, SAS, or eViews. Stata can be found in the following version.[4]
-
-- Standard version (Stata/IC) limited to 2047 variable in memory
-- Extended version (Stata/SE) more than 2047 variable in memory
-- Multiprocessing version (Stata/MP) more than 2047 variable in memory
-
-The difference between all of the version is how many variables are allowed in memory. Stata is a command-line driven system that has a graphical environment
 
 ## References:
 
