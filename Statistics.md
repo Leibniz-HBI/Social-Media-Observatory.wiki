@@ -1,3 +1,5 @@
+Python and R are one of the widely used programming languages in the field of statistics and data science. As they are both open source and free to download, people can easily use them for statistics and data science
+
 # R for statistics
 
 R was initially used mostly in academia. R is great for exploratory data analysis. Among all the community R is popular in Statistician, engineers and scientists without computer programming skills. All kind of statistical tests and models can easily used in R. its easier to learn R as beginners, so as users who are aleraedy experienced finds R easy.
@@ -46,31 +48,48 @@ RStudio is most popular IDE among the R users
 
 # Python + pandas
 
-Pandas is a python library that contains high-level data structure and manipulation tools to analyze data in python easily. Build on the top of the Numpy, pandas have the advantage to use all Numpy supported applications.[3]
+Python is used by the programmers who dealt with data analysis, statistical techniques or by developers. Python can be used as single tool that can be integrates with every part of your workflow. Python is really flexible for beginner to build anything that was never build before.
+### Usability:
 
-Advantages of pandas:
+- Coding debugging easy due to simple syntax
+- People who come from a computer science background may find python more naturally then R
+- Indentation easily reflects by the code meaning 
 
-- Labeled axes supported data structure 
-- Time series functionality 
-- Merge or other common operation which is popular in other databases like SQL
-- Arithmetic operation in metadata
-- Easy to handle missing  data
+### Ecosystem:
 
-* Installing Pandas
+- Python code is clear and easy to interpret
+- Good with data science, machine learning which are also integrated with web frameworks
+- Python package index PyPi and anaconda are repositories of python software with all libraries.
+Where user can also contribute 
 
-The standard Python distribution does not come with the Pandas module. To use this 3rd party module, you must install it.
-The nice thing about Python is that it comes bundled with a tool called pip that can be used for the installation of Pandas. The do the installation, you need to run the following command:
+### Advantages: 
 
-```
-pip install pandas
+- General purpose programming language which can be used strongly in data analysis
+- Popular among the users for its code readability
+- Great for math and statistical computation 
 
-```
-* [Documentation](https://pandas.pydata.org/docs/)
+### Disadvantages:
+
+- Doesn’t have as many as libraries dedicated to data science as R
+- Requires testing as error can be show up in runtime
+- Visualization results are not as eye pleasing compare to R
+
+### Popular libraries:
+
+- Pandas specialized to handle data
+- SciPy and NumPy used for computational scientific purpose 
+- Scikit-learn dedicated for machine learning
+- Matplotlib and seaborn to make graphics 
+- Statsmodels to explore statistical models and perform statistical tests and unit test
+
+### IDE
+
+More popular IDE for python is jupyter notebooks, spyder, vs code
+
+###Communities:
+
+-[Stack overflow]( https://stackoverflow.com/tags/python/info)
+-[Reddit Python]( https://www.reddit.com/r/Python/)
+-[Pydata]( https://pydata.org/)
 
 
-## References:
-
-##### [1] Roger D Peng. 2015. R Programming for Data Science, 1st ed. Leanpub
-##### [2] Chambers, J. 2008. Software for Data Analysis: Programming with R. New York: Springer. 
-##### [3] Wes Mckinney. 2012. Python for Data Analysis, Sebastopol: O'Reilly
-##### [4] Sophia Rabe H, Brian E. 2007. A Handbook of Statistical Analysis Using Stata. Chapman & Hall
