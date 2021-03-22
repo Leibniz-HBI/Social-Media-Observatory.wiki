@@ -86,10 +86,10 @@ Where user can also contribute
 
 More popular IDE for python is jupyter notebooks, spyder, vs code
 
-###Communities:
+### Communities:
 
--[Stack overflow]( https://stackoverflow.com/tags/python/info)
--[Reddit Python]( https://www.reddit.com/r/Python/)
--[Pydata]( https://pydata.org/)
+- [Stack overflow]( https://stackoverflow.com/tags/python/info)
+- [Reddit Python]( https://www.reddit.com/r/Python/)
+- [Pydata]( https://pydata.org/)
 
 
