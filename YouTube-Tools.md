@@ -15,7 +15,7 @@ Useful Scrapers :
 | [Facepager](https://github.com/strohne/Facepager)                              | √         | √     | √              | √            | √     | √        | x             | √         |
 | [vosonSML](http://vosonlab.net/SocialMediaLab)                                 | √         | √     | √              | √            |   √     |    -       |               |           |
 | [Tuber](https://cran.r-project.org/web/packages/tuber/vignettes/tuber-ex.html) | √         | √     | √              | √            | √     | √        |               | √         |
-| [Youtube Data API](https://developers.google.com/youtube/v3)                   | √         | √     | √              | √            | √     | √        |               | √         |
+| [Youtube Data API](https://pypi.org/project/youtube-data-api/)                 | √         | √     | √              | √            | √     | √        |               | √         |
 
 * _-_: The scraper will only partially pull the Data but not fully.<br>
 * _x_: The scraper is not able to fetch the described data <br>
