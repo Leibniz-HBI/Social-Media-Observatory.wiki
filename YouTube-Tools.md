@@ -13,7 +13,7 @@ Useful Scrapers :
 | YOUTUBE                                                                        | User Info | Media | Likes/Dislikes | Login Module | Posts | Metadata | Private feeds | API based |
 | ------------------------------------------------------------------------------ | --------- | ----- | -------------- | ------------ | ----- | -------- | ------------- | --------- |
 | [Facepager](https://github.com/strohne/Facepager)                              | √         | √     | √              | √            | √     | √        | x             | √         |
-| [vosonSML](http://vosonlab.net/SocialMediaLab)                                 |           |       |                |              |       |          |               |           |
+| [vosonSML](http://vosonlab.net/SocialMediaLab)                                 | √         | √     | √              | √            |   √     |    -       |               |           |
 | [Tuber](https://cran.r-project.org/web/packages/tuber/vignettes/tuber-ex.html) | √         | √     | √              | √            | √     | √        |               | √         |
 | [Youtube Data API](https://developers.google.com/youtube/v3)                   | √         | √     | √              | √            | √     | √        |               | √         |
 
