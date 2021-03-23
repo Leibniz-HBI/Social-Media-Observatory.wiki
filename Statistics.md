@@ -3,7 +3,7 @@ One of the first major decisions to make when getting into data analysis is abou
 
 # R for statistics
 
-R was initially used mostly in academia. R is great for exploratory data analysis. Among all the community R is popular among Statisticians, engineers, and scientists without computer programming skills. All kind of statistical tests and models can easily be used in R. its easier to learn R as beginners, so as users who are already experienced finds R easy.
+R was initially used mostly in academia before but nowadays it is great for exploratory data analysis. Among all the community R is more preferable to Statisticians, engineers, and scientists without computer programming skills. All kind of statistical tests and models can easily be used in R. its easier to learn R as beginners, so as users who are already experienced finds R easy.
 
 ### Usability:
 
@@ -25,7 +25,7 @@ R was initially used mostly in academia. R is great for exploratory data analysi
 
 ### Disadvantages:
 
-- People from no technical background finds it as little bit difficult as R is developed by statisticians 
+- People from no technical background finds it as a little bit difficult as R is developed by statisticians 
 - Can be considered slow code and poorly written
 - Not very popular for deep learning and NLP
 
