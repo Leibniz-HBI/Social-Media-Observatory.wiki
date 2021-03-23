@@ -6,14 +6,23 @@ To get your Linux-based setup in Windows 10, follow these steps:
 * [Install Ubuntu in WSL](https://docs.microsoft.com/de-de/windows/wsl/install-win10#step-6---install-your-linux-distribution-of-choice)
 * Start and update Ubuntu: `sudo apt update`
 
-Miniconda 
-* [Install Miniconda within ubuntu]
-* [Create a conda env] to get a python virtual environment
+Pipenv
+* [Install Pipenv](https://pipenv.pypa.io/en/latest/install/#installing-pipenv)
+* [Make yourself familiar with the basics of Pipenv](https://pipenv.pypa.io/en/latest/basics/)
+* It's recommended to create a new environment with pipenv for every project
+* If you want to work with different Python versions in your environments, [install pyenv](https://github.com/pyenv/pyenv#installation)
 
 Visual Studio Code
 * Install Visual Studio Code in Windows 
 * Install WSL extension for VSC
 
+(optional)
+Miniconda
+* [Install Miniconda within ubuntu]
+* [Create a conda env] to get a python virtual environment
+
+
+(optional)
 Docker
 * Install and setup [Docker](https://www.docker.com):
   * [Update to Windows 10 build 2004 or later](https://www.microsoft.com/en-us/software-download/windows10)
