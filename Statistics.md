@@ -27,11 +27,11 @@ R was initially used mostly in academia before but nowadays it is great for expl
 
 - People from no technical background finds it as a little bit difficult as R is developed by statisticians 
 - Can be considered slow code and poorly written
-- Not very popular for deep learning and NLP
+- Compared to Python, not as popular for sophisticated NPL applications 
 
 ### Popular libraries:
 
-- Dplyr, tidyr and data.table to manipulate data
+- Data manipulation: Dplyr, tidyr and data.table 
 - Stringr to manipulate string 
 - Zoo to work with time series 
 - Caret for machine learning  
