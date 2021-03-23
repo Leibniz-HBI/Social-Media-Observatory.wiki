@@ -9,7 +9,7 @@ To get your Linux-based setup in Windows 10, follow these steps:
 Pipenv
 * [Install Pipenv](https://pipenv.pypa.io/en/latest/install/#installing-pipenv)
 * [Make yourself familiar with the basics of Pipenv](https://pipenv.pypa.io/en/latest/basics/)
-* It's recommended to create a new environment with pipenv for every project
+* It's recommended to create a new environment with pipenv for each project
 * If you want to work with different Python versions in your environments, [install pyenv](https://github.com/pyenv/pyenv#installation)
 
 Visual Studio Code
