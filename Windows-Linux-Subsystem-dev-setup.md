@@ -18,8 +18,8 @@ Visual Studio Code
 
 (optional)
 Install Miniconda, an alternative to pipenv that is preferrable to install some tools
-* [Install Miniconda within ubuntu]
-* [Create a conda env] to get a python virtual environment
+* [Install Miniconda within Ubuntu](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
+* [Create a conda env](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html#managing-environments) to get a python virtual environment
 
 
 (optional)
