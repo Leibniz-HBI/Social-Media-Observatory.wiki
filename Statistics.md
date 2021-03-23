@@ -8,7 +8,7 @@ R was initially used mostly in academia and is nowadays popular among social sci
 ### Usability:
 
 - People without coding experience finds R easy to learn (especially as RStudio provides a great environment to work in, see below under IDE for more information)
-- Statistical models can be build using very few lines of code.
+- Statistical models can be build using very few lines of code
 
 
 ### Advantages:
