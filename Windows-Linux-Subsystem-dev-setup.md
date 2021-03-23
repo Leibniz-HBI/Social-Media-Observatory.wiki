@@ -17,7 +17,7 @@ Visual Studio Code
 * Install WSL extension for VSC
 
 (optional)
-Miniconda
+Install Miniconda, an alternative to pipenv that is preferrable to install some tools
 * [Install Miniconda within ubuntu]
 * [Create a conda env] to get a python virtual environment
 
