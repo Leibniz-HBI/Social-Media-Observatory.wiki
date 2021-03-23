@@ -3,31 +3,26 @@ One of the first major decisions to make when getting into data analysis is abou
 
 # R for statistics
 
-R was initially used mostly in academia before but nowadays it is great for exploratory data analysis. Among all the community R is more preferable to Statisticians, engineers, and scientists without computer programming skills. All kind of statistical tests and models can easily be used in R. its easier to learn R as beginners, so as users who are already experienced finds R easy.
+R was initially used mostly in academia and is nowadays popular among statisticians, engineers, and scientists without computer programming skills. It is great for exploratory data analysis and all kind of statistical tests and models can easily be implemented.
 
 ### Usability:
 
-- People without coding experience finds R easier than another programming.
-- Statistical model can be build using very few lines of code.
-- Same piece of function can be written in several ways 
+- People without coding experience finds R easy to learn (especially as RStudio provides a great environment to work in, see below under IDE for more information)
+- Statistical models can be build using very few lines of code.
 
-### Ecosystems:
-
-- Allows the user to strings their workflow which is good for data analysis
-- Packages are a collection of R functions and compiled code. 
-- Packages are available at [CRAN]( https://cran.r-project.org/mirrors.html) , [Bioconductor]( https://www.bioconductor.org/) packages for   bioinformatics and in Github
 
 ### Advantages:
 
-- Very popular for visualization 
-- Good amounts of functionalities for data science 
-- Great for statistical models and tests
+- Great for statistical models and tests as well as exploratory data analysis 
+- Very popular for visualization
+- Good amounts of functionalities for data science
+
 
 ### Disadvantages:
 
-- People from no technical background finds it as a little bit difficult as R is developed by statisticians 
-- Can be considered slow code and poorly written
-- Compared to Python, not as popular for sophisticated NPL applications 
+- In general, less popular than Python and less of a multifunctional tool beyond data science
+- Compared to Python, not as popular for sophisticated NPL applications
+- For some functionalities, it can be considered as comparable slow and poorly written code
 
 ### Popular libraries:
 
@@ -39,7 +34,13 @@ R was initially used mostly in academia before but nowadays it is great for expl
 
 ### IDE
 
-RStudio is the most popular IDE among the R users 
+Writing code can be a messy task and to get some support on this, programmers rely on some shortcuts and helpful tools to get the work done. An IDE (integrated development environment) can combine several functions and tools like a code editor, syntax highlighting, autocomplete and debugging to make your life easier. Especially when you are a beginner (and all this stuff just mentioned sounds kinda confusing for you) they are a must have. For R, RStudio is by far the most popular IDE and it’s great, actually!
+
+### Ecosystems:
+
+- Packages are a collection of R functions and compiled code, usually provided by the community. This work by others allows you execute complex tasks with just a few lines of codes, as you profit from the shared effort by your fellow R coders.  
+- Packages are available at [CRAN]( https://cran.r-project.org/mirrors.html) and at the Github pages of the developers
+- For more advanced users, R has a rich ecosystem of functionalities to enable a smooth stringing of your data analysis workflow  
 
 ### Communities:
 - [Stack overflow]( https://stackoverflow.com/tags/r/info)
@@ -85,7 +86,7 @@ Where user can also contribute
 
 ### IDE
 
-More popular IDE for python is jupyter notebooks, spyder, vs code
+Similar to RStudio for R, also python has some IDEs which can support your workflow and are especially useful for beginners. Examples for more popular IDEs for python are jupyter notebooks, spyder, vs code
 
 ### Communities:
 
