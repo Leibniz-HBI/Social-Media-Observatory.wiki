@@ -3,7 +3,7 @@ One of the first major decisions to make when getting into data analysis is abou
 
 # R for statistics
 
-R was initially used mostly in academia and is nowadays popular among statisticians, engineers, and scientists without computer programming skills. It is great for exploratory data analysis and all kind of statistical tests and models can easily be implemented.
+R was initially used mostly in academia and is nowadays popular among social science scholars, statisticians, engineers, and scientists without strong computer programming skills. It is great for exploratory data analysis and all kind of statistical tests and models can easily be implemented.
 
 ### Usability:
 
