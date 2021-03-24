@@ -29,17 +29,17 @@ R was initially used mostly in academia and is nowadays popular among social sci
 - Data manipulation: [Dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html), [tidyr](https://tidyr.tidyverse.org/) and [data.table](https://cran.r-project.org/web/packages/data.table/data.table.pdf) 
 - String manipulation: [Stringr](https://cran.r-project.org/web/packages/stringr/vignettes/stringr.html) 
 - Time series: [Zoo](https://cran.r-project.org/web/packages/zoo/zoo.pdf) 
-- Machine learning: [caret](https://topepo.github.io/caret/)  also known as classification and regression training. this package contains tools for data splitting, pre-processing, feature selection, model tuning using resampling, variable importance estimation.
+- Machine learning: [caret](https://topepo.github.io/caret/) is also known as classification and regression training. this package contains tools for data splitting, pre-processing, feature selection, model tuning using resampling, variable importance estimation.
 - visualization: [ggplot2](https://cran.r-project.org/web/packages/ggplot2/ggplot2.pdf)
 - Nlp and text analysis: [Qunteda](https://quanteda.io/), [Text2vec](http://text2vec.org/), [Tidytext](https://cran.r-project.org/web/packages/tidytext/vignettes/tidytext.html)
 
 ### IDE
 
-Writing code can be a messy task and to get some support on this, programmers rely on some shortcuts and helpful tools to get the work done. An IDE (integrated development environment) can combine several functions and tools like a code editor, syntax highlighting, autocomplete and debugging to make your life easier. Especially when you are a beginner (and all this stuff just mentioned sounds kinda confusing for you) they are a must have. For R, RStudio is by far the most popular IDE and it’s great, actually!
+Writing code can be a messy task and to get some support on this, programmers rely on some shortcuts and helpful tools to get the work done. An IDE (integrated development environment) can combine several functions and tools like a code editor, syntax highlighting, autocomplete, and debugging to make your life easier. Especially when you are a beginner (and all this stuff just mentioned sounds kinda confusing for you)a must-have one. For R, RStudio is by far the most popular IDE and it’s great, actually!
 
 ### Ecosystems:
 
-- Packages are a collection of R functions and compiled code, usually provided by the community. This work by others allows you execute complex tasks with just a few lines of codes, as you profit from the shared effort by your fellow R coders.  
+- Packages are a collection of R functions and compiled code, usually provided by the community. This work by others allows you to execute complex tasks with just a few lines of codes, as you profit from the shared effort by your fellow R coders.  
 - Packages are available at [CRAN]( https://cran.r-project.org/mirrors.html) and at the Github pages of the developers
 - For more advanced users, R has a rich ecosystem of functionalities to enable a smooth stringing of your data analysis workflow  
 
@@ -58,13 +58,6 @@ Python is used by programmers who dealt with data analysis, statistical techniqu
 - People who come from a computer science background may find python more naturally than R
 - Indentation easily reflects by the code meaning 
 
-### Ecosystem:
-
-- Python code is clear and easy to interpret
-- Good with data science, machine learning which is also integrated with web frameworks
-- Python package index PyPi and anaconda are repositories of python software with all libraries.
-Where user can also contribute 
-
 ### Advantages: 
 
 - General-purpose programming language which can be used strongly in data analysis
@@ -79,15 +72,16 @@ Where user can also contribute
 
 ### Popular libraries:
 
-- Pandas specialized to handle data
-- SciPy and NumPy used for computational scientific purpose 
-- Scikit-learn dedicated to machine learning
-- Matplotlib and seaborn to make graphics 
-- Statsmodels to explore statistical models and perform statistical tests and unit test
+- Handling data: [Pandas](https://pandas.pydata.org/docs/user_guide/index.html)
+- Computational scientific purpose: [SciPy](https://docs.scipy.org/doc/scipy/reference/) and [NumPy](https://numpy.org/doc/) 
+- Machine learning: [Scikit-learn](https://scikit-learn.org/stable/tutorial/basic/tutorial.html) 
+- Visualization: [Matplotlib](https://matplotlib.org/stable/contents.html) and [seaborn](https://seaborn.pydata.org/tutorial.html) 
+- Statistical test and unit test:[Statsmodels](https://www.statsmodels.org/stable/index.html)
+- NLP and Text analysis: [NlTK](https://www.nltk.org/), [spaCy](https://spacy.io/), [TextBlop](https://textblob.readthedocs.io/en/dev/) 
 
 ### IDE
 
-Similar to RStudio for R, also python has some IDEs which can support your workflow and are especially useful for beginners. Examples for more popular IDEs for python are jupyter notebooks, spyder, vs code
+Similar to RStudio for R, also python has some IDEs which can support your workflow and are especially useful for beginners. Examples of more popular IDEs for python are jupyter notebooks, spyder, vs code
 
 ### Communities:
 
