@@ -98,3 +98,20 @@ yt.search('Hans Bredow Institut')
  [Documentations](https://github.com/mabrownnyu/youtube-data-api)
 Last tested: 14/01/2021
 
+[**5.YTDT**](https://tools.digitalmethods.net/netvizz/youtube/index.php)
+
+Is know as youtube data tools collection of modules that can extract data from youtube using youtube apiv3. It is developed by the university of Amsterdam and the digital methods initiative. It contains five different modules channel info, channel network, video list, video info and comments, video network. this tool can be considered as beginners as it does no required no prior coding 
+
+
+### Features
+ 
+- [Channel info](https://tools.digitalmethods.net/netvizz/youtube/mod_channel_info.php), [channel search](https://tools.digitalmethods.net/netvizz/youtube/mod_channels_search.php), [video info, and comments](https://tools.digitalmethods.net/netvizz/youtube/mod_video_info.php) can be extracted using YTDT
+- Two modules can be run at the same time using the command line if the tools are installed in the user server 
+- No prior coding need. one can simply use all the dashboard modules.
+### Limitation:
+- Data generated in tab file which has to convert CSV for further analysis. Some times conversion can cause information loss
+- Since it runs under youtube api v3 so it has certain limitation 
+- Difficult to scrape reply of comments
+
+ [Documentations](https://tools.digitalmethods.net/netvizz/youtube/faq.php)
+Last tested: 24/03/2021
