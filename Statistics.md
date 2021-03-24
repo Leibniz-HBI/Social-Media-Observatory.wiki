@@ -83,6 +83,14 @@ Python is used by programmers who dealt with data analysis, statistical techniqu
 
 Similar to RStudio for R, also python has some IDEs which can support your workflow and are especially useful for beginners. Examples of more popular IDEs for python are jupyter notebooks, spyder, vs code
 
+
+### Ecosystem:
+
+- Python code is clear and easy to interpret
+- Good with data science, machine learning which is also integrated with web frameworks
+- Python package index PyPi and anaconda are repositories of python software with all libraries.
+Where user can also contribute 
+
 ### Communities:
 
 - [Stack overflow]( https://stackoverflow.com/tags/python/info)
