@@ -1,9 +1,9 @@
 1. Check whether you're eligible for this API Track:
 
-    > Apply as an Academic researcher if you’re...\
-    > * Employed as an academic researcher, post-doc, professor, or fellow.\
-    > * A master's student working on a thesis.\
-    > * A PhD candidate working on their dissertation.\
+    > Apply as an Academic researcher if you’re...
+    > * Employed as an academic researcher, post-doc, professor, or fellow.
+    > * A master's student working on a thesis.
+    > * A PhD candidate working on their dissertation.
     > * Affiliated with an academic institution AND have a clearly defined project.
 
     (https://developer.twitter.com/en/portal/petition/academic/is-it-right-for-you)
