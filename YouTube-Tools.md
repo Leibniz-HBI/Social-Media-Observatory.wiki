@@ -98,7 +98,8 @@ yt.search('Hans Bredow Institut')
 * Comments 
 * Time stamp
 
- [Documentations](https://github.com/mabrownnyu/youtube-data-api)
+[Documentations](https://github.com/mabrownnyu/youtube-data-api)
+
 Last tested: 14/01/2021
 
 [**5. YTDT**](https://tools.digitalmethods.net/netvizz/youtube/index.php)
@@ -116,5 +117,6 @@ Is know as youtube data tools collection of modules that can extract data from y
 - Since it runs under youtube api v3 so it has certain limitation 
 - Difficult to scrape reply of comments
 
- [Documentations](https://tools.digitalmethods.net/netvizz/youtube/faq.php)
+[Documentations](https://tools.digitalmethods.net/netvizz/youtube/faq.php)
+
 Last tested: 24/03/2021
