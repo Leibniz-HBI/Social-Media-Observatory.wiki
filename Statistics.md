@@ -3,11 +3,11 @@ One of the first major decisions to make when getting into data analysis is abou
 
 # R for statistics
 
-R was initially used mostly in academia and is nowadays popular among social science scholars, statisticians, engineers, and scientists without strong computer programming skills. It is great for exploratory data analysis and all kind of statistical tests and models can easily be implemented.
+R was initially used mostly in academia and is nowadays popular among social science scholars, statisticians, engineers, and scientists without strong computer programming skills. It is great for exploratory data analysis and all kinds of statistical tests and models can easily be implemented.
 
 ### Usability:
 
-- People without coding experience finds R easy to learn (especially as RStudio provides a great environment to work in, see below under IDE for more information)
+- visualization tools of r can be very eye-pleasing compare to other programming libraries 
 - Statistical models can be build using very few lines of code
 
 
@@ -26,11 +26,12 @@ R was initially used mostly in academia and is nowadays popular among social sci
 
 ### Popular libraries:
 
-- Data manipulation: Dplyr, tidyr and data.table 
-- Stringr to manipulate string 
-- Zoo to work with time series 
-- Caret for machine learning  
-- ggplot2 for visualization  
+- Data manipulation: [Dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html), [tidyr](https://tidyr.tidyverse.org/) and [data.table](https://cran.r-project.org/web/packages/data.table/data.table.pdf) 
+- String manipulation: [Stringr](https://cran.r-project.org/web/packages/stringr/vignettes/stringr.html) 
+- Time series: [Zoo](https://cran.r-project.org/web/packages/zoo/zoo.pdf) 
+- Machine learning: [caret](https://topepo.github.io/caret/)  also known as classification and regression training. this package contains tools for data splitting, pre-processing, feature selection, model tuning using resampling, variable importance estimation.
+- visualization: [ggplot2](https://cran.r-project.org/web/packages/ggplot2/ggplot2.pdf)
+- Nlp and text analysis: [Qunteda](https://quanteda.io/), [Text2vec](http://text2vec.org/), [Tidytext](https://cran.r-project.org/web/packages/tidytext/vignettes/tidytext.html)
 
 ### IDE
 
