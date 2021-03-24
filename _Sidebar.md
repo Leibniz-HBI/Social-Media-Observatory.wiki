@@ -36,3 +36,4 @@
 - [[Windows Linux Subsystem dev setup]]
 - [[macOS dev setup for python]]
 - [How to use and maintain this wiki](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/How-to-use-and-maintain-the-wiki)
+- [[Apply for the Twitter Academic API Track]]
