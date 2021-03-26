@@ -1,3 +1,5 @@
+# A little step by step guide
+
 1. Start your day, don't forget to have a good breakfast!
 2. [Have a look at all issues assigned to you](https://github.com/issues/assigned?q=user:Leibniz-HBI%20is:open%20is:issue%20archived:false).
     1. If no issues are present, have a look around in your projects if any issues look interesting to you.
@@ -11,3 +13,8 @@
 10. If reviewer is satisfied and has not closed the issue, close the issue (if applicable with a reference to the finished work).
 
 Bonus: Create issues for problems you encounter on the way but cannot solve right now.
+
+# Further recommendations
+
+* Nobody expects you to check your work mails more often than once or twice per day. So turn off those notifications and close your mail programme.
+* Use Keybase/text/calls for time-critical communication.
