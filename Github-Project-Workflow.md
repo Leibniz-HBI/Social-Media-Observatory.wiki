@@ -8,7 +8,7 @@
 5. Work on the task. If it's code-related, work on a git branch that contains the issue title and number in its name.
 6. When finished, or if you need feedback, post your results in the issue thread or in Keybase and ask for feedback.
 7. If feedback "More work needed --> step 4
-8. If feedback "ready for final review" --> Make a pull request and ask for a final review.
+8. If feedback "ready for final review" --> Make a pull request and/or ask for a final review.
 9. If reviewer asks for more work --> step 4
 10. If reviewer is satisfied and has not closed the issue, close the issue (if applicable with a reference to the finished work).
 
