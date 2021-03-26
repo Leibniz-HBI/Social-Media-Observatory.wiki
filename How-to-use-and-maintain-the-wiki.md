@@ -2,9 +2,11 @@
 
 The search function is a bit hidden.
 
-1.  Use the search box of Github in the upper left.
+1.  Use the search box of Github (likely in the upper left).
 2.  Type your search term and choose "Search this repository".
+    
     [[images/searchbar.png]]
+
 3.  On the results page choose the "Wiki" tab.
     
     [[images/wiki_tab.png]]
@@ -15,7 +17,7 @@ The search function is a bit hidden.
 
 1. Navigate to the page
 2. Click edit
-3. The recommended and easiest way to edit this wiki is "Markdown" (in a dropdown above the editor). Tutorials for this can be found [here](https://help.github.com/en/articles/about-writing-and-formatting-on-github) and [here](https://guides.github.com/features/mastering-markdown/).
+3. The recommended and easiest way to edit this wiki is "Markdown" (in a dropdown above the editor). Tutorials for this can be found [here](https://commonmark.org/help/) (simple, interactive), [here](https://help.github.com/en/articles/about-writing-and-formatting-on-github) and [here](https://guides.github.com/features/mastering-markdown/) (both more detailed, and including Github-specific extras).
 
 ## Create and Link to a new page
 
