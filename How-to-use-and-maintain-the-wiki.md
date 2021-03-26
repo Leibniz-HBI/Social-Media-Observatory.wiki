@@ -41,3 +41,6 @@ Creating red links to not-yet-existing pages in a text is a good way to mark TO 
 1. Clone the wiki as a repository with the link provided on the right (e.g. with the Github Desktop Client)
 2. The articles will be downloaded as text-files (in Markdown) in the project folder.
 
+## Export to ['pretty' wiki](https://smo-wiki.leibniz-hbi.de)
+
+Only authorised members of the SMO core team with push access to the page's [repository](https://github.com/Leibniz-HBI/smo-wiki) can do that, following the instructions in the [README](https://github.com/Leibniz-HBI/smo-wiki/blob/main/README.md#how-to-update-the-pretty-wiki-with-changes-from-the-original-wiki) there. Raise an issue there if you think a change from here needs to be urgently reviewed and included in the pretty version.
