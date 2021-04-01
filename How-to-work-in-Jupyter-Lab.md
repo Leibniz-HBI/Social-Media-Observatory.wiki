@@ -1,6 +1,16 @@
-# Install/uninstall virtual environments created with pipenv
+# Install Jupyter Lab
 
-While it is possible to simply install and run `jupyter-lab` within a virtualenv, it is maybe not desirable to install the whole jupyter-lab package for every single project environment. A more elegant solution is to install a so-called 'kernelspec' that points your system-level Jupyter with information about where your virtualenv lives, respectively.
+Installation should be straightforward in most cases. Always follow the latest instructions by the developers:
+
+[[https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html]]
+
+We recommend simply using the pip installation for (most) purposes.
+
+# Install/uninstall kernels for virtual environments created with pipenv
+
+Jupyter uses 'kernels' to accommodate working in different programming languages and environments
+
+While it is possible to simply install and run `jupyter-lab` within a Python virtualenv, it is maybe not desirable to install the whole jupyter-lab package for every single project environment. A more elegant solution is to install a so-called 'kernelspec' that provides your system-level Jupyter with information about where your virtualenv lives, respectively.
 
 Assumes that Jupyter-Lab is installed on your system (outside a virtual env).
 
