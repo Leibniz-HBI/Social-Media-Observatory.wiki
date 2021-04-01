@@ -16,6 +16,6 @@ If you delete the project virtualenv for whatever reason and want to keep your k
 
 and then remove the respective kernel specifications with
 
-jupyter kernelspec uninstall YOUR_RECOGNIZABLE_NAME_FOR_THIS_ENV
+`jupyter kernelspec uninstall YOUR_RECOGNIZABLE_NAME_FOR_THIS_ENV`
 
 Source:[[https://janakiev.com/blog/jupyter-virtual-envs/]]
