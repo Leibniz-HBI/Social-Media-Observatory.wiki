@@ -18,4 +18,6 @@ and then remove the respective kernel specifications with
 
 `jupyter kernelspec uninstall YOUR_RECOGNIZABLE_NAME_FOR_THIS_ENV`
 
-Source:[[https://janakiev.com/blog/jupyter-virtual-envs/]]
+# Sources/More to read:
+
+*Using Virtual Environments in Jupyter Notebook and Python*: [[https://janakiev.com/blog/jupyter-virtual-envs/]]
