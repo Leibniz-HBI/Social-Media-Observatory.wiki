@@ -1,6 +1,8 @@
 ## WSL
 
-How to setup a Python development environment on Windows 10? The Windows Linux subsystem allows for taking advantage of the Linux World while staying in the Windows world.
+How to setup a Python development environment on Windows 10? The Windows Linux subsystem allows for taking advantage of some of the development ease of the Linux World while staying in the Windows world.
+
+Alternatively we recommend to install Ubuntu or one of its derivatives (e.g. Mint) as a dual-boot-system for development purposes.
 
 To get your Linux-based setup in Windows 10, follow these steps:
 * [Install the Windows Linux Subsystem (WSL) v2 ](https://docs.microsoft.com/de-de/windows/wsl/install-win10)
