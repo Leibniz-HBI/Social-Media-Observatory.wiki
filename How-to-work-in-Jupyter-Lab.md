@@ -16,7 +16,7 @@ We recommend simply using the pip installation for (most) purposes.
 
 Jupyter uses 'kernels' to accommodate working in different programming languages and environments
 
-While it is possible to simply install and run `jupyter-lab` within a Python virtualenv or conda env, it is maybe desirable to have certain environments offered to you by the launcher. To get this, you have to specify a so-called 'kernelspec' that provides your system-level Jupyter with information about where your virtualenv lives, respectively.
+While it is possible to simply install and run `jupyter-lab` within a Python virtualenv or conda env, it is maybe desirable to have certain environments offered to you by the launcher also within your system-level Jupyter installation. To get this, you have to specify a so-called 'kernelspec' that provides your system-level Jupyter with information about where your virtualenv lives, respectively.
 
 To do so, assuming that Jupyter-Lab is installed on your system (outside a virtual env) already:
 
