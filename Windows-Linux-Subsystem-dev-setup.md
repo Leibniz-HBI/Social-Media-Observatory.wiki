@@ -10,8 +10,8 @@ Pipenv (Pragmatic Installation)
 * [Install Pip and Python (if needed)](https://pipenv.pypa.io/en/latest/install/#make-sure-you-ve-got-python-pip)
 * [Install Pipenv](https://pipenv.pypa.io/en/latest/install/#pragmatic-installation-of-pipenv). (If no warning skip the next step) 
 * Add ~/local/bin to PATH:
-                   * Open  ~/.profile and add this line export PATH =”~/.local/bin:$PATH”.
-                   * Run $ source ~/.profile for the changes to take effect.
+* Open  ~/.profile and add this line export PATH =”~/.local/bin:$PATH”.
+* Run $ source ~/.profile for the changes to take effect.
 
 * [Make yourself familiar with the basics of Pipenv](https://pipenv.pypa.io/en/latest/basics/)
 * It's recommended to create a new environment with pipenv for each project
