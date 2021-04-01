@@ -4,10 +4,15 @@ To get your Linux-based setup in Windows 10, follow these steps:
 * [Install the Windows Linux Subsystem (WSL) v2 ](https://docs.microsoft.com/de-de/windows/wsl/install-win10)
   * In case you are experiencing issues with this step, here is some additional troubleshooting advice: login with your admin account and check again for updates; make sure to execute the kernel update as admin; if the kernel update doesn't execute, de-install and reinstall it
 * [Install Ubuntu in WSL](https://docs.microsoft.com/de-de/windows/wsl/install-win10#step-6---install-your-linux-distribution-of-choice)
-* Start and update Ubuntu: `sudo apt update`
+* Start, update and upgrade Ubuntu: `sudo apt update`, 'sudo apt upgrade'
 
-Pipenv
-* [Install Pipenv](https://pipenv.pypa.io/en/latest/install/#installing-pipenv)
+Pipenv (Pragmatic Installation)
+* [Install Pip and Python (if needed)](https://pipenv.pypa.io/en/latest/install/#make-sure-you-ve-got-python-pip)
+* [Install Pipenv](https://pipenv.pypa.io/en/latest/install/#pragmatic-installation-of-pipenv). (If no warning skip the next step) 
+* Add ~/local/bin to PATH:
+                   * Open  ~/.profile and add this line export PATH =”~/.local/bin:$PATH”.
+                   * Run $ source ~/.profile for the changes to take effect.
+
 * [Make yourself familiar with the basics of Pipenv](https://pipenv.pypa.io/en/latest/basics/)
 * It's recommended to create a new environment with pipenv for each project
 * If you want to work with different Python versions in your environments, [install pyenv](https://github.com/pyenv/pyenv#installation)
@@ -15,6 +20,12 @@ Pipenv
 Visual Studio Code
 * Install Visual Studio Code in Windows 
 * Install WSL extension for VSC
+* Install Python extension for VSC
+
+Package Installation and Environment Setup:
+* Go to your project directory and [install](https://pipenv.pypa.io/en/latest/install/#installing-packages-for-your-project) the packages as required.
+* This will create a new environment for your project.
+* Select this new environment in the drop-down list when prompted for python interpreter.
 
 (optional)
 Install Miniconda, an alternative to pipenv that is preferrable to install some tools
