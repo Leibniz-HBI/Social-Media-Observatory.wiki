@@ -1,3 +1,5 @@
+## WSL
+
 How to setup a Python development environment on Windows 10? The Windows Linux subsystem allows for taking advantage of the Linux World while staying in the Windows world.
 
 To get your Linux-based setup in Windows 10, follow these steps:
@@ -6,7 +8,10 @@ To get your Linux-based setup in Windows 10, follow these steps:
 * [Install Ubuntu in WSL](https://docs.microsoft.com/de-de/windows/wsl/install-win10#step-6---install-your-linux-distribution-of-choice)
 * Start, update and upgrade Ubuntu: `sudo apt update`, 'sudo apt upgrade'
 
-Pipenv (Pragmatic Installation)
+## Pipenv (Pragmatic Installation)
+
+Pipenv allows you to separate and reproducibly document the Python environments you are working in for different projects.
+
 * [Install Pip and Python (if needed)](https://pipenv.pypa.io/en/latest/install/#make-sure-you-ve-got-python-pip)
 * [Install Pipenv](https://pipenv.pypa.io/en/latest/install/#pragmatic-installation-of-pipenv). (If no warning skip the next step) 
 * Add ~/local/bin to PATH. Open  ~/.profile and add this line- export PATH =”~/.local/bin:$PATH”.
@@ -16,7 +21,10 @@ Pipenv (Pragmatic Installation)
 * It's recommended to create a new environment with pipenv for each project
 * If you want to work with different Python versions in your environments, [install pyenv](https://github.com/pyenv/pyenv#installation)
 
-Visual Studio Code
+## Visual Studio Code
+
+Visual Studio Code is a highly customisable code and text editor that is able to deliver an IDE-like experience via a vast ecosystem of extensions for all popular programming languages.
+
 * Install Visual Studio Code in Windows 
 * Install WSL extension for VSC
 * Install Python extension for VSC
@@ -26,15 +34,17 @@ Package Installation and Environment Setup:
 * This will create a new environment for your project.
 * Select this new environment in the drop-down list when prompted for python interpreter.
 
-(optional)
-Install Miniconda, an alternative to pipenv that is preferrable to install some tools
+## Miniconda (optional)
+Install Miniconda, an alternative to pipenv that is sometimes preferable, depending on your projects dependencies.
 * [Install Miniconda within Ubuntu](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
 * run `conda config --set auto_activate_base false` so that conda does not automatically activate (and messes up environments that you might have created in pipenv or similar)
 * [Create a conda env](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html#managing-environments) to get a python virtual environment
 
 
-(optional)
-Docker
+## Docker (optional)
+
+Docker allows to virtualise whole operating systems, which makes it suitable for the development of larger software projects that are meant to be reproducibly deployed in a server environment and encompass several pieces of software (e.g. data collection tools, databases, and data analysis tools) requiring complex, entangled setups.
+
 * Install and setup [Docker](https://www.docker.com):
   * [Update to Windows 10 build 2004 or later](https://www.microsoft.com/en-us/software-download/windows10)
   * Install docker desktop with WSL 2 backend
