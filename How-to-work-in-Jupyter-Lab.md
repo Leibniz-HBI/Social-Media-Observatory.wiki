@@ -1,3 +1,9 @@
+# What is Jupyter Lab?
+
+Jupyter Lab is an interface for interactive programming and data analysis that runs in your browser. If you're coming from R think about it as a browser-based R-Studio for all kinds of languages, but mostly used for Python.
+
+Documentation and User Guide: [[https://jupyterlab.readthedocs.io/en/latest/]]
+
 # Install Jupyter Lab
 
 Installation should be straightforward in most cases. Always follow the latest instructions by the developers:
