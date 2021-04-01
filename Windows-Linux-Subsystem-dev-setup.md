@@ -38,6 +38,14 @@ Package Installation and Environment Setup:
 * This will create a new environment for your project.
 * Select this new environment in the drop-down list when prompted for python interpreter.
 
+## Jupyter Lab
+
+While VS Code has also extensions for Jupyter Notebooks (a browser-based platform for interactive programming in several languages, like Julia, Python, and R), Jupyter Lab is more powerful, and closer to what you will be most likely to share with colleagues and/or the public to make your research transparent.
+
+Here is a short guide on best practices for getting and working with it:
+
+[[How to work in Jupyter Lab]]
+
 ## Miniconda (optional)
 Install Miniconda, an alternative to pipenv that is sometimes preferable, depending on your projects dependencies.
 * [Install Miniconda within Ubuntu](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
