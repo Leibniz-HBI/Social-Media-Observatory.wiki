@@ -6,7 +6,7 @@
 - [[Twitter-Tools]]
 - [[Wikipedia-Tools]]
 - [[Facebook-Tools]]
-- [[YouTube Tools]]
+- [[YouTube-Tools]]
 - [[General News Scrapers]]
 - [[Miscellaneous Tools]]
 
