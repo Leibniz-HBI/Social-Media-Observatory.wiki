@@ -31,3 +31,9 @@ We are working on and invite contributions to this section, where we plan to col
 Also, if you have basic, but crucial, social media knowledge to share (for example overall measurement baselines for certain platforms or demographics) or examples of instructive (un)successful case studies (not necessarily your own), feel free to create the first pages in the [[Knowledge Base]] section.
 * [[Case Studies]]: Examples for data analytics in computational communication research
 * [[Projects]]: A selection of current projects to be aware of
+
+## 👏💫🏆 Wall of Fame 🏆💫👏
+
+We have an ongoing author statistic that will be used to acknowledge authors in future publications based on this wiki (e.g. in form of a citations for a Figshare or OSF project):
+
+🌟🌟🌟 **[The Wall of Fame](https://smo-wiki.leibniz-hbi.de/authors)** 🌟🌟🌟
