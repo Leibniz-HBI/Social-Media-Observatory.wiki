@@ -44,9 +44,9 @@ Writing code can be a messy task and to get some support on this, programmers re
 
 ### Communities
 
-- [Stack overflow]( https://stackoverflow.com/tags/r/info)
-- [Reddit rstats]( https://www.reddit.com/r/rstats/)
-- [r-help]( https://www.r-project.org/mail.html)
+- [Stack overflow](https://stackoverflow.com/tags/r/info)
+- [Reddit rstats](https://www.reddit.com/r/rstats/)
+- [r-help](https://www.r-project.org/mail.html)
 
 ## Python + pandas
 
@@ -92,6 +92,6 @@ Where user can also contribute
 
 ### Communities
 
-- [Stack overflow]( https://stackoverflow.com/tags/python/info)
-- [Reddit Python]( https://www.reddit.com/r/Python/)
-- [Pydata]( https://pydata.org/)
+- [Stack overflow](https://stackoverflow.com/tags/python/info)
+- [Reddit Python](https://www.reddit.com/r/Python/)
+- [Pydata](https://pydata.org/)
