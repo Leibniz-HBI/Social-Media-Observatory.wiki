@@ -1,4 +1,4 @@
-We recommend encrypted storage for all remotely stored data. If possible,  we recommend encryption software should that is
+We recommend encrypted storage for all remotely stored data. If possible, for security, sustainability and accessibility reasons, we recommend encryption software that is
 
 * open source
 * independently audited
