@@ -9,7 +9,7 @@
 - [[YouTube-Tools]]
 - [[General News Scrapers]]
 - [[Miscellaneous Tools]]
-- [[Secure Storage & Archiving]]
+- [[Secure Storage and Archiving]]
 
 
 # Analysis Tools
