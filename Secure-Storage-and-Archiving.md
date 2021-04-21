@@ -16,6 +16,8 @@ We recommend encrypted storage for all remotely stored data. If possible, for se
 
 ## Encrypted (Remote) Backups
 
+Please be aware that live-backups of database systems are a tricky issue. Usually the backups get corrupted when backing up a running database. Either backup regular dumps of the database or refer to the documentation of the respective database whether and how live-backups are possible.
+
 ### POSIX (Linux, MacOS)
 
 #### Borg Backup / Vorta
