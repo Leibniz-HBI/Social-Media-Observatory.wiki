@@ -1,8 +1,8 @@
 We recommend encrypted storage for all remotely stored data. If possible, for security, sustainability and accessibility reasons, we recommend to use encryption software that is
 
-* open source
-* independently audited
-* free to use for non-commercial purposes
+* open source,
+* independently audited,
+* free to use for non-commercial purposes.
 
 ## Encrypted File Synchronisation
 
