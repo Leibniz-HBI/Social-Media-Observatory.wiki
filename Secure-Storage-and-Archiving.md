@@ -23,7 +23,7 @@ We recommend encrypted storage for all remotely stored data. If possible, for se
 
 ### Keybase
 
-[Keybase](https://keybase.io) is an end-to-end encrypted team-chat client that additionally offers 250 GB of end-to-end encrypted storage.
+[Keybase](https://keybase.io) is an end-to-end encrypted team-chat client that additionally offers 250 GB of end-to-end encrypted storage. Please not however, that it has been bought by Zoom in 2020, so the project's future is uncertain at the moment.
 
 ## Encrypted (Remote) Backups
 
