@@ -17,7 +17,7 @@ We recommend encrypted storage for all remotely stored data. If possible, for se
 
 ## Device Encryption
 
-All devices that deal with personal data (which most social media data is) and might be located in unsecured areas (e.g. mobile phones and laptops) should be encrypted per default. All modern operating systems offer the functionality of seamless encryption of all data on the device. Please refer to your operation systems instructions on how to make sure, this is activated.
+All devices that deal with personal data (which most social media data is) and might be located in unsecured areas (e.g. mobile phones and laptops) should be encrypted per default. All modern operating systems offer the functionality of seamless encryption of all data on the device. Please refer to your operating system's instructions on how to make sure, this is activated.
 
 ## Encrypted File Synchronisation
 
