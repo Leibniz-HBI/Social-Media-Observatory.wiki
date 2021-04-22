@@ -12,7 +12,7 @@ We recommend encrypted storage for all remotely stored data. If possible, for se
   + [Cryptomator](#cryptomator)
   + [Keybase](#keybase)
 + [Encrypted (Remote) Backups](#encrypted-remote-backups)
-  + [POSIX (Linux, MacOS)](#posix-linux-macos)
+  + [POSIX compatible systems (e.g., most Linux distributions, MacOS)](#posix-linux-macos)
     + [Borg Backup / Vorta](#borg-backup--vorta)
   + [Windows](#windows)
     + [Duplicati](#duplicati)
