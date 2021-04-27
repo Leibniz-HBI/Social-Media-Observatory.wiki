@@ -4,4 +4,4 @@ Before following the instructions below, make sure that you haven't already inst
 
 #### If not, or if you have followed the instructions above:
 
-We recommend to follow the instructions of ["The Hitchhiker's Guide to Python"](https://docs.python-guide.org/starting/install3/osx/), which is a very recommendable resource on Python overall, to install Python on macOS. However, it might, at some point, have outdated installations instructions for [Homebrew](https://brew.sh/), so make sure to follow the instructions by the creators of Homebrew if they diverge.
+We recommend to follow the instructions of ["The Hitchhiker's Guide to Python"](https://docs.python-guide.org/starting/install3/osx/) (which is a very recommendable resource overall) to install Python on macOS. However, it might, at some point, have outdated installations instructions for [Homebrew](https://brew.sh/), so make sure to follow the instructions by the creators of Homebrew if they diverge.
