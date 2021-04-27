@@ -11,4 +11,4 @@ We also recommend highly to install and use
 * [pyenv](https://github.com/pyenv/pyenv#installation), to be able to use different Python versions in different projects, and
 * [Pipenv](https://pipenv.pypa.io/en/latest/install/#installing-pipenv), to be able to separate Python package dependencies in different projects.
 
-For the latter, the [Homebrew installation](https://pipenv.pypa.io/en/latest/install/#homebrew-installation-of-pipenv-discouraged) might be the easiest, despite the caveats mentioned by the Pipenv creators.
+For the latter, the [Homebrew installation](https://pipenv.pypa.io/en/latest/install/#homebrew-installation-of-pipenv-discouraged) might be the easiest, despite the caveats mentioned by the Pipenv creators. We use it, and it works so far.
