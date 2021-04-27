@@ -5,3 +5,10 @@ Before following the instructions below, make sure that you haven't already inst
 #### If not, or if you have followed the instructions above:
 
 We recommend to follow the instructions of ["The Hitchhiker's Guide to Python"](https://docs.python-guide.org/starting/install3/osx/) (which is a very recommendable resource overall) to install Python on macOS. However, it might, at some point, have outdated installations instructions for [Homebrew](https://brew.sh/), so make sure to follow the instructions by the creators of Homebrew if they diverge.
+
+We also recommend highly to install and use 
+
+* [pyenv](https://github.com/pyenv/pyenv#installation), to be able to use different Python versions in different projects, and
+* [Pipenv](https://pipenv.pypa.io/en/latest/install/#installing-pipenv), to be able to separate Python package dependencies in different projects.
+
+For the latter, the [Homebrew installation](https://pipenv.pypa.io/en/latest/install/#homebrew-installation-of-pipenv-discouraged) might be the easiest, despite the caveats mentioned by the Pipenv creators.
