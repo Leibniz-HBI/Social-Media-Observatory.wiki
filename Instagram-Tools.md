@@ -8,17 +8,17 @@ Many of these Instagram tools are so called scrapers that work without an offici
 
 <!-- ![Overview](https://abload.de/img/bildschirmfoto2020-02hljxy.png) -->
 
-|                                                                       | User Info | Media | Followers/ings | Login Module | Posts | Hashtags | Metadata | Private feeds | API based |
-| ------------------------------------------------------------------------------ | --------- | ----- | -------------- | ------------ | ----- | -------- | -------- | ------------- | --------- |
-| [Instamancer](https://github.com/ScriptSmith/instamancer)                      | √         | √     | √              | √            | √     | √        | √        | x             | x         |
-| [Instaloader](https://github.com/instaloader/instaloader)                      | √         | √     | √              | √            | √     | √        | \-       | √             | x         |
-| [Instagram-Scraper](https://github.com/rarcega/instagram-scraper)              | √         | √     | x              | √            | √     | √        | √        | √             | x         |
-| [Instaphyte](https://github.com/ScriptSmith/instaphyte)                        | x         | √     | √              | √            | √     | √        | √        | x             | x         |
-| [Instalooter](https://github.com/althonos/InstaLooter)                         | √         | √     | √              | √            | √     | √        | √        | √             | x         |
-| [Instagram Private API](https://github.com/ping/instagram_private_api)         | √         | √     | √              | √            | √     | √        | √        | √             | √         |
+|                                                        Tools  | User Info | Media | Followers/ings | Login Module | Posts | Hashtags | Metadata | Private feeds | API based |
+| ------------------------------------------------------------ | --------- | ----- | -------------- | ------------ | ----- | -------- | -------- | ------------- | --------- |
+| [Instaloader](https://github.com/instaloader/instaloader)    | √         | √     | √              | √            | √     | √        | \-       | √             | x         |
+| [Instagram-Scraper](https://github.com/rarcega/instagram-scraper) | √         | √     | x              | √            | √     | √        | √        | √             | x         |
+| [Instaphyte](https://github.com/ScriptSmith/instaphyte)      | x         | √     | √              | √            | √     | √        | √        | x             | x         |
+| [Instalooter](https://github.com/althonos/InstaLooter)       | √         | √     | √              | √            | √     | √        | √        | √             | x         |
+| [Instagram Private API](https://github.com/ping/instagram_private_api) | √         | √     | √              | √            | √     | √        | √        | √             | √         |
 | [Instagram PHP Scraper](https://github.com/postaddictme/instagram-php-scraper) | √         | √     | √              | √            | √     | √        | √        | √             | x         |
-| [Rinstapkg](https://github.com/eric88tchong/Rinstapkg)                         | √         | √     | √              | √            | √     | √        | √        | \-            | √         |
-| [Instagram Java Scraper](https://github.com/postaddictme/instagram-java-scraper)                                                         | √         | √     | √              | √            | √     | √        | √        | √             | x         |
+| [Rinstapkg](https://github.com/eric88tchong/Rinstapkg)       | √         | √     | √              | √            | √     | √        | √        | \-            | √         |
+| [Instagram Java Scraper](https://github.com/postaddictme/instagram-java-scraper) | √         | √     | √              | √            | √     | √        | √        | √             | x         |
+| [Instamancer](https://github.com/ScriptSmith/instamancer)    | √         | √     | √              | x            | √     | √        | √        | x             | x         |
 
 
 **Keys**
