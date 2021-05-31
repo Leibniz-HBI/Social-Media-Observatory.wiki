@@ -18,8 +18,9 @@ Many of these Instagram tools are so called scrapers that work without an offici
 | [Instagram PHP Scraper](https://github.com/postaddictme/instagram-php-scraper) | √         | √     | √              | √            | √     | √        | √        | √             | x         |
 | [Rinstapkg](https://github.com/eric88tchong/Rinstapkg)       | √         | √     | √              | √            | √     | √        | √        | \-            | √         |
 | [Instagram Java Scraper](https://github.com/postaddictme/instagram-java-scraper) | √         | √     | √              | √            | √     | √        | √        | √             | x         |
-| [Instamancer](https://github.com/ScriptSmith/instamancer)    | √         | √     | √              | x            | √     | √        | √        | x             | x         |
+| [Instamancer](https://github.com/ScriptSmith/instamancer)(Deprecated)    | √         | √     | √              | x            | √     | √        | √        | x             | x         |
 | [Reaper](https://reaper.social/)                             | √         | √     | √              | -            | √     | √        | √        | -             | √         |
+
 
 **Keys**
 
@@ -104,7 +105,7 @@ instagram photos and videos. Use responsibly.
 
 ### [6. Instamancer](https://adamsm.com/instamancer/)<br>
 
-> Instamancer is a scraping tool used in Instagram data mining and analysis projects.
+> Instamancer is a scraping tool used in Instagram data mining and analysis projects. However this tool is not maintained anymore. 
 
 **Notable Features:**
 
