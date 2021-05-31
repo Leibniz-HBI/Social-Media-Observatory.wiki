@@ -105,7 +105,7 @@ instagram photos and videos. Use responsibly.
 
 ### [6. Instamancer](https://adamsm.com/instamancer/)<br>
 
-> Instamancer is a scraping tool used in Instagram data mining and analysis projects. However this tool is not maintained anymore. 
+> Instamancer is a scraping tool used in Instagram data mining and analysis projects. However, this tool is not maintained anymore. 
 
 **Notable Features:**
 
