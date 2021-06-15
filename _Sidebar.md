@@ -19,7 +19,7 @@
 - [[Content Analysis]]
 - [[Statistics]]
 - [[Visualisation]]
-- [[Web scraping]]
+- [[Web Scraping]]
 
 # Research Ethics and Law
 * [[Helpful Resources]]
