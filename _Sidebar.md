@@ -19,7 +19,7 @@
 - [[Content Analysis]]
 - [[Statistics]]
 - [[Visualisation]]
-- [[Web scraping]]https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/Web-scraping
+- [[Web scraping]]
 
 # Research Ethics and Law
 * [[Helpful Resources]]
