@@ -8,8 +8,10 @@ In terms of courses, we also recommend the courses by [Datacamp](https://www.dat
 
 We also have made good experiences with [Codecademy](https://codecademy.com/), especially for other programming languages and use cases beyond data analysis, however, their classroom program is limited to the USA at the time of writing (February 2021).
 
-## [Twitter dev 101(Getting Started with the Twitter API v2 for academic research)](https://github.com/twitterdev/getting-started-with-the-twitter-api-v2-for-academic-research)
+## Twitter API
 
-As a social media researcher, one must decide whether they need a standard product track or academic research product track of a Twitter developer account. This [course](https://github.com/twitterdev/getting-started-with-the-twitter-api-v2-for-academic-research) will guide us through step by step about Twitter developer account and how to use twitter academic API v2.
-This course contains 8 modules including a module dedicated to a lab for practical experiences using R or python.
-Also, identifying endpoint for use-cases or how to build search queries to initiate better research, storing Twitter data using R or python using a Twitter developer account
+### [Twitter dev 101 | Getting Started with the Twitter API v2 for academic research)](https://github.com/twitterdev/getting-started-with-the-twitter-api-v2-for-academic-research
+
+This [course](https://github.com/twitterdev/getting-started-with-the-twitter-api-v2-for-academic-research) will guide you, step by step, how to set up your Twitter developer account and how to use the Twitter Academic API (v2).
+It contains 8 modules including a module dedicated to a lab environment for practical experiences using R or Python.
+It also covers the identification of suitable endpoints for your use-cases, how to build better search queries, and storage of Twitter data using R or Python.
