@@ -45,7 +45,10 @@ A prebuilt set of highly sophisticated, customizable, and easy-to-use widgets (e
 
 
 * Installation
-To install the stable version from CRAN: `install.packages("shiny")`
+To install the stable version from CRAN: 
+```
+install.packages("shiny")
+```
 
 * [Documentation](https://www.rdocumentation.org/packages/shiny/versions/1.6.0)
 
