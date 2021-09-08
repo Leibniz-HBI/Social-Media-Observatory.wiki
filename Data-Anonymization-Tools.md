@@ -4,14 +4,14 @@ A good data anonymizer should have certain requirements to follow. In our case f
 
 # [ARX ](https://arx.deidentifier.org/)
 
-ARX is open-source software for data anonymization. it supports data transformations in a way that ensures user-specific privacy and controls statistical disclosure. this software helps to mitigate attacks regarding privacy breaches. using ARX we can easily remove direct identifiers such as name or phone number or other personal information which can be used for the cyber attack. An indirect identifier is used to replace the direct identifier from the data sets. ARX also supports various methods of protecting sensitive data.
+ARX is open-source software for data anonymization. it supports data transformations in a way that ensures user-specific privacy and controls statistical disclosure. This software helps to mitigate attacks regarding privacy breaches. Using ARX we can easily remove direct identifiers such as name or phone number or other personal information. An indirect identifier is used to replace the direct identifier from the data sets. ARX also supports various methods of protecting sensitive data.
 
 ## Basic Features :
 
-- Open source and also works both in Windows and macOS
+- Open source
+- Works both in Windows and macOS
 - Supports popular models for protecting data such as syntactic privacy model( [K-anonymity](https://en.wikipedia.org/wiki/K-anonymity), [l-diversity](https://en.wikipedia.org/wiki/L-diversity), [t-closeness](https://en.wikipedia.org/wiki/T-closeness), etc.), Statistical privacy model, and semantic privacy model.
 - Dedicated GUI which can be used for data visualization 
-- Able to handle large data sets.
-- Extract data from CSV, Excel, and DBMS.
-- Use extensively java developer support.
+- Able to handle large data sets
+- Extracts data from CSV, Excel, and DBMS
 
