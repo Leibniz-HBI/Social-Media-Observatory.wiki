@@ -1,6 +1,7 @@
 # Data Anonymization Tools
-Data privacy is very important for those who especially work in industries like social media, healthcare, retail or financial sectors However, personal data in the wrong hand can jeopardize the security of individuals. To protect personal data from the wrong hand the concept of data anonymization was introduced. data anonymization is a process of altering identifiable data such as like name, gender, age, or other personal information by replacing it with sets of data that can nearly impossible to trace back to its origin.
-A good data anonymizer should have certain requirements to follow. In our case firstly we look for an open-source anonymizer. Also, we prioritize the tools which required fewer programming skills and have a GUI or interactive dashboard. Also, It’s a good practice to use the GDPR compliant tools. GDPR is general data protection regulations that ensure the protection of personal data and privacies of EU citizens.
+
+Personal data in the wrong hands can jeopardize the security of individuals. To protect personal data we anonymize or pseudonymize it. Data anonymization is a process of altering identifiable data such as name, gender, age, or other personal information by replacing it with sets of data that make it nearly impossible for every actor to trace the data back to their original owners. Pseudonymization makes this nearly impossible only for unauthorized actors.
+A good data anonymizer/pseudonymizer should fulfill certain requirements. Here we collect mainly open-source anonymizers/pseudonymizer. Also, we prioritize tools which require only little programming skill and/or have a GUI or interactive dashboard. Additionally, most researchers we address have to use GDPR compliant tools.
 
 # [ARX ](https://arx.deidentifier.org/)
 
