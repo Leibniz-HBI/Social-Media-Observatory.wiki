@@ -10,6 +10,7 @@
 - [[General News Scrapers]]
 - [[Miscellaneous Tools]]
 - [[Secure Storage and Archiving]]
+- [[Data Anonymization Tools]]
 
 # Analysis Tools
 
