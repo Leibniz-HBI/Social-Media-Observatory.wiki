@@ -25,7 +25,8 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 
 | Twitter                                                             | API?    | Last Tested | Language | Interfaces          | Comments              |
 | ------------------------------------------------------------------- | ------- | ----------- | -------- | ------------------- | --------------------- |
-| [Facepager](https://github.com/strohne/Facepager/)                  | V1/V2   | 2/2/2021    | -   | GUI                 | No programming needed |
+| [Facepager](https://github.com/strohne/Facepager/)                  | V1/V2   | 2/2/2021    | -        | GUI                 | No programming needed |
+| [focalevents](https://github.com/ryanjgallagher/focalevents)        | V2      | Not Tested  | Python   | CLI                 | depends on PostgreSQL |
 | [twacapic](https://pypi.org/project/twacapic/)                      | V2      | 7/4/2021    | Python   | CLI                 | early development  |
 | [twarc](https://github.com/DocNow/twarc)                            | V1/V2   | 2/2/2021    | Python   | CLI / Python Module | Programming possible  |
 | [TwitterAPI](https://developer.twitter.com/en/docs/twitter-api)     | V1/V2   | 2/2/2021    | Python   | Python Module       | Programming needed    |
