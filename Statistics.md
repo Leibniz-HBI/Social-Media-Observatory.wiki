@@ -13,7 +13,7 @@ One of the first major decisions to make when getting into data analysis is abou
    - [IDE](#IDE)
    - [Ecosystem](#ecosystem)
    - [Communities](#communities)
-- [Python + pandas](#python-+-pandas)
+- [Python + pandas](#p_pandas)
    - [Usability](#p_usability)
    - [Advantages](#p_advantages)
    - [Disadvantages](#p_disadvantages)
@@ -68,7 +68,7 @@ Writing code can be a messy task and to get some support on this, programmers re
 - [Reddit rstats](https://www.reddit.com/r/rstats/)
 - [r-help](https://www.r-project.org/mail.html)
 
-# Python + pandas
+# <a id="p_pandas"></a>Python + pandas
 
 Python is used by programmers who dealt with data analysis, statistical techniques, or by developers. Python can be used as a single tool that can be integrated with every part of your workflow. Python is really flexible for beginners to build anything that was never built before.
 
