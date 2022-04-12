@@ -2,9 +2,9 @@
 
 Web scraping is the process of extracting data or information from websites and turning that information into a useful format for further analysis. A typical process of web scraping is first to fetch the target webpage and then, second, parse information from that page. Next,  the information is brought into a useful format and then stored in an archivable file format, database or server for further analysis.
 
-# Table of Contents
+## Table of Contents
 - [Web scraping](#web-scraping)
-- [Table of contents](#table-of-contents)
+- Table of contents
 - [Web scraper](#web-scraper)
    - [Advantages of web scraping](#advantages-of-web-scraping)
    - [Disadvantages of web scraping](#disadvantages-of-web-scraping)
