@@ -39,6 +39,22 @@ Many of these Instagram tools are so called scrapers that work without an offici
 ## Descriptions
 
 ### [1. Instaloader](https://instaloader.github.io/)<br>
+<details>
+<summary>Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram...</summary><br>
+
+**Notable Features:**
+
+* automatically detects profile name changes and renames the target directory accordingly
+* allows fine-grained customization of filters and where to store downloaded media
+
+**Installation via:** pip
+
+[Documentation and Usage](https://instaloader.github.io/)<br>
+[Download and Installation Instructions](https://github.com/instaloader/instaloader)
+<br>
+</details>
+
+### [1. Instaloader](https://instaloader.github.io/)<br>
 
 > Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
 
