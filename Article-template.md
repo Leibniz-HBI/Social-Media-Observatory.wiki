@@ -3,7 +3,7 @@ You can use this template to structure your wiki article. You want your arcticle
 
 # Table of contents
 - [About](#about)
-- [Table of contents](#table-of-contents)
+- Table of contents
 - [Sections](#sections)
     - [Subsections](#subsections)
     - [Tables](#tables)
