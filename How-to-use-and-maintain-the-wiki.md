@@ -40,7 +40,7 @@ Creating red links to not-yet-existing pages in a text is a good way to mark TO 
 
 ## Template
 
-You can use this [[template]] to structure your wiki article. 
+You can use this [[article template]] to structure your wiki article. 
 
 # Export articles
 
