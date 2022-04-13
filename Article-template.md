@@ -1,7 +1,7 @@
 # About 
 You can use this template to structure your wiki article. You want your arcticle to start with a brief introduction on what it is about. 
 
-# Table of contents
+## Table of contents
 - [About](#about)
 - Table of contents
 - [Sections](#sections)
