@@ -36,9 +36,10 @@ Many of these Instagram tools are so called scrapers that work without an offici
 * _MetaData_: Includes all data other than the actual posts, user-info, media or followers. This includes location and user-ID, which is crucial to maintain a database.
 
 
+
 ## Descriptions
 
-### [1. Instaloader](https://instaloader.github.io/)<br>
+### [Instaloader](https://instaloader.github.io/)<br>
 <details>
 <summary>Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram...</summary><br>
 
@@ -54,25 +55,11 @@ Many of these Instagram tools are so called scrapers that work without an offici
 <br>
 </details>
 
-### [1. Instaloader](https://instaloader.github.io/)<br>
+### [Instagram Scraper](https://github.com/rarcega/instagram-scraper)<br>
+<details>
+<summary>instagram-scraper is a command-line application written in Python that scrapes and downloads 
+instagram photos and videos...</summary><br>
 
-> Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram.
-
-**Notable Features:**
-
-* automatically detects profile name changes and renames the target directory accordingly
-* allows fine-grained customization of filters and where to store downloaded media
-
-**Installation via:** pip
-
-[Documentation and Usage](https://instaloader.github.io/)<br>
-[Download and Installation Instructions](https://github.com/instaloader/instaloader)
-<br>
-
-### [2. Instagram Scraper](https://github.com/rarcega/instagram-scraper)<br>
-
-> instagram-scraper is a command-line application written in Python that scrapes and downloads 
-instagram photos and videos. Use responsibly.
 
 **Notable Features:**
 
@@ -81,6 +68,24 @@ instagram photos and videos. Use responsibly.
 **Installation via:** pip 
 
 [Documentation and Usage, Download and Installation Instructions](https://github.com/rarcega/instagram-scraper)
+<br>
+</details>
+
+
+### [Instaphyte](https://github.com/ScriptSmith/instaphyte)<br>
+<details>
+<summary>Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to the Instamancer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations...</summary><br>
+
+For a more powerful scraper [Instamancer](https://adamsm.com/instamancer/) is recommended
+
+**Known Issues and Limitations**
+* You can only search by hashtag and location.
+
+**Installation via:** pip
+
+[Documentation and Usage, Download and Installation Instructions](https://github.com/ScriptSmith/instaphyte)
+<br>
+</details>
 
 ### [3. Instaphyte](https://github.com/ScriptSmith/instaphyte)
 
