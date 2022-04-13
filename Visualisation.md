@@ -3,7 +3,7 @@ You have collected your data and now you want to visualize it? Here is a list of
 
 ## Table of contents
 - [About](#about)
-- Table of contents
+- Table of contents 
 - [Basic Visualisation Tools](#basic-visualisation-tools)
    - [MS Excel/Libre Office/Google Sheets etc.](#msexcel)
    - [Data Explore](#data-explore)
