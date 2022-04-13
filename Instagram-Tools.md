@@ -57,7 +57,7 @@ Many of these Instagram tools are so called scrapers that work without an offici
 
 ### [Instagram Scraper](https://github.com/rarcega/instagram-scraper)<br>
 <details>
-<summary>instagram-scraper is a command-line application written in Python that scrapes and downloads 
+<summary>Instagram-scraper is a command-line application written in Python that scrapes and downloads 
 instagram photos and videos...</summary><br>
 
 
