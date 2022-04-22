@@ -78,7 +78,7 @@ instagram photos and videos...</summary>
 ### [Instaphyte](https://github.com/ScriptSmith/instaphyte)
 
 <details markdown=block>
-<summary markdown=span>Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to the Instamancer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations...</summary><br>
+<summary markdown=span>Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to the Instamancer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations...</summary>
 
 #### Known Issues and Limitations:
 
