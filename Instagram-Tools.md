@@ -120,7 +120,6 @@ instagram photos and videos...</summary><br>
 [Download and Installation Instructions](https://github.com/ping/instagram_private_api)
 <br>
 </details>
-
 <br>
 
 ### [Instamancer](https://adamsm.com/instamancer/)<br>
