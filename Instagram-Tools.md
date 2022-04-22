@@ -170,7 +170,5 @@ instagram photos and videos...</summary><br>
 
 10/05/2021(Instagram)
 
-#
-
 There are even more tools out there and we keep gathering more. You can check out our [Google Doc](https://docs.google.com/spreadsheets/d/1vZ6jOWoxcyockeNMDE5wbEcx_kSoSmkIqJ8olKyJfq0/edit?usp=sharing) for applications that you won't find in this list.
 
