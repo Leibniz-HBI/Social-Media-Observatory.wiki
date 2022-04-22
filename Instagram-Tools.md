@@ -66,11 +66,13 @@ Many of these Instagram tools are so called scrapers that work without an offici
 <summary markdown=span>Instagram-scraper is a command-line application written in Python that scrapes and downloads 
 instagram photos and videos...</summary>
 
-**Notable Features:**
+#### Notable Features:
 
 * Simple Media Scraper. You can scrape media by searching a hashtag, location or username. It will download the metadata alongside. 
 
-**Installation via:** pip 
+#### Installation via:
+
+pip 
 
 [Documentation and Usage, Download and Installation Instructions](https://github.com/rarcega/instagram-scraper)
 </details>
