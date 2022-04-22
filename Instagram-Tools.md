@@ -40,7 +40,7 @@ Many of these Instagram tools are so called scrapers that work without an offici
 
 # Descriptions
 
-### [Instaloader](https://instaloader.github.io/)<br>
+### [Instaloader](https://instaloader.github.io/)
 
 <details markdown=block>
 <summary markdown=span>Instaloader is a tool to download pictures (or videos) along with their captions and other metadata from Instagram...</summary>
@@ -52,16 +52,17 @@ Many of these Instagram tools are so called scrapers that work without an offici
 
 **Installation via:** pip
 
-[Documentation and Usage](https://instaloader.github.io/)<br>
+[Documentation and Usage](https://instaloader.github.io/)
+
 [Download and Installation Instructions](https://github.com/instaloader/instaloader)
 </details>
 
 
-### [Instagram Scraper](https://github.com/rarcega/instagram-scraper)<br>
+### [Instagram Scraper](https://github.com/rarcega/instagram-scraper)
 
 <details markdown=block>
 <summary markdown=span>Instagram-scraper is a command-line application written in Python that scrapes and downloads 
-instagram photos and videos...</summary><br>
+instagram photos and videos...</summary>
 
 **Notable Features:**
 
@@ -73,7 +74,7 @@ instagram photos and videos...</summary><br>
 </details>
 
 
-### [Instaphyte](https://github.com/ScriptSmith/instaphyte)<br>
+### [Instaphyte](https://github.com/ScriptSmith/instaphyte)
 
 <details markdown=block>
 <summary markdown=span>Fast and simple Instagram hashtag scraper. Instaphyte was developed as a fast and simple alternative to the Instamancer (same developer). Instaphyte can be used for exploratory analysis of hashtags and locations...</summary><br>
@@ -81,6 +82,7 @@ instagram photos and videos...</summary><br>
 * For a more powerful scraper [Instamancer](https://adamsm.com/instamancer/) is recommended
 
 **Known Issues and Limitations**
+
 * You can only search by hashtag and location.
 
 **Installation via:** pip
@@ -90,22 +92,25 @@ instagram photos and videos...</summary><br>
 </details>
 
 
-### [Instalooter](https://github.com/althonos/InstaLooter)<br>
+### [Instalooter](https://github.com/althonos/InstaLooter)
+
 <details markdown=block>
-<summary markdown=span>InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access...</summary><br>
+<summary markdown=span>InstaLooter is a program that can download any picture or video associated from an Instagram profile, without any API access...</summary>
 
 * Instalooter can be seen as a re-implementation of the now deprecated InstaRaider developed by @akurtovic.
 
-[Documentation and Usage](https://instalooter.readthedocs.io/en/latest/usage.html)<br>
+[Documentation and Usage](https://instalooter.readthedocs.io/en/latest/usage.html)
+
 [Download and Installation Instructions](https://github.com/althonos/InstaLooter)
 
 **Installation via:** pip
 </details>
 
 
-### [Instagram Private API](https://github.com/ping/instagram_private_api)<br>
+### [Instagram Private API](https://github.com/ping/instagram_private_api)
+
 <details markdown=block>
-<summary markdown=span>A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode...</summary><br>
+<summary markdown=span>A Python wrapper for the Instagram private API with no 3rd party dependencies. Supports both the app and web APIs. Hasthags, locations, users and posts can be downloaded. Access to private feeds possible, but no batch mode...</summary>
 
 **Please note, that this application needs a API-Key from Instagram. This is not easy to accomplish. If you have one, this tool is very powerful.**
 
@@ -122,9 +127,10 @@ instagram photos and videos...</summary><br>
 </details>
 
 
-### [Instamancer](https://adamsm.com/instamancer/)<br>
+### [Instamancer](https://adamsm.com/instamancer/)
+
 <details markdown=block>
-<summary markdown=span>Instamancer is a scraping tool used in Instagram data mining and analysis projects. However, this tool is not maintained anymore...</summary><br>
+<summary markdown=span>Instamancer is a scraping tool used in Instagram data mining and analysis projects. However, this tool is not maintained anymore...</summary>
 
 **Notable Features:**
 
@@ -140,9 +146,10 @@ instagram photos and videos...</summary><br>
 </details>
 
 
-### [Reaper](https://reaper.social/)<br>
+### [Reaper](https://reaper.social/)
+
 <details markdown=block>
-<summary markdown=span>Reaper is API based tool for social media analysis. It is useful for people with less programming knowledge...</summary><br>
+<summary markdown=span>Reaper is API based tool for social media analysis. It is useful for people with less programming knowledge...</summary>
 
 * Reaper has its own GUI and supports almost all common social media. Also, it's a multiplatform tool. To use this tool, first [download](https://github.com/ScriptSmith/reaper/releases) the software for the operating system then need the [api key](https://community.funnelback.com/knowledge-base/implementation/Gather-And-Index/custom-gatherer/social-media-api-keys) for the specific social media. Then input the API keys in the reaper software. Next, add query and count then start querying and download the data into CSV format 
 
