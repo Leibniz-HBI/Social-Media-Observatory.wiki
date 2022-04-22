@@ -38,7 +38,6 @@ Many of these Instagram tools are so called scrapers that work without an offici
 * _MetaData_: Includes all data other than the actual posts, user-info, media or followers. This includes location and user-ID, which is crucial to maintain a database.
 
 
-
 # Descriptions
 
 ### [Instaloader](https://instaloader.github.io/)<br>
@@ -57,6 +56,7 @@ Many of these Instagram tools are so called scrapers that work without an offici
 [Download and Installation Instructions](https://github.com/instaloader/instaloader)
 </details>
 
+
 ### [Instagram Scraper](https://github.com/rarcega/instagram-scraper)<br>
 
 <details markdown=block>
@@ -72,7 +72,7 @@ instagram photos and videos...</summary><br>
 [Documentation and Usage, Download and Installation Instructions](https://github.com/rarcega/instagram-scraper)
 </details>
 
-<br>
+
 ### [Instaphyte](https://github.com/ScriptSmith/instaphyte)<br>
 
 <details markdown=block>
@@ -86,8 +86,9 @@ instagram photos and videos...</summary><br>
 **Installation via:** pip
 
 [Documentation and Usage, Download and Installation Instructions](https://github.com/ScriptSmith/instaphyte)
-<br>
+
 </details>
+
 
 ### [Instalooter](https://github.com/althonos/InstaLooter)<br>
 <details markdown=block>
@@ -99,8 +100,8 @@ instagram photos and videos...</summary><br>
 [Download and Installation Instructions](https://github.com/althonos/InstaLooter)
 
 **Installation via:** pip
-<br>
 </details>
+
 
 ### [Instagram Private API](https://github.com/ping/instagram_private_api)<br>
 <details markdown=block>
@@ -118,9 +119,8 @@ instagram photos and videos...</summary><br>
 
 [Documentation and Usage](https://instagram-private-api.readthedocs.io/en/latest/)<br>
 [Download and Installation Instructions](https://github.com/ping/instagram_private_api)
-<br>
 </details>
-<br>
+
 
 ### [Instamancer](https://adamsm.com/instamancer/)<br>
 <details markdown=block>
@@ -154,7 +154,7 @@ instagram photos and videos...</summary><br>
 * Own user interface 
 * Good [documentation](https://reaper.social/guide.html) 
 
-**Limitation:** 
+**Limitations:** 
 
 * To use this software user must need to have a developer account for the social media in order to get API keys
 * Facebook has more scraping options than other social media.
@@ -162,8 +162,6 @@ instagram photos and videos...</summary><br>
 <br>
 </details>
 
-
-<br>
 
 **Last tested:** 
 
