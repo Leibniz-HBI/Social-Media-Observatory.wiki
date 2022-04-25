@@ -28,18 +28,23 @@ Some of the tools are scrapers, which do not use the official APIs. Please be aw
 # Tools with extended analysis/refinement capabilities and/or dashboards
 
 ### [DMI-TCAT](https://wiki.digitalmethods.net/Dmi/ToolDmiTcat)
+<details markdown=block>
+<summary markdown=span>The Digital Methods Initiative Twitter Capture and Analysis Toolset [DMI-TCAT] is a set of tools to retrieve and collect tweets from Twitter and to analyze them in various ways. It is written mostly in PHP and runs in a webserver (LAMP) environment...
+</summary>
 
-The Digital Methods Initiative Twitter Capture and Analysis Toolset [DMI-TCAT] is a set of tools to retrieve and collect tweets from Twitter and to analyze them in various ways. It is written mostly in PHP and runs in a webserver (LAMP) environment.
+
 
 DMI-TCAT provides robust and reproducible data capture and analysis, and interlinks with existing analytical software. Captured data sets can be refined in different ways (search queries, exclusions, date range, etc.) and the resulting selections of tweets can be analyzed in various ways, mainly by outputting files in standard formats (CSV for tabular files and GEXF for network files).
 
 The big plus of DMI-TCAT is that it is organized around a MySQL database, which can run 24/7 robustly over months to years. However, setting up DMI-TCAT on a server requires some command line skills.
 
 [Installation Instructions](https://github.com/digitalmethodsinitiative/dmi-tcat/wiki/Installation-Guide)
+</details>
 
 ### [SMO-TMAS](https://github.com/Leibniz-HBI/SMO-TMAS)
-
-> SMO-TMAS allows users to pull tweets of specified Twitter handles and tweets containing specified keywords by querying Twitter's REST API GET search/tweets endpoint and statuses/user_timeline endpoint as well as Twitter's STREAM API. The collected tweets can be downloaded as .csv file and SMO-TMAS also provides data analysis components that can be used to analyze and visualize the collected data right away.
+<details markdown=block>
+<summary markdown=span>SMO-TMAS allows users to pull tweets of specified Twitter handles and tweets containing specified keywords by querying Twitter's REST API GET search/tweets endpoint and statuses/user_timeline endpoint as well as Twitter's STREAM API. The collected tweets can be downloaded as .csv file and SMO-TMAS also provides data analysis components that can be used to analyze and visualize the collected data right away...
+</summary>
 
 **known issues and limitations:**
 
@@ -56,10 +61,12 @@ The big plus of DMI-TCAT is that it is organized around a MySQL database, which 
 [Documentation and Development](https://github.com/Leibniz-HBI/SMO-TMAS/wiki)
 
 [Access](https://jason-young.shinyapps.io/twitter-analysis)
+</details>
 
 ### [TAGS](tags.hawksey.info)
-
-> TAGS is a free Google Sheet template which lets you setup and run automated collection of search results from Twitter.
+<details markdown=block>
+<summary markdown=span>TAGS is a free Google Sheet template which lets you setup and run automated collection of search results from Twitter...
+</summary>
 
 **known issues and limitations:**
 
@@ -74,11 +81,13 @@ The big plus of DMI-TCAT is that it is organized around a MySQL database, which 
 [Download and installation instructions](https://tags.hawksey.info/get-tags//)
 
 [Support forum for beginners and advanced users](https://tags.hawksey.info/forums/)
+</details>
 
 ### [Twitter Explorer](https://twitterexplorer.org/index.html)
-
-> Twitter explorer is an openly accessible interface that can collect, transform and visualize Twitter data.
-It can create a complex network without prior programming skills. twitter explorer consists of mainly three parts which are collector, visualizer, and explorer.
+<details markdown=block>
+<summary markdown=span>Twitter explorer is an openly accessible interface that can collect, transform and visualize Twitter data.
+It can create a complex network without prior programming skills. twitter explorer consists of mainly three parts which are collector, visualizer, and explorer...
+</summary>
 
 **Notable Features:**
 
@@ -113,10 +122,12 @@ streamlit run collector.py
 
 ```
 [Documentation and Usage](https://github.com/pournaki/twitter-explorer/blob/master/doc/DOCUMENTATION.md)
+</details>
 
 ### [VOSONDash](https://github.com/vosonlab/VOSONDash)
-
-> VOSONDash is an interactive R Shiny web application for the visualisation and analysis of social network data. The app has a dashboard layout with sections for visualising and manipulating network graphs, performing text analysis, displaying network metrics and the collection of network data using the vosonSML R package.
+<details markdown=block>
+<summary markdown=span>VOSONDash is an interactive R Shiny web application for the visualisation and analysis of social network data. The app has a dashboard layout with sections for visualising and manipulating network graphs, performing text analysis, displaying network metrics and the collection of network data using the vosonSML R package...
+</summary>
 
 **known issues and limitations:**
 
@@ -133,12 +144,14 @@ streamlit run collector.py
 [Download](https://cran.r-project.org/web/packages/VOSONDash/index.html)
 
 [Installation and Usage](https://vosonlab.github.io/VOSONDash/)
+</details>
 
 # Helpers
 
 ### [Hydrator](https://github.com/DocNow/hydrator)
-
-> Hydrator is an Electron based desktop application for hydrating Twitter ID datasets. Twitter's Terms of Service do not allow the full JSON for datasets of tweets to be distributed to third parties. However they do allow datasets of tweet IDs to be shared. Hydrator helps you turn these tweet IDs back into JSON and also CSV from the comfort of your desktop.
+<details markdown=block>
+<summary markdown=span>Hydrator is an Electron based desktop application for hydrating Twitter ID datasets. Twitter's Terms of Service do not allow the full JSON for datasets of tweets to be distributed to third parties. However they do allow datasets of tweet IDs to be shared. Hydrator helps you turn these tweet IDs back into JSON and also CSV from the comfort of your desktop...
+</summary>
 
 **Notable Features:**
 
@@ -149,6 +162,7 @@ streamlit run collector.py
 [Downloads](https://github.com/DocNow/hydrator/releases)
 
 [Documentation and Usage](https://github.com/DocNow/hydrator/blob/master/README.md)
+</details>
 
 ### Single Twitter ID Lookup webtools
 
