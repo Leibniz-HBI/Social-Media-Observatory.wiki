@@ -2,20 +2,6 @@
 
 This list provides an overview of useful data collection tools that can be used for research on Twitter. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
 
-## Table of contents
-
-+ [Overview](#overview)
-  + [Data collectors](#data-collectors)
-  + [Tools with extended analysis/refinement capabilities and/or dashboards](#tools-with-extended-analysisrefinement-capabilities-andor-dashboards)
-    + [DMI-TCAT](#dmi-tcat)
-    + [SMO-TMAS](#smo-tmas)
-    + [TAGS](#tags)
-    + [Twitter Explorer](#twitter-explorer)
-    + [VOSONDash](#vosondash)
-  + [Helpers](#helpers)
-    + [Hydrator](#hydrator)
-    + [Single Twitter ID Lookup webtools](#single-twitter-id-lookup-webtools)
-
 # Overview
 
 Most of these Twitter tools connect to official Twitter APIs and therefore need an API key from Twitter. You can retrieve an API key from Twitter easily, just follow the [documentation](https://developer.twitter.com/en/docs). You are bound to the restrictions given by Twitter. You can read about the rate limits [here](https://developer.twitter.com/en/docs/basics/rate-limits). Version 2 of the API will be more restrictive (at least it looks like that at time of writing). As an academic, you can apply for access to the new academic track ([[Twitter Academic API Track Application]]) though to elevate your access levels to 10 million tweets per month and access to the 'historic' archive, i.e., tweets older than 7 days.
