@@ -51,7 +51,9 @@ Many of these Facebook tools are so called scrapers that work without an officia
 <details markdown=block>
 <summary markdown=span>Scrape Facebook public pages without an API key. Inspired by twitter-scraper.
 </summary>
+
 **Notable Features:**
+
 * Simple Media Scraper. You can scrape media by searching a hashtag, location or username. It will download the metadata alongside. 
 
 Installalation
