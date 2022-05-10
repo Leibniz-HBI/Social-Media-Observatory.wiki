@@ -4,8 +4,10 @@ Over the course of the build up of the SMO we present a growing collection of us
 ## Table of contents
 - [Open Access](#open-access)
    - [Datenbank öffentlicher Sprecher (DBÖS)/ Database of Public Speakers (DOPS)](#dbös)
-   - [Twitter Parliamentarian Databse]
+   - [Twitter Parliamentarian Database]
    - [POLUSA Dataset]
+   - [Ukraine Dataset](#ukraine_data)
+
 - [Access on Request](#access-on-request)
    - [German Twittersphere Core](#german-twitter)
    - [useNews](#usenews)
