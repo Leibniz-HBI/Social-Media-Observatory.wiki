@@ -36,8 +36,7 @@ We hope that it is possible to make this dataset open access and open it up to c
 [Text and Link missing]
 
 ### Ukraine Data
-Twitter (and maybe later other social media) data around the Ukraine Invasion in February 2022
-Data reaches back until February 1st and will be updated daily. (https://github.com/Leibniz-HBI/ukraine_data)
+Twitter (and maybe later other social media) data around the Ukraine Invasion in February 2022. Data reaches back until February 1st and will be updated daily. (https://github.com/Leibniz-HBI/ukraine_data)
 
 ## Access on Request
 
