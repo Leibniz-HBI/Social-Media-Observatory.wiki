@@ -40,4 +40,5 @@
 - [[macOS dev setup for Python]]
 - [[How to work in Jupyter Lab]]
 - [[Twitter Academic API Track Application]]
+- [[How to setup and use SSH]]
 - [How to use and maintain this wiki](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/How-to-use-and-maintain-the-wiki)
