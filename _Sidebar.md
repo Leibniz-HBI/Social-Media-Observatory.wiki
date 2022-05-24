@@ -20,6 +20,7 @@
 - [[Statistics]]
 - [[Visualisation]]
 - [[Web Scraping]]
+- [[Location and Geodata]]
 
 # Research Ethics and Law
 * [[Helpful Resources]]
