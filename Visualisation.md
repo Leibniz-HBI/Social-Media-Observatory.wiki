@@ -6,7 +6,7 @@ You have collected your data and now you want to visualize it? Here is a list of
 - Table of contents 
 - [Basic Visualisation Tools](#basic-visualisation-tools)
    - [MS Excel/Libre Office/Google Sheets etc.](#msexcel)
-   - [DataExplore](#data-explore)
+   - [DataExplore](#dataexplore)
    - [Tableau](#tableau)
 - [Advanced Visualisation Tools](#advanced-visualisation-tools)
    - [Visualisation libraries](#visualisation-libraries)
