@@ -7,6 +7,7 @@ This list provides an overview of useful data collection tools that can be used 
     - [Telepathy](#telepathy)
 - [Helper tools](#helper-tools)
     - [Telebrella](#telebrella)
+    - [Telemetrio](#telemetrio)
 
 # API-Tools
 
@@ -28,3 +29,6 @@ Look up telegram accounts to see what groups they are in.
 
 At the moment (Aug. 22) only 1747 groups in its database.
 
+## [telemetrio](https://telemetr.io/en/)
+
+Channel index with various rankings and stats per channel.
