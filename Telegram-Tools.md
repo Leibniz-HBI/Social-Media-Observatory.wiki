@@ -1,27 +1,23 @@
 # About 
-You can use this template to structure your wiki article. You want your arcticle to start with a brief introduction on what it is about. 
 
-## Table of contents
+This list provides an overview of useful data collection tools that can be used for research on Telegram. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
+
+## Table of contents [TODO]
+
 - [About](#about)
 - Table of contents
-- [Sections](#sections)
-    - [Subsections](#subsections)
-    - [Tables](#tables)
+- [Helper tools](#helper-tools)
+    - [Telebrella](#telebrella)
 
 
-# Sections 
-Depending on what and how much information you want to cover with your article, it may make sense to divide it into several sections. 
-
-To make it easy for everyone to find their way around, its best to link to them in your table of contents. 
+# Helper tools
 
 
-## Subsections
-Use a lower heading level to create subsections and link to them in the table of contents.  
+## [Telebrella](https://t.me/telebrellabot)
 
-## Tables
-Feel free to include tables in your article.
-x  | y 
----|---
-1 | 0 
-5 | 3.5
+Look up telegram accounts to see what groups they are in.
+
+### Limitations
+
+At the moment (Aug. 22) only 1747 groups in its database.
 
