@@ -2,18 +2,21 @@ This list provides an overview of useful data collection tools that can be used 
 
 ## Table of contents
 
+- [API-Tools](#api-tools)
+    - [Tegracli](#tegracli)
+    - [Telepathy](#telepathy)
 - [Helper tools](#helper-tools)
     - [Telebrella](#telebrella)
 
 # API-Tools
 
-## [Telepathy](https://github.com/jordanwildon/Telepathy)
-
-Telepathy: An OSINT toolkit for investigating Telegram chats. 
-
 ## [tegracli](https://github.com/Leibniz-HBI/tegracli)
 
 A Telegram/telethon research convenience wrapper for the terminal.
+
+## [Telepathy](https://github.com/jordanwildon/Telepathy)
+
+Telepathy: An OSINT toolkit for investigating Telegram chats. 
 # Helper tools
 
 
