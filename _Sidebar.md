@@ -7,6 +7,7 @@
 - [[Wikipedia-Tools]]
 - [[Facebook-Tools]]
 - [[YouTube-Tools]]
+- [[Telegram-Tools]]
 - [[General News Scrapers]]
 - [[Miscellaneous Tools]]
 - [[Secure Storage and Archiving]]
