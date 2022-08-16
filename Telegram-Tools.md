@@ -1,11 +1,7 @@
-# About 
-
 This list provides an overview of useful data collection tools that can be used for research on Telegram. If you face problems or issues with one of the applications on the list, feel free to post an [Issue](https://github.com/Leibniz-HBI/Social-Media-Observatory/issues). It helps us to maintain this list.
 
 ## Table of contents
 
-- [About](#about)
-- Table of contents
 - [Helper tools](#helper-tools)
     - [Telebrella](#telebrella)
 
