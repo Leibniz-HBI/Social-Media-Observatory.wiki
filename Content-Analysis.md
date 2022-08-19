@@ -8,4 +8,5 @@ This list contains links to third party tutorial collections:
 * [Text Mining with R (Tidy Text Mining)](https://www.tidytextmining.com/) by Julia Silge and David Robinson
 
 ## Topic Modeling
+
 * [Software Review: The world of topic modeling in R](https://doi.org/10.5771/1615-634X-2022-3-286) by Gregor Wiedemann, published in Medien & Kommunikationswissenschaft 3/2022
