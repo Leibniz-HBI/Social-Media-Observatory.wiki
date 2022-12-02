@@ -9,6 +9,7 @@
 - [[YouTube-Tools]]
 - [[Telegram-Tools]]
 - [[General News Scrapers]]
+- [[Web Scraping]]
 - [[Miscellaneous Tools]]
 - [[Secure Storage and Archiving]]
 - [[Data Anonymization Tools]]
@@ -21,7 +22,6 @@
 - [[Content Analysis]]
 - [[Statistics]]
 - [[Visualisation]]
-- [[Web Scraping]]
 - [[Location and Geodata]]
 
 # Research Ethics and Law
