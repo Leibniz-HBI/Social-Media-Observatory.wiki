@@ -3,6 +3,7 @@ Here we curate a collection of skill-building courses that we can recommend.
 ## Table of contents
 - [Data Analysis with Python, R or SQL](#data-analysis)
 - [Twitter API](#twitter-api)
+- [Test-Driven Development](#tdd-python)
 
 ## <a name="data-analysis"></a>Data Analysis with Python, R or SQL
 
@@ -31,3 +32,9 @@ Furthermore, [Kaggle](https://www.kaggle.com/) is a reliable and free of charge 
 This [course](https://github.com/twitterdev/getting-started-with-the-twitter-api-v2-for-academic-research) will teach you, step by step, how to set up your Twitter developer account and how to use the Twitter Academic API (v2).
 It contains 8 modules including a module dedicated to a lab environment for practical experiences using R or Python.
 It also covers the identification of suitable endpoints for your use-cases, how to build better search queries, and storage of Twitter data using R or Python.
+
+## <a name="tdd-python"></a>Test-Driven (Web) Development with Python
+### [Test-Driven Development with Python (2nd ed.) - Obey the Testing Goat: Using Django, Selenium, and JavaScript by Harry Percival](https://www.obeythetestinggoat.com/pages/book.html)
+_(CC-licensed and free to read online)_
+
+Introduces the reader to the basics of test-driven development and Django through the practical application of setting up a web app. The first part provides enough information to understand the basics of functional and unit tests and should be prioritized.
