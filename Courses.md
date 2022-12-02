@@ -10,7 +10,17 @@ One of the first major decisions to make when getting into data analysis is abou
 
 In terms of courses, we also recommend the courses by [Datacamp](https://www.datacamp.com/), as they offer [free class accounts](https://www.datacamp.com/groups/education) that can be applied for by academic instructors.
 
+Some specific courses we recommend are:
+* [Introduction to Shell](https://app.datacamp.com/learn/courses/introduction-to-shell)
+* [Introduction to Bash Scripting](https://app.datacamp.com/learn/courses/introduction-to-bash-scripting)
+* [Introduction to Data Visualization with Plotly in Python](https://app.datacamp.com/learn/courses/introduction-to-data-visualization-with-plotly-in-python)
+* [Building Dashboards with Dash and Plotly](https://app.datacamp.com/learn/courses/building-dashboards-with-dash-and-plotly)
+
+This list will grow as time progresses and new courses are taken.
+
 We also have made good experiences with [Codecademy](https://codecademy.com/), especially for other programming languages and use cases beyond data analysis, however, their classroom program is limited to the USA at the time of writing (February 2021).
+
+Furthermore, [Kaggle](https://www.kaggle.com/) is a reliable and free of charge platform for learning Python, SQL and the basics of machine and deep learning. Further skills such as data visualization with seaborn and data manipulation with pandas, among others, can also be learned, applied, and solidified through challenges and competitions.
 
 ## Twitter API
 
