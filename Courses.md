@@ -10,13 +10,15 @@ One of the first major decisions to make when getting into data analysis is abou
 
 In terms of courses, we also recommend the courses by [Datacamp](https://www.datacamp.com/), as they offer [free class accounts](https://www.datacamp.com/groups/education) that can be applied for by academic instructors.
 
-Some specific courses we recommend are:
-* [Introduction to Shell](https://app.datacamp.com/learn/courses/introduction-to-shell)
-* [Introduction to Bash Scripting](https://app.datacamp.com/learn/courses/introduction-to-bash-scripting)
-* [Introduction to Data Visualization with Plotly in Python](https://app.datacamp.com/learn/courses/introduction-to-data-visualization-with-plotly-in-python)
-* [Building Dashboards with Dash and Plotly](https://app.datacamp.com/learn/courses/building-dashboards-with-dash-and-plotly)
+Some courses we recommend are: (excerpt)
 
-This list will grow as time progresses and new courses are taken.
+| Course | Category | Level  | Notes  |
+|--------|---|---|---|
+| [Introduction to Shell](https://app.datacamp.com/learn/courses/introduction-to-shell) | Shell  | Beginner  |   |
+| [Introduction to Bash Scripting](https://app.datacamp.com/learn/courses/introduction-to-bash-scripting) | Shell  | Beginner to Intermediate  |   |
+| [Introduction to Data Visualization with Plotly in Python](https://app.datacamp.com/learn/courses/introduction-to-data-visualization-with-plotly-in-python) | Python  | Beginner  |   |
+| [Building Dashboards with Dash and Plotly](https://app.datacamp.com/learn/courses/building-dashboards-with-dash-and-plotly) | Python  | Intermediate  |   |   
+
 
 We also have made good experiences with [Codecademy](https://codecademy.com/), especially for other programming languages and use cases beyond data analysis, however, their classroom program is limited to the USA at the time of writing (February 2021).
 
