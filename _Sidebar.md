@@ -29,12 +29,11 @@
 * [[SOCRATES Ethics Guide]]
 
 # Knowledge Base
-
+- [[Starter Workshops]]
+- [[Courses]]
 - [[Case Studies]]
 - [[Datasets]]
 - [[Projects]]
-- [[Courses]]
-
 
 # HowTos
 
