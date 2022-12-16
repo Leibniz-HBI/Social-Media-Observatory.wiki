@@ -9,7 +9,6 @@
 - [[YouTube-Tools]]
 - [[Telegram-Tools]]
 - [[General News Scrapers]]
-- [[Web Scraping]]
 - [[Miscellaneous Tools]]
 - [[Secure Storage and Archiving]]
 - [[Data Anonymization Tools]]
