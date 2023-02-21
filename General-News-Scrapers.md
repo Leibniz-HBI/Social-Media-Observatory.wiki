@@ -95,3 +95,18 @@ Video intro can be found [here](https://www.youtube.com/watch?v=sw7UoFFsGOA&list
 * Imports stories from many resources daily 
 
 </details>
+
+[trafilatura](https://trafilatura.readthedocs.io/en/latest/)
+<details markdown=block>
+<summary markdown=span> trafilatura is a command line tool and Python package which gathers text and corresponding metadata swiftly and efficiently. 
+</summary>
+
+**Features:**
+* web crawling
+* downloading
+* scraping
+* extraction
+* exports to TXT, CSV, JSON, XML
+* comprehensive documentation (see link above)
+
+</details>
