@@ -110,3 +110,29 @@ Video intro can be found [here](https://www.youtube.com/watch?v=sw7UoFFsGOA&list
 * comprehensive documentation (see link above)
 
 </details>
+
+[paperboy](https://github.com/JBGruber/paperboy)
+<details markdown=block>
+<summary markdown=span> An R package collecting webscraping scripts for news media sites to ensure consistently formatted news media data across a variety of websites.  
+</summary>
+
+**Features:**
+* overview of scrapable domains
+* variety of scrapers
+* reads shortened URLs
+* export of raw HTML code
+
+</details>
+
+[RISJbot](https://github.com/pmyteh/RISJbot )
+<details markdown=block>
+<summary markdown=span> Scrapy-based tool for news text and metadata extraction.
+</summary>
+
+**Features:**
+* pre-defined spiders for various UK & US websites
+* convertable into R-based ecosystems
+* exports JSONLines
+* functionality can be expanded with further middleware and extensions, outlined in readme
+
+</details>
