@@ -8,6 +8,7 @@
 - [[Facebook-Tools]]
 - [[YouTube-Tools]]
 - [[Telegram-Tools]]
+- [[Smaller Platform Tools]]
 - [[General News Scrapers]]
 - [[Miscellaneous Tools]]
 - [[Secure Storage and Archiving]]
