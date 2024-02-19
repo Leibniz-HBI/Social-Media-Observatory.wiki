@@ -1,5 +1,10 @@
 [\[pretty\]](https://smo-wiki.leibniz-hbi.de/) <-> [\[edge\]](https://github.com/Leibniz-HBI/Social-Media-Observatory/wiki/)
 
+# Getting started
+
+# Getting data
+- [[Platform-Instagram]]
+
 # Data Collection Tools
 
 - [[Instagram-Tools]]
