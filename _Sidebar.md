@@ -3,7 +3,11 @@
 # Getting started
 
 # Getting data
+- [[Facebook]]
 - [[Instagram]]
+- [[TikTok]]
+- [[Telegram]]
+- [[Mastodon]]
 
 # Data Collection Tools
 
