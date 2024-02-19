@@ -3,7 +3,7 @@
 # Getting started
 
 # Getting data
-- [[Platform-Instagram]]
+- [[Instagram]]
 
 # Data Collection Tools
 
