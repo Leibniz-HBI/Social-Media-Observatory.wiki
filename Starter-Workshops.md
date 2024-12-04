@@ -2,4 +2,4 @@ The SMO conducts a "Starter Workshop" series to facilitate the entry for (future
 
 Past workshops:
 * [[Twitter Starter Workshop]], May 2022
-* [[Telegram Starter Workshop]], January 2024
+* [Telegram Starter Workshop](https://leibniz-hbi.github.io/telegram-workshop/), January 2024
