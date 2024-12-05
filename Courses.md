@@ -4,6 +4,7 @@ Here we curate a collection of skill-building courses that we can recommend.
 - [Data Analysis with Python, R or SQL](#data-analysis)
 - [Twitter API](#twitter-api)
 - [Test-Driven Development](#tdd-python)
+- [Fine-tuning local LLMs](#hf-llm)
 
 ## <a name="data-analysis"></a>Data Analysis with Python, R or SQL
 
@@ -38,3 +39,12 @@ It also covers the identification of suitable endpoints for your use-cases, how 
 _(CC-licensed and free to read online)_
 
 Introduces the reader to the basics of test-driven development and Django through the practical application of setting up a web app. The first part provides enough information to understand the basics of functional and unit tests and should be prioritized.
+
+## <a name="hf-llm"></a>Hugginface: free and open course on fine tuning local LLMs
+
+A hands-on course on aligning language models for your unique needs. It’s beginner-friendly, with minimal requirements:
+* Runs on most local machines
+* Minimal GPU requirements
+* No paid services needed 
+
+[Hugginface repo](https://github.com/huggingface/smol-course)
