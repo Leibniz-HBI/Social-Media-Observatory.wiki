@@ -6,6 +6,14 @@ This page is dedicated to all tools that are not related to any kind of social n
 
 # Useful Tools & Descriptions
 
+### [Zeeschuimer](https://github.com/digitalmethodsinitiative/zeeschuimer)
+
+> Zeeschuimer is a browser extension that monitors internet traffic while you are browsing a social media site, and collects data about the items you see in a platform's web interface for later systematic analysis. Its target audience is researchers who wish to systematically study content on social media platforms that resist conventional scraping or API-based data collection.
+>
+> You can, for example, browse TikTok and later export a list of all posts you saw in the order you saw them in. Data can be exported as a JSON file or exported to a [4CAT](https://github.com/digitalmethodsinitiative/4cat) instance for analysis and storage. Zeeschuimer is primarily intended as a companion to 4CAT, but you can also integrate its output into your own analysis pipeline.
+
+*Last tested*: 17. January 2025
+
 ### [Minet](https://github.com/medialab/minet)
 
 > minet is a webmining command line tool & library for python (>= 3.7) that can be used to collect and extract data from a large variety of web sources such as raw webpages, Facebook, CrowdTangle, YouTube, Twitter, Media Cloud etc.
